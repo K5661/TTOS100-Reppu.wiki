@@ -22,9 +22,9 @@ Varma asiakas
 JAMK:ssa käytössä monipuoliset tietotekniset välineet. Kotona on myös tietojenkäsittely laitteet ja kiinteä netti yhteys sekä taidot käytttää sähköisiä viestimiä on myös hallussa joten etätyöskentely sujuu häneltä hyvin. 
 
 
-# Persoona 2
+# Asiakas Persoona 2
 
-![](https://openclipart.org/image/300px/svg_to_png/315/TheresaKnott-worldlabel-ladyface.png&disposition=attachment)
+![](https://openclipart.org/image/300px/svg_to_png)
 
 ## Persoona
 
