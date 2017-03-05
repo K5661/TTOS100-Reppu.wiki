@@ -24,7 +24,7 @@ JAMK:ssa käytössä monipuoliset tietotekniset välineet. Kotona on myös tieto
 
 # Asiakas Persoona 2
 
-![](https://openclipart.org/image/300px/svg_to_png)
+![](https://openclipart.org/image/300px/svg_to_png/257299/Smiling-Girl-White-for-T-Shirt-2.png)
 
 ## Persoona
 
