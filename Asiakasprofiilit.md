@@ -29,8 +29,7 @@ JAMK:ssa käytössä monipuoliset tietotekniset välineet. Kotona on myös tieto
 ## Persoona
 
   * Sirpa Selättäjä
-  * Sirpa on 28-vuotias JAMKin ohjelmistotekniikan opiskelija. Hän on alanvaihtaja, sillä hän on aiemmin valmistunut artesaani linjalta,
-mutta kiinnostunut myöhemmin ohjelmistoista. Vuodet ovat vierähtäneet lasten kanssa kotona, mutta nyt kun nuorinkin on koulussa, on aika miettiä omaa ammatillista tulevaisuutta. Sirpa asuu Vaajakoskella omakotitalossa perheensä kanssa johon kuuluu mies ja kaksi lasta. Hän harrastaa sivutoimista maanviljelyä ja pitää luonnonmukaisuutta merkittävänä tekijänä. Selätäjän suvulla on maatila, joka on ollut Sirpan viljeltävänä viimeiset 5 vuotta. Tila aiotan pitää suvussa mutta Sirpan opiskelujen suhteen on aika miettiä lopputyön aihetta ja sen hyväksyttämistä.
+  * Sirpa on 28-vuotias JAMKin ohjelmistotekniikan opiskelija. Hän on alanvaihtaja, sillä hän on aiemmin valmistunut artesaani linjalta, mutta kiinnostunut myöhemmin ohjelmistoista. Vuodet ovat vierähtäneet lasten kanssa kotona, mutta nyt kun nuorinkin on koulussa, on aika miettiä omaa ammatillista tulevaisuutta. Sirpa asuu Vaajakoskella omakotitalossa perheensä kanssa johon kuuluu mies ja kaksi lasta. Hän harrastaa sivutoimista maanviljelyä ja pitää luonnonmukaisuutta merkittävänä tekijänä. Selättäjän suvulla on maatila, joka on ollut Sirpan viljeltävänä viimeiset 5 vuotta. Tila aiotan pitää suvussa mutta Sirpan opiskelujen suhteen on aika miettiä lopputyön aihetta ja sen hyväksyttämistä. Aikaa on vielä sen tekemiseen kaksi vuotta, mutta Sirpa on päättänyt aloittaa sen ajoissa.
 
   * Arvo: Avoin etsijä
 
@@ -42,7 +41,7 @@ Varma asiakas
 
 ### Välineet ja vehkeet:
 
-Tietotekniikka on hallussa, kotoa löytyy välineet myös. Netinä käytössä suvereeni, tuntee tietokannat ja järjestelmät kuin omat taskunsa. Siirtynyt mobiiliin internettiin vahvasti kaksi vuotta sitten. 
+Tietotekniikka on hallussa, kotoa löytyy välineet myös. Netin käytössä suvereeni, tuntee tietokannat ja -järjestelmät kuin omat taskunsa. Siirtynyt mobiiliin internettiin vahvasti kaksi vuotta sitten.
 
 
 
