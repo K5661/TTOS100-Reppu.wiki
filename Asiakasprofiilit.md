@@ -7,7 +7,7 @@
   * Hän on valmistumassa JAMKista tavoitteensa mukaan vuonna 2020. Nyt hän on päätoiminen opiskelija ja käy samalla myös töissä paikallisessa manga liikeessä. Jarno harrastaa monipuolisesti liikuntaa. 
 Hän asuu Seppälän kankaalla rivitalossa yksin. Jarmolla on hajanaisia suhteita, vakiintuminen ei ole tavoitteissa vielä. Elämässä on myös normaalia enemmän haasteita joka päiväisissä tilanteissa sillä Jarno on puna-viher värisokea. Jarno on tottunut selviämään rajoituksensa kanssa vaikka joskus toivookin että sen aiheuttamia rajoituksia otettaisiin enemmän huomioon sekä julkisissa että kaupallisissa palveluissa ja tuotteissa.
 
-Työn takia hänellä on haasteita sovittaa opiskelu ja työelämä. Asiaa helpottaa että opiskelu- ja työpaikka sijaitsevat toistensa lähellä. Opiskelut ovat edennet kohtuullisesti, Jarno pyrkii olemaan paikalla tunneilla ja labroissa aina kun se vain on mahdollista. Lopputyön aihetta pitäisi alkaa ajattelemaan.
+Työn takia hänellä on haasteita sovittaa opiskelu ja työelämä. Asiaa helpottaa että opiskelu- ja työpaikka sijaitsevat toistensa lähellä. Opiskelut ovat edennet kohtuullisesti, Jarno pyrkii olemaan paikalla tunneilla ja labroissa aina kun se vain on mahdollista. Lopputyön aihetta pitäisi alkaa ajattelemaan ja työn sisällön tekemisessäkin riittää haastetta Jarnolle. Siviilissä muuten rohkea Jarno on virallisissa yhteyksissä epävarma ja sten Jarno toivoo tukea lopputyölle järjestelmän antamasta ohjauksesta kuinka työn etenemisen pitäisi mennä ollakseen ajoissa. Myös selkeät, nimetyt kontakti rajapinnat ovat Jarnon kannalta tärkeässä roolissa työn kannalta jotta keskittyminen olennaiseen eli sisältöön voisi onnistua.
 
 
   * Arvo: Uskalikot, heittäytyjät
@@ -77,11 +77,10 @@ Käytössä yleensä kannettava tietokone (PC)
 
 ### Persoona
 
-Matias Moilanen
+Valtteri Vihinen
 
-Matias on vuoden 2014 abiturientti Hän kirjoitti M:n paperit Lyseosta, minkä
-jälkeen hän meni töihin. Hän on ollut vuokrafirman listoilla ja
-tehnyt erilaisia hanttihommia. Matiaksella harrastaa eksoottisiä eläimiä varaani ja hämähäkki kuuluvat kalustoon.
+Valtteri on 58-vuotias valtionhallinnon yli-tarkastaja. Vastuu alueisiin kuuluu koulutusalojen tilastointi ja suositustasojen määrittäminen oppilaitosten valtionavustuksista ja osuuksista. Mm ammattikorkeakoulujen vuosibudjetointiin hänellä on merkittävä rooli. Pitkän linjan virkamiehenä hän on keskittynyt tiettyihin työkaluihin kuten Exceliin ja Oraclen tietokantoihin jotka ovat olleet hänellä käytössä jo pari vuosikymmentä. Vakaa suoritus hyvksi tunnetuilla menetelmillä ja raportointi ajallaan ovat Valttein tavaramerkkejä. Valtteri toivoo saavansa tarkempaa ennustettavuutta keskipitkällä tähtäimellä oppilaiden valmistumis määristä.
+
 Arvo: uskalikko
 
 
@@ -98,7 +97,7 @@ Vehkeet kunnossa!
 
 ![](https://openclipart.org/image/300px/svg_to_png/181752/womanmoney.png&disposition=attachment)
 
-### Persoona
+e### Persoona
 
 Maija Laatikka
 Maija on 34-vuotias 
