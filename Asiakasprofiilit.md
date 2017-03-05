@@ -1,15 +1,14 @@
-# Persoona 1
+# Asiakas Persoona 1
 
 ![](https://openclipart.org/image/300px/svg_to_png/274753/angry_manga_face.png)
 
-  * Jarno Purnu
-  * Jarno on 28 vuotias tradenomi. 
-  * Hän valmistui muutama vuosi sitten JAMKista. Nyt hän on B2B 
-projektimyyjänä KS-Wastemanagement jätepalvelussa. Jarno harrastaa monipuolisesti liikuntaa.
-Hän asuu Muuramessa rivitalossa yksin kolmen kissan kanssa. Työn takia hän on paljon reissussa eri paikkakunnilla.
-Jarmolla on kolme Seroki-kissaa (Vamppi, Skepa ja Jarna)
+  * Jarno Pärnä
+  * Jarno on 19 vuotias JAMK opiskelija. 
+  * Hän on valmistumassa JAMKista tavoitteensa mukaan vuonna 2020. Nyt hän on päätoiminen opiikelija ja käy samalla myös töissä paikallisessa manga liikeessä. Jarno harrastaa monipuolisesti liikuntaa.
+Hän asuu Sepplälän kankaalla rivitalossa yksin. Työn takia hänellä on haasteita sovittaa opiskelu ja työelämä. Asiaa helpottaa että opiskelu- ja työpaikka sijaitsevat toistensa lähellä.
+Jarmolla on hajanaisia suhteita, vakiintuminen ei ole tavoitteissa vielä.
 
-  * Arvo: Uskalikot, vaikuttajat
+  * Arvo: Uskalikot, heittäytyjät
 
 
 ### Ryhmä/segmentti:
