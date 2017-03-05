@@ -19,7 +19,7 @@ Varma asiakas mutta omaa rajoitteita värisokeutensa kannalta
 
 ### Välineet ja vehkeet:
 
-JAMK:ssa käytössä monipuoliset tietotekniset välineet. Kotona on myös tietojenkäsittely laitteet ja kiinteä netti yhteys sekä taidot käytttää sähköisiä viestimiä on myös hallussa joten etätyöskentely sujuu häneltä hyvin. 
+JAMK:ssa käytössä monipuoliset tietotekniset välineet. Kotona on myös tietojenkäsittely laitteet ja kiinteä netti yhteys sekä taidot käyttää sähköisiä viestimiä on myös hallussa joten etätyöskentely sujuu häneltä hyvin. Viralisten kaavakkeiden ym täyttely netissä ei ole aina yhtä sujuvaa johtuen tyypillisesti useista avoimiksi jäävistä kysymyksistä.
 
 
 # Asiakas Persoona 2
