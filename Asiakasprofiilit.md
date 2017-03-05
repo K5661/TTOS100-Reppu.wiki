@@ -15,12 +15,11 @@ Työn takia hänellä on haasteita sovittaa opiskelu ja työelämä. Asiaa helpo
 
 ### Ryhmä/segmentti:
 
-Mahdollinen asiakas
+Varma asiakas
 
 ### Välineet ja vehkeet:
 
-Töissä käytössä monipuoliset tietotekniset välineet. Kotona paljon viihde-elektroniikkaa joissa käytetään suoratoistopalveluita. Harrastusmielessä on tehnyt myös joitain kotiautomaatiosovelluksia
-
+JAMK:ssa käytössä monipuoliset tietotekniset välineet. Kotona on myös tietojenkäsittely laitteet ja kiinteä netti yhteys sekä taidot käytttää sähköisiä viestimiä on myös hallussa joten etätyöskentely sujuu häneltä hyvin. 
 
 
 # Persoona 2
