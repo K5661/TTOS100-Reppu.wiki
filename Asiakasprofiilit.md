@@ -15,7 +15,7 @@ Työn takia hänellä on haasteita sovittaa opiskelu ja työelämä. Asiaa helpo
 
 ### Ryhmä/segmentti:
 
-Varma asiakas
+Varma asiakas mutta omaa rajoitteita värisokeutensa kannalta
 
 ### Välineet ja vehkeet:
 
