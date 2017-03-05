@@ -28,21 +28,21 @@ JAMK:ssa käytössä monipuoliset tietotekniset välineet. Kotona on myös tieto
 
 ## Persoona
 
-  * Olga Tammimäki
-  * Olga on 36-vuotias toimintaterapia opiskelija. Hän on alanvaihtaja, sillä hän on aikaisemmalta ammatiltaan artesaani, 
-mutta alan töitä on ollut todella vaikea saada. Toisaalta vuodet ovat vierähtäneet lasten kanssa kotona, mutta nyt kun nuorinkin on koulussa, on aika miettiä omaa ammatillista tulevaisuutta. Olga asuu Petäjävedellä omakotitalossa. Hän harrastaa omavarasitaloutta ja pitää eettisyyttä merkittävänä tekijänä. Tammimäen suvulla on maatila, joka on ollut tyhjillään viimeiset 10 vuotta. Tilalle olisi hyvä löytää uutta käyttöä.
+  * Sirpa Selättäjä
+  * Sirpa on 28-vuotias JAMKin ohjelmistotekniikan opiskelija. Hän on alanvaihtaja, sillä hän on aiemmin valmistunut artesaani linjalta,
+mutta kiinnostunut myöhemmin ohjelmistoista. Vuodet ovat vierähtäneet lasten kanssa kotona, mutta nyt kun nuorinkin on koulussa, on aika miettiä omaa ammatillista tulevaisuutta. Sirpa asuu Vaajakoskella omakotitalossa perheensä kanssa johon kuuluu mies ja kaksi lasta. Hän harrastaa sivutoimista maanviljelyä ja pitää luonnonmukaisuutta merkittävänä tekijänä. Selätäjän suvulla on maatila, joka on ollut Sirpan viljeltävänä viimeiset 5 vuotta. Tila aiotan pitää suvussa mutta Sirpan opiskelujen suhteen on aika miettiä lopputyön aihetta ja sen hyväksyttämistä.
 
   * Arvo: Avoin etsijä
 
 ### Ryhmä/segmentti:
 
-Mahdollinen PetCapsule-yrittäjä
+Varma asiakas
 
 
 
 ### Välineet ja vehkeet:
 
-Googlen käyttö ja dokumenttien kirjoittelu sujuu. Puhelin aplikaatioita tarpeen mukaan. 
+Tietotekniikka on hallussa, kotoa löytyy välineet myös. Netinä käytössä suvereeni, tuntee tietokannat ja järjestelmät kuin omat taskunsa. Siirtynyt mobiiliin internettiin vahvasti kaksi vuotta sitten. 
 
 
 
