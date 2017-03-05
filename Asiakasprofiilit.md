@@ -1,6 +1,6 @@
 # Persoona 1
 
-![](https://openclipart.org/image/90px/svg_to_png/274753/angry_manga_face.png)
+![](https://openclipart.org/image/300px/svg_to_png/274753/angry_manga_face.png)
 
   * Jarno Purnu
   * Jarno on 28 vuotias tradenomi. 
