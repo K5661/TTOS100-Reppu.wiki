@@ -5,7 +5,7 @@
   * Jarno Pärnä
   * Jarno on 19 vuotias JAMK opiskelija. 
   * Hän on valmistumassa JAMKista tavoitteensa mukaan vuonna 2020. Nyt hän on päätoiminen opiskelija ja käy samalla myös töissä paikallisessa manga liikeessä. Jarno harrastaa monipuolisesti liikuntaa. 
-Hän asuu Seppälän kankaalla rivitalossa yksin. Jarmolla on hajanaisia suhteita, vakiintuminen ei ole tavoitteissa vielä.
+Hän asuu Seppälän kankaalla rivitalossa yksin. Jarmolla on hajanaisia suhteita, vakiintuminen ei ole tavoitteissa vielä. Elämässä on myös normaalia enemmän haasteita joka päiväisissä tilanteissa sillä Jarno on puna-viher värisokea. Jarno on tottunut selviämään rajoituksensa kanssa vaikka joskus toivookin että sen aiheuttamia rajoituksia otettaisiin enemmän huomioon sekä julkisissa että kaupallisissa palveluissa ja tuotteissa.
 
 Työn takia hänellä on haasteita sovittaa opiskelu ja työelämä. Asiaa helpottaa että opiskelu- ja työpaikka sijaitsevat toistensa lähellä. Opiskelut ovat edennet kohtuullisesti, Jarno pyrkii olemaan paikalla tunneilla ja labroissa aina kun se vain on mahdollista. Lopputyön aihetta pitäisi alkaa ajattelemaan.
 
@@ -29,7 +29,7 @@ JAMK:ssa käytössä monipuoliset tietotekniset välineet. Kotona on myös tieto
 ## Persoona
 
   * Sirpa Selättäjä
-  * Sirpa on 28-vuotias JAMKin ohjelmistotekniikan opiskelija. Hän on alanvaihtaja, sillä hän on aiemmin valmistunut artesaani linjalta, mutta kiinnostunut myöhemmin ohjelmistoista. Vuodet ovat vierähtäneet lasten kanssa kotona, mutta nyt kun nuorinkin on koulussa, on aika miettiä omaa ammatillista tulevaisuutta. Sirpa asuu Vaajakoskella omakotitalossa perheensä kanssa johon kuuluu mies ja kaksi lasta. Hän harrastaa sivutoimista maanviljelyä ja pitää luonnonmukaisuutta merkittävänä tekijänä. Selättäjän suvulla on maatila, joka on ollut Sirpan viljeltävänä viimeiset 5 vuotta. Tila aiotan pitää suvussa mutta Sirpan opiskelujen suhteen on aika miettiä lopputyön aihetta ja sen hyväksyttämistä. Aikaa on vielä sen tekemiseen kaksi vuotta, mutta Sirpa on päättänyt aloittaa sen ajoissa.
+  * Sirpa on 28-vuotias JAMKin ohjelmistotekniikan opiskelija. Hän on alanvaihtaja, sillä hän on aiemmin valmistunut artesaani linjalta, mutta kiinnostunut myöhemmin ohjelmistoista. Vuodet ovat vierähtäneet lasten kanssa kotonakin, mutta nyt kun nuorinkin on koulussa, on aika keskittyä omaan ammatilliseen tulevaisuuteen. Sirpa asuu Vaajakoskella omakotitalossa perheensä kanssa johon kuuluu mies ja kaksi lasta. Hän harrastaa sivutoimista maanviljelyä ja pitää luonnonmukaisuutta merkittävänä tekijänä. Selättäjän suvulla on maatila, joka on ollut Sirpan viljeltävänä viimeiset 5 vuotta. Tila aiotaan pitää suvussa mutta Sirpan opiskelujen suhteen on aika miettiä lopputyön aihetta ja sen hyväksyttämistä. Aikaa on vielä sen tekemiseen kaksi vuotta, mutta Sirpa on päättänyt aloittaa sen ajoissa.
 
   * Arvo: Avoin etsijä
 
