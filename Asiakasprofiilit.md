@@ -1,6 +1,6 @@
 # Persoona 1
 
-![](https://openclipart.org/image/300px/svg_to_png/219445/Young.png&disposition=attachment)
+![](<img src="https://openclipart.org/image/90px/svg_to_png)
 
   * Jarno Purnu
   * Jarno on 28 vuotias tradenomi. 
