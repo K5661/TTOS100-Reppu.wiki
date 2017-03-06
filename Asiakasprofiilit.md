@@ -196,7 +196,29 @@ Asiakas Ohjaaja2 tominten puolelta
 ### Välineet ja vehkeet:
 Kaikki tarvittavat tietotekniikan välineet ovat käytettävissä, mobiili teknologian kanssa on hieman haasteita UI pisteiden ollessa kovin pieniä kosktetusnäytöillä
 
-# Persoona 10 - Uhka
+# Persoona 10 - Asiakas
+
+![](https://openclipart.org/image/300px/svg_to_png/257299/Smiling-Girl-White-for-T-Shirt-2.png)
+
+## Persoona
+
+  * Maaje Birgitsson
+
+  * Maaje on 27-vuotias JAMKin tietoturvallisuuden opiskelija. Hän on myös alanvaihtaja, sillä hän on aiemmin valmistunut terveydenhoitaja linjalta, mutta kiinnostunut myöhemmin tekniikasta hoitoalan osoittautuessa hänelle fyysisesti liian raskaaksi. Maaje asuu Jyväskylän keskustassa kerrostalossa yksin. Maaje haaste on se että hän on osittain ruotsinkielinen. Hän on käynyt aiemmin ruotsinkielisellä alueella koulunsa ja myös kahdeksan vuotta sitten valmistui ruotsinkielisestä terveydenhoito-oppilaitoksesta. Koska ruotsinkieli on paremmassa kunnossa hänellä, on sovitu että lopputyön voi tehdä myös ruotsiksi. Työlle hankitaan sitten erikseen kutsuttavat ruotsinkielen taitoiset arvioijat kun lopputyön katsemoinnin aika on.
+
+  * Arvo: Rohkeasti eteenpäin
+
+### Ryhmä/segmentti:
+
+Loputyön osalta tuleva asiakas
+
+
+### Välineet ja vehkeet:
+
+Tietotekniikka ja välineet ovat käytössä, opiskelun kautta pilvipalvelutkin ovat tuttuja ja mobiili internet sovellusten käyttäminen on myös tuttua Maajelle. Hän on valmis aloittmaan lopputyötään.
+
+
+# Persoona 11 - Uhka
 
 ![](https://openclipart.org/image/300px/svg_to_png/127621/24.png&disposition=attachment)
 
