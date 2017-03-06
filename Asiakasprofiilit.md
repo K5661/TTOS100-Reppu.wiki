@@ -235,3 +235,25 @@ Uhka tietotekniikan hyödyntämisen kannalta, mahdollisuuksien rajoissa pyrkii h
 
 ### Välineet ja vehkeet:
 Vain välttämättömin tietotekniikka käytössä, pyrkii välttämään viimeisen asti uusien versioiden käyttöönottoa. Tietotekniikka vaatii lisää tehokkuutta tekemiseen joka ei ole tavoitteena.
+
+# Persoona 12 - Ylläpito
+
+![](https://openclipart.org/image/300px/svg_to_png/253534/hardware_technician.png&disposition=attachment)
+
+## Persoona
+
+  * Matti Asentaja
+
+  * Matti on JAMK:in yksi tietojärjestelmien ylläpitäjistä. Hänen tehtävänään on pitää huoli että lopputyön tekemiseen tarkoitettu työkalu tule toimimaan ja että sen varmuuuskopiointi toimii oikein. Tarvittaessa hän tulee paikalla tekemään vikaselvityksen ja korjaavat toimenpiteet. Mikäli tilanne on vaikeampi hän toimii yhdyskäytävänä palvelun tuottaneen yrityksen ja JAMKin välillä-
+
+  * Arvo: Kaikki tomii
+
+### Ryhmä/segmentti:
+
+Ylläpitäjä
+
+
+### Välineet ja vehkeet:
+
+Kaikki tarvittavat tietokantojen ja järjestelmien ylläpitämiseen löytyy. Lisäksi on yhteystiedot seuraavan asteen tukeen mikäli tilanne niin vaatii.
+
