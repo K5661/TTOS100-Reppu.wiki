@@ -1,4 +1,4 @@
-# Asiakas Persoona 1
+# Persoona 1 - Asiakas
 
 ![](https://openclipart.org/image/300px/svg_to_png/274753/angry_manga_face.png)
 
@@ -22,7 +22,7 @@ Tuleva asiakas mutta omaa rajoitteita värisokeutensa kannalta
 JAMK:ssa käytössä monipuoliset tietotekniset välineet. Kotona on myös tietojenkäsittely laitteet ja kiinteä netti yhteys sekä taidot käyttää sähköisiä viestimiä on myös hallussa joten etätyöskentely sujuu häneltä hyvin. Virallisten kaavakkeiden ym täyttely netissä ei ole aina yhtä sujuvaa johtuen tyypillisesti useista avoimiksi jäävistä kysymyksistä.
 
 
-# Asiakas Persoona 2
+# Persoona 2 - Asiakas
 
 ![](https://openclipart.org/image/300px/svg_to_png/257299/Smiling-Girl-White-for-T-Shirt-2.png)
 
@@ -46,7 +46,7 @@ Tietotekniikka on hallussa, kotoa löytyy välineet myös. Netin käytössä suv
 
 
 
-# Tilaaja - Persoona 3
+# Persoona 3 - Palvelun Tilaaja
 
 ![](https://openclipart.org/image/300px/svg_to_png/7725/Gerald-G-Man-Face-6-World-Label-2.png&disposition=attachment
 )
@@ -79,7 +79,7 @@ Tilaaja
 Tuntee ja tietää informaatio teknologian mahdollisuudet ja rajoitukset hyvin. Käyttää kaikkia soveltuvia tietotekniikan työvälineitä, mukaan lukien mobiili ja pilvi teknologiat tietoturva asioineen.
 
 
-# Persoona 4
+# Persoona 4 - Valvova viranomainen
 
 ![](https://openclipart.org/image/300px/svg_to_png/201539/diamonds-and-money.png&disposition=attachment)
 
