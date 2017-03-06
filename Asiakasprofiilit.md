@@ -198,7 +198,7 @@ Kaikki tarvittavat tietotekniikan välineet ovat käytettävissä, mobiili tekno
 
 # Persoona 10 - Asiakas
 
-![](https://openclipart.org/image/300px/svg_to_png/257299/Smiling-Girl-White-for-T-Shirt-2.png)
+![](https://openclipart.org/image/300px/svg_to_png/216153/lineartgirl4.png&disposition=attachment)
 
 ## Persoona
 
