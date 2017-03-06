@@ -2,7 +2,7 @@
 
 ![](https://openclipart.org/image/300px/svg_to_png/274753/angry_manga_face.png)
 
-  * Jarno Pärnä
+  Jarno Pärnä
   * Jarno on 19 vuotias JAMK opiskelija, Tietotekniikka pääaineenaan. 
   * Hän on valmistumassa JAMKista tavoitteensa mukaan vuonna 2020. Nyt hän on päätoiminen opiskelija ja käy samalla myös töissä paikallisessa manga liikeessä. Jarno harrastaa monipuolisesti liikuntaa. 
 Hän asuu Seppälän kankaalla rivitalossa yksin. Jarmolla on hajanaisia suhteita, vakiintuminen ei ole tavoitteissa vielä. Elämässä on myös normaalia enemmän haasteita joka päiväisissä tilanteissa sillä Jarno on puna-viher värisokea. Jarno on tottunut selviämään rajoituksensa kanssa vaikka joskus toivookin että sen aiheuttamia rajoituksia otettaisiin enemmän huomioon sekä julkisissa että kaupallisissa palveluissa ja tuotteissa.
