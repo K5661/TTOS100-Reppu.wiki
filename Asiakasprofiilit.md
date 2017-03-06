@@ -2,7 +2,7 @@
 
 ![](https://openclipart.org/image/300px/svg_to_png/274753/angry_manga_face.png)
 
-  Jarno Pärnä
+  * Jarno Pärnä
   * Jarno on 19 vuotias JAMK opiskelija, Tietotekniikka pääaineenaan. 
   * Hän on valmistumassa JAMKista tavoitteensa mukaan vuonna 2020. Nyt hän on päätoiminen opiskelija ja käy samalla myös töissä paikallisessa manga liikeessä. Jarno harrastaa monipuolisesti liikuntaa. 
 Hän asuu Seppälän kankaalla rivitalossa yksin. Jarmolla on hajanaisia suhteita, vakiintuminen ei ole tavoitteissa vielä. Elämässä on myös normaalia enemmän haasteita joka päiväisissä tilanteissa sillä Jarno on puna-viher värisokea. Jarno on tottunut selviämään rajoituksensa kanssa vaikka joskus toivookin että sen aiheuttamia rajoituksia otettaisiin enemmän huomioon sekä julkisissa että kaupallisissa palveluissa ja tuotteissa.
@@ -53,7 +53,7 @@ Tietotekniikka on hallussa, kotoa löytyy välineet myös. Netin käytössä suv
 
 ### Persoona
 
-Karo Saharinen, M.Eng
+  * Karo Saharinen, M.Eng
 
 (JAMK, Vanhempi luennoitsija)
 Palvelun varsinainen tilaaja sekä myös asiakas. Toimii JAMK:ssa kyber turvallisuuden koordinaattorina ja on tekemisissä loppututkintojen hyväksynnän kanssa. Edustaa siten myös töiden ohjaajien näkemystä tässä palvelussa. Tavoitteena on saada lopputyö prosesissa ja arvioinnista mahdollisimman sujuva ja pyrkiä siirtymään mahdollisimman pitkälle digitaalisuuteen.
@@ -83,7 +83,7 @@ Tuntee ja tietää informaatio teknologian mahdollisuudet ja rajoitukset hyvin. 
 
 ### Persoona
 
-Valtteri Vihinen
+  * Valtteri Vihinen
 
 Valtteri on 58-vuotias valtionhallinnon yli-tarkastaja. Vastuu alueisiin kuuluu koulutusalojen tilastointi ja suositustasojen määrittäminen oppilaitosten valtionavustuksista ja osuuksista. Mm ammattikorkeakoulujen vuosibudjetointiin hänellä on merkittävä rooli. Pitkän linjan virkamiehenä hän on keskittynyt tiettyihin työkaluihin kuten Exceliin ja Oraclen tietokantoihin jotka ovat olleet hänellä käytössä jo pari vuosikymmentä. Vakaa suoritus hyvksi tunnetuilla menetelmillä ja raportointi ajallaan ovat Valtterin odotuksia ja tavaramerkkejä. Valtteri toivoo saavansa tarkempaa ennustettavuutta keskipitkällä tähtäimellä oppilaiden valmistumis määristä.
 
@@ -105,7 +105,7 @@ Valtion viraston toimittamat tiedonkäsittely työkalut, laptop ja internet yhte
 
 ### Persoona
 
-Jaska Mäkynen
+  * Jaska Mäkynen
 
 Jaska toimii koulutusvastaavana Tietoliikenne tekniikanlaitoksella JAMK:ssa. Hänen tehtäviinsä kuuluu mm lopuutyön ohjajien työaika suunnittelu, insinöörityön aihen hyväksyttäminen opiskelijanm kanssa sekä siihen liittyen valmistumisaikataulun suunnitteleminen kypsyysnäytteen antamisen suhteen.
 
@@ -125,7 +125,7 @@ Käyttää kaikkia mahdollisia tietotekniikan välineitä joita koulutus yksikk�
 
 ### Persoona
 
-Maarit Härkönen
+  * Maarit Härkönen
 Maarit toimii opintokoordinaattorina JAMK:ssa. Tehtäviin kuuluu opiskelijoiden avustaminen lopputyön järjestelmiin saamisessa että myös seminaaritilan varaamiset. Myös opettajien avustamiset mm Urkund tunnusten ym saamiselle kuluvat toimenkuvaan. Opintokoordinaattori vastaa jo oppilaan hakemisvaiheessa tämän tietojen tallettamisesta JAMK:in järjestelmiin sekä opiskelun aikana tomivat yhdyslinkkinä eri opiskelijoihin liittyviin asioihin (opiskelija etuudet, etc). 
 
 ### Ryhmä/segmentti:
@@ -141,6 +141,8 @@ HoundDog-tutkapanta ja puhelin aplikaatio (Android)
 ![](https://openclipart.org/image/300px/svg_to_png/222252/feels.png&disposition=attachment)
 
 ### Persoona
+
+  * Pekka Pamppu
 
 Pekka Pamppu on 20-vuotias Tietotekniikan opiskelija ja Jarnon kurssikaveri. Jarnon kanssa on sovittu etä Pekka toimisi hänen tulevan lopputyönsä vertaisarvioijana, vaikka aihettakaan ei ole vielä hyväksytetty. Pekka opiskelee myös tavoitteenaan valmistua myös 2020 joten hänellä on myös sama tarve löytää lopputyön aihe. Opinnot etenevät omaan tahtiinsa, Pekka osallistuu kursseille myös aina vain kun voi. Pekka käy töissä opiskelun ohella joka vie aikaa Pekan opiskelulta. 
 
@@ -161,7 +163,7 @@ Viimeisimmät tietotekniikan laitteet, yhteydet ja pilvet kuuluvat Pekan työkal
 
 ### Persoona
 
-Janne Mäntynen  
+  * Janne Mäntynen  
 
 Janne on 41-vuotias tietotekniikan lehtori, joka toimii muiden töidensä ohella lopputyön ohjaajana. Ollessaan 1. ohjaaja Jannelle on allokoitu kaikkiaan 18 tuntia ohjausta yhtä työtä kohden. Auttaa opiskelijan lopputyön alkuunja seuraa opiskelijan versioita lopputyön osalta 0.1...0.9:ään asti. Kommentoi oppilaan työtä, mahdollisesti haluaa tallentaa järjestelmään kommentoimansa työ version. Antaa omalta osaltan arvion opiskelijan työstä ja puolustaa sitä arviointi lautakunnalle.  
 
@@ -182,7 +184,7 @@ Kaikki tietotekniikan välineet ovat hyödynnettävissä mobiilia ja pilveä my�
 
 ### Persoona
 
-Mika Montonen
+  * Mika Montonen
 
 Mika on 55 vuotias vanhempi lehtori JAMK:ssa ja hoitaa mm lopputyön Ohjaaja 2 tehtäviä. Hänelle on siis allokoitu 2 tuntia lopputyön arviointia ja ohjausta. Käytännössä tämä tarkoittaa v0.9 ja siitä etenpäin olevien versioiden arviointia. Mika tarvitsisi myös työhönsä lopputyön prosessointiin työkalua, joka pitäisi hänen puolestaan huolta mm arviointiin tulevien töiden saapumisesta hänelle, niiden ajallisesta priorisoinnista ja raportoinnista.
 
@@ -200,7 +202,7 @@ Kaikki tarvittavat tietotekniikan välineet ovat käytettävissä, mobiili tekno
 
 ### Persoona
 
-Raija Perä
+  * Raija Perä
 
 Raija on 48-vuotias Hyvinvointi opintolinjan lehtori. Tottunut tekemään lopputyön arvioinnit kehittämällään tehokkaalla tavalla pohjautuen  mahdollisimman paljon paperi muotoisiin muistikirjoihin. Opintokoordinaattorin työllistäjä sillä Raija ei käytä tietotekniikkaa mihinkään ylimääräiseen toiminteeseen jonka saa toteutettua muuten tai saa jonkun muun tekemään kirjaustyön tietojärjestelmiin. Näkee tietotekniikan uhkana omalle uralleen sen vaatiessa huomattavasti aikaa ja resursseja oppia käyttämään ja hyödyntämään sitä. Työaika päättyy klo 16:00 viimeistään, keskenjääneet paperiasiat hoidetaan työaikana.
 
