@@ -138,25 +138,24 @@ Opintokoordinaattori ja asiakas
 
 HoundDog-tutkapanta ja puhelin aplikaatio (Android)
 
-# Persoona 7
+# Persoona 7 - Vertaisarvioija
 
 ![](https://openclipart.org/image/300px/svg_to_png/222252/feels.png&disposition=attachment)
 
 ### Persoona
 
-Mauri "Sad Frog" L****n 
+Pekka Pamppu on 20-vuotias Tietotekniikan opiskelija ja Jarnon kurssikaveri. Jarnon kanssa on sovittu etä Pekka toimisi hänen tulevan lopputyönsä vertaisarvioijana, vaikka aihettakaan ei ole vielä hyväksytetty. Pekka opiskelee myös tavoitteenaan valmistua myös 2020 joten hänellä on myös sama tarve löytää lopputyön aihe. Opinnot etenevät omaan tahtiinsa, Pekka osallistuu kursseille myös aina vain kun voi. Pekka käy töissä opiskelun ohella joka vie aikaa Pekan opiskelulta. 
 
-Mauri on 29-vuotias tilastotieteen ja psykologian opiskelija, jonka opinnot ovat jääneet taka-alalle. Elämään on tullut "haastetta" liittymällä osaksi monikansallista "Ases of spaces"-krakkeri ryhmää. Tilatut hyökkäykset kuuluvat Maurin toimenkuvaan.
-
-Arvo: Jos joku maksaa niin tämä poika jaksaa..
+Arvo: Ei tästä kuitenkaan mitään tule...
 
 ### Ryhmä/segmentti:
 
-Pet Capsule-palvelun väärinkäyttäjä
+Asiakas vertaisarvioijan roolissa
 
 ### Välineet ja vehkeet:
 
-I am Avatar!!
+Viimeisimmät tietotekniikan laitteet, yhteydet ja pilvet kuuluvat Pekan työkalupakkiin
+
 
 # Persoona 8
 
