@@ -103,8 +103,7 @@ Valtion viraston toimittamat tiedonkäsittely työkalut, laptop ja internet yhte
 
 # Persoona 5 - Koulutusvastaava
 
-![](https://openclipart.org/image/300px/svg_to_png/181752/womanmoney.png&disposition=attachment)
-![](https://openclipart.org/image/300px/svg_to_png/125035/1299112370.png&disposition=attachment)
+![](https://openclipart.org/image/300px/svg_to_png/161701/oldmanandabook.png&disposition=attachment)
 
 ### Persoona
 
@@ -125,6 +124,7 @@ Käyttää kaikkia mahdollisia tietotekniikan välineitä joita koulutus yksikk�
 # Persoona 6
 
 ![](https://openclipart.org/image/300px/svg_to_png/161701/oldmanandabook.png&disposition=attachment)
+![](https://openclipart.org/image/300px/svg_to_png/181752/womanmoney.png&disposition=attachment)
 
 ### Persoona
 
