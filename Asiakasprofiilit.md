@@ -144,7 +144,7 @@ HoundDog-tutkapanta ja puhelin aplikaatio (Android)
 
   * Pekka Pamppu
 
-Pekka Pamppu on 20-vuotias Tietotekniikan opiskelija ja Jarnon kurssikaveri. Jarnon kanssa on sovittu etä Pekka toimisi hänen tulevan lopputyönsä vertaisarvioijana, vaikka aihettakaan ei ole vielä hyväksytetty. Pekka opiskelee myös tavoitteenaan valmistua myös 2020 joten hänellä on myös sama tarve löytää lopputyön aihe. Opinnot etenevät omaan tahtiinsa, Pekka osallistuu kursseille myös aina vain kun voi. Pekka käy töissä opiskelun ohella joka vie aikaa Pekan opiskelulta. 
+Pekka Pamppu on 20-vuotias Tietotekniikan opiskelija ja Jarnon kurssikaveri. Jarnon kanssa on jo sovittu että Pekka toimisi hänen tulevan lopputyönsä vertaisarvioijana, vaikka aihettakaan ei ole vielä hyväksytetty. Pekka opiskelee myös tavoitteenaan valmistua myös 2020 joten hänellä on myös sama tarve löytää lopputyön aihe. Opinnot etenevät omaan tahtiinsa, Pekka osallistuu kursseille myös aina kun vain voi. Pekka käy töissä opiskelun ohella joka vie aikaa Pekan opiskelulta. 
 
 * Arvo: Ei tästä kuitenkaan mitään tule...
 
