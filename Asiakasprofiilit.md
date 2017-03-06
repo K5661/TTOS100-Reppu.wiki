@@ -246,7 +246,7 @@ Vain välttämättömin tietotekniikka käytössä, pyrkii välttämään viimei
 
   * Matti on JAMK:in yksi tietojärjestelmien ylläpitäjistä. Hänen tehtävänään on pitää huoli että lopputyön tekemiseen tarkoitettu työkalu tule toimimaan ja että sen varmuuuskopiointi toimii oikein. Tarvittaessa hän tulee paikalla tekemään vikaselvityksen ja korjaavat toimenpiteet. Mikäli tilanne on vaikeampi hän toimii yhdyskäytävänä palvelun tuottaneen yrityksen ja JAMKin välillä-
 
-  * Arvo: Kaikki tomii
+  * Arvo: Kaikki toimii
 
 ### Ryhmä/segmentti:
 
