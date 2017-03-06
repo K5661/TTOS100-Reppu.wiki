@@ -99,11 +99,14 @@ Valvova viranomainen
 
 Valtion viraston toimittamat tiedonkäsittely työkalut, laptop ja internet yhteydet. Palvelut eivät ole vielä suuremmissa määrin siirtyneet mobiiliin internettiin. Tietoturva hoituu viraston keskushallinnon määrittelemällä tavalla.
 
+
+
 # Persoona 5 - Koulutusvastaava
 
 ![](https://openclipart.org/image/300px/svg_to_png/181752/womanmoney.png&disposition=attachment)
+![]https://openclipart.org/image/300px/svg_to_png/125035/1299112370.png&disposition=attachment)
 
-e### Persoona
+### Persoona
 
 Jaska Mäkynen
 
