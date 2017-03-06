@@ -68,7 +68,7 @@ Ohjaus tämän kurssin palvelusuunnittelun tekemiseen on kuitenkin rajattu koske
 
 ### Arvot  
 
-Konservatiivinen, mutta kiinnostunut teknologiasta
+Laajasti tietotekniikan alalle kouluttautunut ja nähnyt eri työnantajia. Omaa syvän kokemuksen että selkeän näkemyksen siitä mitä pitää tehdä ja korjata.
 
 ### Ryhmä/segmentti:
 
@@ -157,26 +157,24 @@ Asiakas vertaisarvioijan roolissa
 Viimeisimmät tietotekniikan laitteet, yhteydet ja pilvet kuuluvat Pekan työkalupakkiin
 
 
-# Persoona 8
+# Persoona 8 - Ohjaaja 1
 
 ![](https://openclipart.org/image/300px/svg_to_png/4990/johnny-automatic-Little-Tommy-Grace.png&disposition=attachment)
 
 ### Persoona
 
-Jamppa K. Ukka  
+Janne Mäntynen  
 
-Jamppa on 41-vuotias kukkakauppayrittäjä, jonka sai myrkytyksen tuntemattomasta kasvista. Myrkytyksen seurauksena hän joutui vuodelepoon kuukauden ajaksi (sairaalaan). Juuri nyt Jamppa ei pysyt käyttämään kun oikeaa vasenta kättään, muuten kroppa on turta.
-Jampalla on kotonaan viisi frettiä. (Rambo, Jambo, Sampo, Mambo ja Touko), joita pitää hoitaa päivittäin. Jamppa on saanut avukseen naapurin Jaskan, joka käy päivittäin hoitamassa otukset.  
+Janne on 41-vuotias tietotekniikan lehtori, joka toimii muiden töidensä ohella lopputyön ohjaajana. Ollessaan 1. ohjaaja Jannelle on allokoitu kaikkiaan 18 tuntia ohjausta yhtä työtä kohden. Auttaa opiskelijan lopputyön alkuunja seuraa opiskelijan versioita lopputyön osalta 0.1...0.9:ään asti. Kommentoi oppilaan työtä, mahdollisesti haluaa tallentaa järjestelmään kommentoimansa työ version. Antaa omalta osaltan arvion opiskelijan työstä ja puolustaa sitä arviointi lautakunnalle.  
 
-Arvo: Elämässä tärkeää ovat ystävät ja eläimet
-
+Arvo: Oppilaat pitää saada valmistumaan
 ### Ryhmä/segmentti:
 
-Pet Capsule-palvelun käyttäjä 
+Asiakas ohjaaja 1:n roolissa
 
 ### Välineet ja vehkeet:
 
-Jamppa pysyy käyttämään iPadiä, joka on vuoteen vieressä
+Kaikki tietotekniikan välineet ovat hyödynnettävissä mobiilia ja pilveä myöten. Tarvitsee pareman arviointi työkalun lopputöihin jotta ehtisi lukemaan ja käsittelemään enemmän aiheita.
 
 # Persoona 9
 
