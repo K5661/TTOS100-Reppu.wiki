@@ -202,7 +202,7 @@ Kaikki tarvittavat tietotekniikan välineet ovat käytettävissä, mobiili tekno
 
 Raija Perä
 
-Raija on 48-vuotias Hyvinvointi opintolinjan lehtori. Tottunut tekemään lopputyön arvioinnit kehittämällään tehokkaalla tavalla pohjautuen  mahdollisimman paljon paperi muotoisiin muistikirjoihin. Opintokoordinaattorin työllistäjä sillä Raija ei käytä tietotekniikkaa mihinkään ylimääräiseen toiminteeseen jonka saa toteutettua muuten. Näkee tietotekniikan uhkana omalle uralleen sen vaatiessa huomattavasti aikaa jaresursseja oppia käyttämään ja hyödyntämään sitä.
+Raija on 48-vuotias Hyvinvointi opintolinjan lehtori. Tottunut tekemään lopputyön arvioinnit kehittämällään tehokkaalla tavalla pohjautuen  mahdollisimman paljon paperi muotoisiin muistikirjoihin. Opintokoordinaattorin työllistäjä sillä Raija ei käytä tietotekniikkaa mihinkään ylimääräiseen toiminteeseen jonka saa toteutettua muuten tai saa jonkun muun tekemään kirjaustyön tietojärjestelmiin. Näkee tietotekniikan uhkana omalle uralleen sen vaatiessa huomattavasti aikaa ja resursseja oppia käyttämään ja hyödyntämään sitä. Työaika päättyy klo 16:00 viimeistään, keskenjääneet paperiasiat hoidetaan työaikana.
 
 Arvo: Vanha keino on parempi kuin pussillinen uusia
 
