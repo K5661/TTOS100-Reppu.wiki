@@ -67,7 +67,7 @@ Sidosryhmä | Muuta
 
 Sidosryhmä kuvassa esitetään lopputyön työkaluun liittyvät eri toimijat (actors) 
 
-Sidosryhmäkuva:
+[Sidosryhmäkuva:[embed|https://www.lucidchart.com/documents/view/703d14aa-d266-4db8-bcd5-54fe6f1acdd3]
 [embed|https://www.lucidchart.com/documents/view/703d14aa-d266-4db8-bcd5-54fe6f1acdd3]
 
 ## Asiakaspolku (Customer Journey)
