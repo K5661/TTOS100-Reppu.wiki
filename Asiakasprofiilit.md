@@ -66,7 +66,7 @@ TTOSO800 https://www.youtube.com/watch?v=vT4_wFDZ-xM&list=PLOyRnRI1_Cl4xoc8N6oKO
 
 Ohjaus tämän kurssin palvelusuunnittelun tekemiseen on kuitenkin rajattu koskemaan lopputyön hyväksyntä työkaluun ja sen prosesseihin. Ympäröivä informaatio on hyväksi jotta käsitää mitä kaikkea työkaluun liittyy.
 
-### Arvot  
+* Arvo 
 
 Laajasti tietotekniikan alalle kouluttautunut ja nähnyt eri työnantajia. Omaa syvän kokemuksen että selkeän näkemyksen siitä mitä pitää tehdä ja korjata.
 
@@ -89,7 +89,7 @@ Valtteri Vihinen
 
 Valtteri on 58-vuotias valtionhallinnon yli-tarkastaja. Vastuu alueisiin kuuluu koulutusalojen tilastointi ja suositustasojen määrittäminen oppilaitosten valtionavustuksista ja osuuksista. Mm ammattikorkeakoulujen vuosibudjetointiin hänellä on merkittävä rooli. Pitkän linjan virkamiehenä hän on keskittynyt tiettyihin työkaluihin kuten Exceliin ja Oraclen tietokantoihin jotka ovat olleet hänellä käytössä jo pari vuosikymmentä. Vakaa suoritus hyvksi tunnetuilla menetelmillä ja raportointi ajallaan ovat Valtterin odotuksia ja tavaramerkkejä. Valtteri toivoo saavansa tarkempaa ennustettavuutta keskipitkällä tähtäimellä oppilaiden valmistumis määristä.
 
-Arvo: Konservatiivi
+* Arvo: Konservatiivi
 
 ### Ryhmä/segmentti:
 
@@ -111,7 +111,7 @@ Jaska Mäkynen
 
 Jaska toimii koulutusvastaavana Tietoliikenne tekniikanlaitoksella JAMK:ssa. Hänen tehtäviinsä kuuluu mm lopuutyön ohjajien työaika suunnittelu, insinöörityön aihen hyväksyttäminen opiskelijanm kanssa sekä siihen liittyen valmistumisaikataulun suunnitteleminen kypsyysnäytteen antamisen suhteen.
 
-Arvo: Sijoittuu arvokeskiöön
+* Arvo: Sijoittuu arvokeskiöön
 
 ### Ryhmä/segmentti:
 
@@ -146,7 +146,7 @@ HoundDog-tutkapanta ja puhelin aplikaatio (Android)
 
 Pekka Pamppu on 20-vuotias Tietotekniikan opiskelija ja Jarnon kurssikaveri. Jarnon kanssa on sovittu etä Pekka toimisi hänen tulevan lopputyönsä vertaisarvioijana, vaikka aihettakaan ei ole vielä hyväksytetty. Pekka opiskelee myös tavoitteenaan valmistua myös 2020 joten hänellä on myös sama tarve löytää lopputyön aihe. Opinnot etenevät omaan tahtiinsa, Pekka osallistuu kursseille myös aina vain kun voi. Pekka käy töissä opiskelun ohella joka vie aikaa Pekan opiskelulta. 
 
-Arvo: Ei tästä kuitenkaan mitään tule...
+* Arvo: Ei tästä kuitenkaan mitään tule...
 
 ### Ryhmä/segmentti:
 
@@ -167,7 +167,8 @@ Janne Mäntynen
 
 Janne on 41-vuotias tietotekniikan lehtori, joka toimii muiden töidensä ohella lopputyön ohjaajana. Ollessaan 1. ohjaaja Jannelle on allokoitu kaikkiaan 18 tuntia ohjausta yhtä työtä kohden. Auttaa opiskelijan lopputyön alkuunja seuraa opiskelijan versioita lopputyön osalta 0.1...0.9:ään asti. Kommentoi oppilaan työtä, mahdollisesti haluaa tallentaa järjestelmään kommentoimansa työ version. Antaa omalta osaltan arvion opiskelijan työstä ja puolustaa sitä arviointi lautakunnalle.  
 
-Arvo: Oppilaat pitää saada valmistumaan
+* Arvo: Oppilaat pitää saada valmistumaan
+
 ### Ryhmä/segmentti:
 
 Asiakas ohjaaja 1:n roolissa
