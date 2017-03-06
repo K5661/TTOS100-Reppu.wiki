@@ -28,8 +28,8 @@ JAMK:ssa käytössä monipuoliset tietotekniset välineet. Kotona on myös tieto
 
 ## Persoona
 
-  * Sirpa Selättäjä
-  * Sirpa on 28-vuotias JAMKin ohjelmistotekniikan opiskelija. Hän on alanvaihtaja, sillä hän on aiemmin valmistunut artesaani linjalta, mutta kiinnostunut myöhemmin ohjelmistoista. Vuodet ovat vierähtäneet lasten kanssa kotonakin, mutta nyt kun nuorinkin on koulussa, on aika keskittyä omaan ammatilliseen tulevaisuuteen. Sirpa asuu Vaajakoskella omakotitalossa perheensä kanssa johon kuuluu mies ja kaksi lasta. Hän harrastaa sivutoimista maanviljelyä ja pitää luonnonmukaisuutta merkittävänä tekijänä. Selättäjän suvulla on maatila, joka on ollut Sirpan viljeltävänä viimeiset 5 vuotta. Tila aiotaan pitää suvussa mutta Sirpan opiskelujen suhteen on aika miettiä lopputyön aihetta ja sen hyväksyttämistä. Aikaa on vielä sen tekemiseen kaksi vuotta, mutta Sirpa on päättänyt aloittaa sen ajoissa.
+  * Sirpa Selittäjä
+  * Sirpa on 28-vuotias JAMKin ohjelmistotekniikan opiskelija. Hän on alanvaihtaja, sillä hän on aiemmin valmistunut artesaani linjalta, mutta kiinnostunut myöhemmin ohjelmistoista. Vuodet ovat vierähtäneet lasten kanssa kotonakin, mutta nyt kun nuorinkin on koulussa, on aika keskittyä omaan ammatilliseen tulevaisuuteen. Sirpa asuu Vaajakoskella omakotitalossa perheensä kanssa johon kuuluu mies ja kaksi lasta. Hän harrastaa sivutoimista maanviljelyä ja pitää luonnonmukaisuutta merkittävänä tekijänä. Selittäjän suvulla on maatila, joka on ollut Sirpan viljeltävänä viimeiset 5 vuotta. Tila aiotaan pitää suvussa mutta Sirpan opiskelujen suhteen on aika miettiä lopputyön aihetta ja sen hyväksyttämistä. Aikaa on vielä sen tekemiseen kaksi vuotta, mutta Sirpa on päättänyt aloittaa sen ajoissa.
 
   * Arvo: Avoin etsijä
 
@@ -48,7 +48,8 @@ Tietotekniikka on hallussa, kotoa löytyy välineet myös. Netin käytössä suv
 
 # Persoona 3
 
-![](https://openclipart.org/image/300px/svg_to_png/201539/diamonds-and-money.png&disposition=attachment)
+![](https://openclipart.org/image/300px/svg_to_png/7725/Gerald-G-Man-Face-6-World-Label-2.png&disposition=attachment
+)
 
 ### Persoona
 
@@ -73,7 +74,8 @@ Käytössä yleensä kannettava tietokone (PC)
 
 # Persoona 4
 
-![](https://openclipart.org/image/300px/svg_to_png/7725/Gerald-G-Man-Face-6-World-Label-2.png&disposition=attachment)
+![](https://openclipart.org/image/300px/svg_to_png/201539/diamonds-and-money.png&disposition=attachment)
+https://openclipart.org/image/300px/svg_to_png/7725/Gerald-G-Man-Face-6-World-Label-2.png&disposition=attachment
 
 ### Persoona
 
