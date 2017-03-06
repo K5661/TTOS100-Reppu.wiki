@@ -56,7 +56,7 @@ Tietotekniikka on hallussa, kotoa löytyy välineet myös. Netin käytössä suv
 Karo Saharinen, M.Eng
 
 (JAMK, Vanhempi luennoitsija)
-Palvelun varsinainen tilaaja sekä osin asiakas. Toimii JAMK:ssa kyber turvallisuuden koordinaattorina ja on tekemisissä loppututkintojen hyväksynnän kanssa. Edustaa siten myös töiden ohjaajien näkemystä tässä palvelussa. Tavoitteena on saada lopputyö prosesissa ja arvioinnista mahdollisimman sujuva ja pyrkiä siirtymään mahdollisimman pitkälle digitaalisuuteen.
+Palvelun varsinainen tilaaja sekä myös asiakas. Toimii JAMK:ssa kyber turvallisuuden koordinaattorina ja on tekemisissä loppututkintojen hyväksynnän kanssa. Edustaa siten myös töiden ohjaajien näkemystä tässä palvelussa. Tavoitteena on saada lopputyö prosesissa ja arvioinnista mahdollisimman sujuva ja pyrkiä siirtymään mahdollisimman pitkälle digitaalisuuteen.
 
 Karo on luonut loppututkinnon arviointi työkalun (PHP-pohjainen) joka pohjautuu käytössä olevaan arviointi menetelmään jossa insinöörityö jaetaan arviointi alueisiin ja pisteytetään alue kerrallaan (http://student.labranet.jamk.fi/%7Esahka/ont/feedback_generator_amk.php). 
 
