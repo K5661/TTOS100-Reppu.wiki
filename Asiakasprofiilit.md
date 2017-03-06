@@ -15,7 +15,7 @@ Työn takia hänellä on haasteita sovittaa opiskelu ja työelämä. Asiaa helpo
 
 ### Ryhmä/segmentti:
 
-Varma asiakas mutta omaa rajoitteita värisokeutensa kannalta
+Tuleva asiakas mutta omaa rajoitteita värisokeutensa kannalta
 
 ### Välineet ja vehkeet:
 
@@ -35,7 +35,7 @@ JAMK:ssa käytössä monipuoliset tietotekniset välineet. Kotona on myös tieto
 
 ### Ryhmä/segmentti:
 
-Varma asiakas
+Tuleva asiakas
 
 
 
@@ -87,19 +87,19 @@ Tuntee ja tietää informaatio teknologian mahdollisuudet ja rajoitukset hyvin. 
 
 Valtteri Vihinen
 
-Valtteri on 58-vuotias valtionhallinnon yli-tarkastaja. Vastuu alueisiin kuuluu koulutusalojen tilastointi ja suositustasojen määrittäminen oppilaitosten valtionavustuksista ja osuuksista. Mm ammattikorkeakoulujen vuosibudjetointiin hänellä on merkittävä rooli. Pitkän linjan virkamiehenä hän on keskittynyt tiettyihin työkaluihin kuten Exceliin ja Oraclen tietokantoihin jotka ovat olleet hänellä käytössä jo pari vuosikymmentä. Vakaa suoritus hyvksi tunnetuilla menetelmillä ja raportointi ajallaan ovat Valttein tavaramerkkejä. Valtteri toivoo saavansa tarkempaa ennustettavuutta keskipitkällä tähtäimellä oppilaiden valmistumis määristä.
+Valtteri on 58-vuotias valtionhallinnon yli-tarkastaja. Vastuu alueisiin kuuluu koulutusalojen tilastointi ja suositustasojen määrittäminen oppilaitosten valtionavustuksista ja osuuksista. Mm ammattikorkeakoulujen vuosibudjetointiin hänellä on merkittävä rooli. Pitkän linjan virkamiehenä hän on keskittynyt tiettyihin työkaluihin kuten Exceliin ja Oraclen tietokantoihin jotka ovat olleet hänellä käytössä jo pari vuosikymmentä. Vakaa suoritus hyvksi tunnetuilla menetelmillä ja raportointi ajallaan ovat Valtterin odotuksia ja tavaramerkkejä. Valtteri toivoo saavansa tarkempaa ennustettavuutta keskipitkällä tähtäimellä oppilaiden valmistumis määristä.
 
-Arvo: uskalikko
+Arvo: Konservatiivi
 
 
 
 ### Ryhmä/segmentti:
 
-Mahdollinen PetCapsule-asiakas
+Valvova viranomainen
 
 ### Välineet ja vehkeet:
 
-Vehkeet kunnossa!
+Valtion viraston toimittamat tiedonkäsittely työkalut, laptop ja internet yhteydet. Palvelut eivät ole vielä suuremmissa määrin siirtyneet mobiiliin internettiin. Tietoturva hoituu viraston keskushallinnon määrittelemällä tavalla.
 
 # Persoona 5
 
