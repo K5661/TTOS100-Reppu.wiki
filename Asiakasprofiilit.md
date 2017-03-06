@@ -15,7 +15,7 @@ Työn takia hänellä on haasteita sovittaa opiskelu ja työelämä. Asiaa helpo
 
 ### Ryhmä/segmentti:
 
-Tuleva asiakas mutta omaa rajoitteita värisokeutensa kannalta
+Lopputyön osalta tuleva asiakas
 
 ### Välineet ja vehkeet:
 
@@ -35,7 +35,7 @@ JAMK:ssa käytössä monipuoliset tietotekniset välineet. Kotona on myös tieto
 
 ### Ryhmä/segmentti:
 
-Tuleva asiakas
+Loputyön osalta tuleva asiakas
 
 
 
@@ -72,7 +72,7 @@ Konservatiivinen, mutta kiinnostunut teknologiasta
 
 ### Ryhmä/segmentti:
 
-Tilaaja
+Tilaaja ja asiakas
 
 ### Välineet ja vehkeet:
 
@@ -93,7 +93,7 @@ Arvo: Konservatiivi
 
 ### Ryhmä/segmentti:
 
-Valvova viranomainen
+Valvova viranomainen ja asiakas
 
 ### Välineet ja vehkeet:
 
@@ -115,26 +115,24 @@ Arvo: Sijoittuu arvokeskiöön
 
 ### Ryhmä/segmentti:
 
-Koulutusvastaava
+Koulutusvastaava ja asiakas
 
 ### Välineet ja vehkeet:
 
 Käyttää kaikkia mahdollisia tietotekniikan välineitä joita koulutus yksikkö pystyy tarjoamaan, myös mobiileja ja pilvipalveluita työssään. 
 
-# Persoona 6
+# Persoona 6 - Opintokoordinaattori
 
-![](https://openclipart.org/image/300px/svg_to_png/161701/oldmanandabook.png&disposition=attachment)
 ![](https://openclipart.org/image/300px/svg_to_png/181752/womanmoney.png&disposition=attachment)
 
 ### Persoona
 
-Kalervo Pulsu
-Kalervo on 72-vuotias eläkeläinen, joka harrastaa kalastusta ja on myös innokas metsämies.
-Metsästyskaverina Kalervolla on verikoira Keijo. Keijo mekkaloi luonteensa mukaisesti äänekkäästi hakkuen, joten sille on rakennettu äänieristetty häkki. Keijo on myös innokas järsimään ympäristöään. Kalervolla on todettu värisokeus, joka joissain tilanteissa hankaloittaa elämää.   
+Maarit Härkönen
+Maarit toimii opintokoordinaattorina JAMK:ssa. Tehtäviin kuuluu opiskelijoiden avustaminen lopputyön järjestelmiin saamisessa että myös seminaaritilan varaamiset. Myös opettajien avustamiset mm Urkund tunnusten ym saamiselle kuluvat toimenkuvaan. Opintokoordinaattori vastaa jo oppilaan hakemisvaiheessa tämän tietojen tallettamisesta JAMK:in järjestelmiin sekä opiskelun aikana tomivat yhdyslinkkinä eri opiskelijoihin liittyviin asioihin (opiskelija etuudet, etc). 
 
 ### Ryhmä/segmentti:
 
-Mahdollinen Pet Capsule-käyttäjä
+Opintokoordinaattori ja asiakas
 
 ### Välineet ja vehkeet:
 
