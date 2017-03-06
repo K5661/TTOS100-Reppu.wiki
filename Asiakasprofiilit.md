@@ -66,9 +66,7 @@ TTOSO800 https://www.youtube.com/watch?v=vT4_wFDZ-xM&list=PLOyRnRI1_Cl4xoc8N6oKO
 
 Ohjaus tämän kurssin palvelusuunnittelun tekemiseen on kuitenkin rajattu koskemaan lopputyön hyväksyntä työkaluun ja sen prosesseihin. Ympäröivä informaatio on hyväksi jotta käsitää mitä kaikkea työkaluun liittyy.
 
-* Arvo 
-
-Laajasti tietotekniikan alalle kouluttautunut ja nähnyt eri työnantajia. Omaa syvän kokemuksen että selkeän näkemyksen siitä mitä pitää tehdä ja korjata.
+* Arvo: Laajasti tietotekniikan alalle kouluttautunut ja nähnyt eri työnantajia. Omaa syvän kokemuksen että selkeän näkemyksen siitä mitä pitää tehdä ja korjata.
 
 ### Ryhmä/segmentti:
 
@@ -175,7 +173,8 @@ Asiakas ohjaaja 1:n roolissa
 
 ### Välineet ja vehkeet:
 
-Kaikki tietotekniikan välineet ovat hyödynnettävissä mobiilia ja pilveä myöten. Tarvitsee pareman arviointi työkalun lopputöihin jotta ehtisi lukemaan ja käsittelemään enemmän aiheita.
+Kaikki tietotekniikan välineet ovat hyödynnettävissä mobiilia ja pilveä myöten. Tarvitsee lisää tehokkuutta paremman arviointi työkalun muodossa lopputöihin jotta ehtisi lukemaan ja käsittelemään enemmän aiheita.
+
 
 # Persoona 9
 
