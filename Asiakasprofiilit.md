@@ -157,7 +157,7 @@ Viimeisimmät tietotekniikan laitteet, yhteydet ja pilvet kuuluvat Pekan työkal
 
 # Persoona 8 - Ohjaaja 1
 
-![](https://openclipart.org/image/300px/svg_to_png/4990/johnny-automatic-Little-Tommy-Grace.png&disposition=attachment)
+![](https://openclipart.org/image/300px/svg_to_png/194072/head-of-tux-red.png&disposition=attachment)
 
 ### Persoona
 
@@ -176,22 +176,20 @@ Asiakas ohjaaja 1:n roolissa
 Kaikki tietotekniikan välineet ovat hyödynnettävissä mobiilia ja pilveä myöten. Tarvitsee lisää tehokkuutta paremman arviointi työkalun muodossa lopputöihin jotta ehtisi lukemaan ja käsittelemään enemmän aiheita.
 
 
-# Persoona 9
+# Persoona 9 - Ohjaaja 2
 
-![](https://openclipart.org/image/300px/svg_to_png/81991/knitting-granny.png&disposition=attachment)
+![](https://openclipart.org/image/300px/svg_to_png/194071/head-of-tux-pink.png&disposition=attachment)
 
 ### Persoona
 
-Eliisa Avanto
+Mika Montonen
 
-Eliisa on 85-vuotias vanharouva, joka harrastaa kudontaa. Eliisa oli nuoruudessaan töissä Berliinin eläintarhassa, josta hänelle jäi into huolehtia eläimistä. Lastenlapset tuovat usein otuksiaan Eliisan luo hoitoon, koska hänelle siitä on pelkästään iloa. Lapset ovat kuitenkin hieman huolestuneita, mitä otuksille ja Eliisalle kuuluu. Eliisa itse ei perusta liian hienoista välineistä, mutta pitää esim. videopuhelua mukavana ajatuksena (kunhan hän itse saa päättää!)
+Mika on 55 vuotias vanhempi lehtori JAMK:ssa ja hoitaa mm lopputyön Ohjaaja 2 tehtäviä. Hänelle on siis allokoitu 2 tuntia lopputyön arviointia ja ohjausta. Käytännössä tämä tarkoittaa v0.9 ja siitä etenpäin olevien versioiden arviointia. Mika tarvitsisi myös työhönsä lopputyön prosessointiin työkalua, joka pitäisi hänen puolestaan huolta mm arviointiin tulevien töiden saapumisesta hänelle, niiden ajallisesta priorisoinnista ja raportoinnista.
 
-Arvo: Jänikset maailman kartalle!
+Arvo: Saadaan kaikki valmistumaan
 
 ### Ryhmä/segmentti:
-
-Pet Capsule-palvelun käyttäjä ? 
+Asiakas Ohjaaja2 tominten puolelta
 
 ### Välineet ja vehkeet:
-
-Eliisa voi osallistua videopuheluun, kunhan se on riittävän yksinkertaista
+Kaikki tarvittavat tietotekniikan välineet ovat käytettävissä, mobiili teknologian kanssa on hieman haasteita UI pisteiden ollessa kovin pieniä kosktetusnäytöillä
