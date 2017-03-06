@@ -91,8 +91,6 @@ Valtteri on 58-vuotias valtionhallinnon yli-tarkastaja. Vastuu alueisiin kuuluu 
 
 Arvo: Konservatiivi
 
-
-
 ### Ryhmä/segmentti:
 
 Valvova viranomainen
@@ -101,26 +99,25 @@ Valvova viranomainen
 
 Valtion viraston toimittamat tiedonkäsittely työkalut, laptop ja internet yhteydet. Palvelut eivät ole vielä suuremmissa määrin siirtyneet mobiiliin internettiin. Tietoturva hoituu viraston keskushallinnon määrittelemällä tavalla.
 
-# Persoona 5
+# Persoona 5 - Koulutusvastaava
 
 ![](https://openclipart.org/image/300px/svg_to_png/181752/womanmoney.png&disposition=attachment)
 
 e### Persoona
 
-Maija Laatikka
-Maija on 34-vuotias 
-tilapalveluasiantuntija 
-Latopolis Oy tilapalvelu-
-yhtiössä. Maija asuu Jyväskylässä harrastaa rivitanssia ja viinin tekoa, joista julkaisee blogia. 
-Vapaa-ajallaan hän myös lenkittää naapurien koira, koska omistajat ovat vanhoja ihmisiä-
+Jaska Mäkynen
+
+Jaska toimii koulutusvastaavana Tietoliikenne tekniikanlaitoksella JAMK:ssa. Hänen tehtäviinsä kuuluu mm lopuutyön ohjajien työaika suunnittelu, insinöörityön aihen hyväksyttäminen opiskelijanm kanssa sekä siihen liittyen valmistumisaikataulun suunnitteleminen kypsyysnäytteen antamisen suhteen.
 
 Arvo: Sijoittuu arvokeskiöön
 
 ### Ryhmä/segmentti:
 
-Pet Capsule-hoitokotiyrittäjä ?
+Koulutusvastaava
 
 ### Välineet ja vehkeet:
+
+Käyttää kaikkia mahdollisia tietotekniikan välineitä joita koulutus yksikkö pystyy tarjoamaan, myös mobiileja ja pilvipalveluita työssään. 
 
 # Persoona 6
 
