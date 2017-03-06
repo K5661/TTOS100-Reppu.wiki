@@ -46,19 +46,25 @@ Tietotekniikka on hallussa, kotoa löytyy välineet myös. Netin käytössä suv
 
 
 
-# Persoona 3
+# Tilaaja - Persoona 3
 
 ![](https://openclipart.org/image/300px/svg_to_png/7725/Gerald-G-Man-Face-6-World-Label-2.png&disposition=attachment
 )
 
 ### Persoona
 
-Simo Selin
+Karo Saharinen, M.Eng
 
-(OKM, ELY-keskus, KS-Liitto,…)
-Hän on 55 vuotias valtiotieteen maisteri. Hän toimii erityisasiantuntijan tms. tehtävissä ja raportoi Valvirialle turvallisuus/hygienia tarkastuksista. Simo asuu kaupungissa. Hän hölkkää ja käy vaimon kanssa joskus konserteissa. Hän on aktiivinen eläinoikeusaktiivi. Valtion aluehallinnon ja hallinnon muutos on suuri kiinnostuksen kohde. 
+(JAMK, Vanhempi luennoitsija)
+Palvelun varsinainen tilaaja sekä osin asiakas. Toimii JAMK:ssa kyber turvallisuuden koordinaattorina ja on tekemisissä loppututkintojen hyväksynnän kanssa. Edustaa siten myös töiden ohjaajien näkemystä tässä palvelussa. Tavoitteena on saada lopputyö prosesissa ja arvioinnista mahdollisimman sujuva ja pyrkiä siirtymään mahdollisimman pitkälle digitaalisuuteen.
 
-Simolla on rotukoira Aasian hirvikoira Kalle, ja kääpiösnautseri Köntsä 
+Karo on luonut loppututkinnon arviointi työkalun (PHP-pohjainen) joka pohjautuu käytössä olevaan arviointi menetelmään jossa insinöörityö jaetaan arviointi alueisiin ja pisteytetään alue kerrallaan (http://student.labranet.jamk.fi/%7Esahka/ont/feedback_generator_amk.php). 
+
+Karo on myös talletuttanut tehtävänantoon liittyen ainakin kaksi Youtube videota kursseille:
+TTOSO100 https://www.youtube.com/watch?v=XwVpTjXhjJM&index=1&list=PLOyRnRI1_Cl4xoc8N6oKOG4i-c_7I8LYs 
+TTOSO800 https://www.youtube.com/watch?v=vT4_wFDZ-xM&list=PLOyRnRI1_Cl4xoc8N6oKOG4i-c_7I8LYs&index=2)
+
+Ohjaus tämän kurssin palvelusuunnittelun tekemiseen on kuitenkin rajattu koskemaan lopputyön hyväksyntä työkaluun ja sen prosesseihin. Ympäröivä informaatio on hyväksi jotta käsitää mitä kaikkea työkaluun liittyy.
 
 ### Arvot  
 
@@ -66,16 +72,16 @@ Konservatiivinen, mutta kiinnostunut teknologiasta
 
 ### Ryhmä/segmentti:
 
-Viranomainen
+Tilaaja
 
 ### Välineet ja vehkeet:
 
-Käytössä yleensä kannettava tietokone (PC)
+Tuntee ja tietää informaatio teknologian mahdollisuudet ja rajoitukset hyvin. Käyttää kaikkia soveltuvia tietotekniikan työvälineitä, mukaan lukien mobiili ja pilvi teknologiat tietoturva asioineen.
+
 
 # Persoona 4
 
 ![](https://openclipart.org/image/300px/svg_to_png/201539/diamonds-and-money.png&disposition=attachment)
-https://openclipart.org/image/300px/svg_to_png/7725/Gerald-G-Man-Face-6-World-Label-2.png&disposition=attachment
 
 ### Persoona
 
