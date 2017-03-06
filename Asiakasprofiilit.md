@@ -193,3 +193,21 @@ Asiakas Ohjaaja2 tominten puolelta
 
 ### Välineet ja vehkeet:
 Kaikki tarvittavat tietotekniikan välineet ovat käytettävissä, mobiili teknologian kanssa on hieman haasteita UI pisteiden ollessa kovin pieniä kosktetusnäytöillä
+
+# Persoona 10 - Uhka
+
+![](https://openclipart.org/image/300px/svg_to_png/127621/24.png&disposition=attachment)
+
+### Persoona
+
+Raija Perä
+
+Raija on 48-vuotias Hyvinvointi opintolinjan lehtori. Tottunut tekemään lopputyön arvioinnit kehittämällään tehokkaalla tavalla pohjautuen  mahdollisimman paljon paperi muotoisiin muistikirjoihin. Opintokoordinaattorin työllistäjä sillä Raija ei käytä tietotekniikkaa mihinkään ylimääräiseen toiminteeseen jonka saa toteutettua muuten. Näkee tietotekniikan uhkana omalle uralleen sen vaatiessa huomattavasti aikaa jaresursseja oppia käyttämään ja hyödyntämään sitä.
+
+Arvo: Vanha keino on parempi kuin pussillinen uusia
+
+### Ryhmä/segmentti:
+Uhka tietotekniikan hyödyntämisen kannalta, mahdollisuuksien rajoissa pyrkii hidastamaan uusien asioiden käytöönottoa.
+
+### Välineet ja vehkeet:
+Vain välttämättömin tietotekniikka käytössä, pyrkii välttämään viimeisen asti uusien versioiden käyttöönottoa. Tietotekniikka vaatii lisää tehokkuutta tekemiseen joka ei ole tavoitteena.
