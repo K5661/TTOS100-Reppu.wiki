@@ -1,0 +1,1 @@
+Mockup toteutus ~10 näkymää
