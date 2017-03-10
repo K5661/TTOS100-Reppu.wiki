@@ -1,0 +1,1 @@
+Yleinen toiminnallinen vaatimus 10
