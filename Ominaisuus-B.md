@@ -1,0 +1,1 @@
+Ominaisuus B
