@@ -1,0 +1,1 @@
+Ei toiminnallinen tietoturva vaatimus 2
