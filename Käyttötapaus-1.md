@@ -16,8 +16,6 @@ Käyttötapaus 1: Oppilaan JALOon rekisteröityminen
 | 11. JALO pyytää syöttämään annettuun puhelinnumeroon lähetettävän varmistus koodin|JALO|
 | 12. Oppilas syöttää kännykkäänsä tulleen viestin koodin|Oppilas|
 | 12. JALO ilmoittaa onnistuneesta rekisteröinnistä käyttäjälle |JALO|
-
-
 |  |  | 
 | 1.1. Osoitteen uudelleen syöttö jos sen menee väärin| Oppilas|
 | 2.1. Mikäli JALOssa on jo oppilaan tunnus tarjotaan kirjautumis kentät oppilaalle (tunus, salasana)| Oppilas|
