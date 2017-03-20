@@ -1,4 +1,4 @@
-Palvelupolku calitun sidoryhmä kannalta: lopputyötä tekevä opiskelija
+Palvelupolku valitun sidoryhmä kannalta: lopputyötä tekevä opiskelija
 
 Jarmon lopputyön perustaminen JALO:oon (JAMK Lopputyö tietokanta), ohjaajien varaukset, ohjaajien kommentoinnit, kielen tarkistuttaminen,  seminaari, hyväksyttäminen ja tietojen tallentaminen JALO:oon swimlane -formaattia käyttäen.
 
