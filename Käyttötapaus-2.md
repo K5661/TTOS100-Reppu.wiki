@@ -5,8 +5,7 @@ Lopputyön kommentointi ja hyväksyttäminen JALOn kautta
 
 | Lopputyön kommentointi ja hyväksyttäminen JALOn kautta| Ohjaavat henkilöt          |
 | :-------------|:-------------|
-| Oppilas|
-| :-------------|:-------------|
+| **Oppilas**|
 | 1. Sisällysluettelon hyväksyttäminen|Ohjaaja 1|
 | 2. Versioiden 0.1 - 0.9 kommentoinnit ja hyväksyttäminen|Ohjaaja 1| 
 | 3. Versioiden 0.9 - 1.0 kommentoinnit ja hyväksyttäminen|Ohjaaja 1 ja Ohjaaja 2|
