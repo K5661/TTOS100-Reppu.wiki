@@ -1,6 +1,6 @@
 Käyttötapaus 2: Oppilaan aiheen hyväksyttäminen JALOn kautta.
 
-| Lopputyön aiheen hyväksyttäminen JALOn kautta| Ohjaavat henkilöt          |
+| Lopputyön aiheen hyväksyttäminen JALOn kautta| Actor, toimiva osapuoli         |
 | :-------------|:-------------|
 | **Oppilas**|
 | 1. Aiheen etsiminen|Oppilas|
