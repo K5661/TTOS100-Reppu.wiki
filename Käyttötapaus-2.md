@@ -4,10 +4,10 @@ Käyttötapaus 2: Oppilaan aiheen hyväksyttäminen JALOn kautta.
 | :-------------|:-------------|
 | **Oppilas**|
 | 1. Aiheen etsiminen|Oppilas|
-| 2. Aiheen tallentaminen JALOon selaimen UI:tä käyttäen|Oppilas|
-| 3. Tieto tallennetusta aiheesta lähetetään JALOn toimesta spostilla ohjaajille |Valvoja, Ohjaaja 1| 
+| 2. Aiheen syöttäminen ja tallentaminen JALOon selaimen UI:tä käyttäen|Oppilas|
+| 3. Tieto tallennetusta aiheesta lähetetään JALOn toimesta spostilla ohjaajille |JALO| 
 | 4. Ohjaajat kirjautuvat järjestelmään ja aihe rekisteröityy Jaloon jos ohjaajat hyväksyvät aiheen|Valvoja, Ohjaaja 1|
-| 5. JALO lähettää oppilaalle tiedon spostilla hyväksytystä aiheesta| Oppilas|
+| 5. JALO lähettää oppilaalle tiedon spostilla hyväksytystä aiheesta| JALO|
 | 5. Oppilas kirjautuu järjestelmään nähdäkseen mahdolliset kommentit ja ohjauksen Valvojalta tai Ohjaajalta| Oppilas|
 |  |  |
 | 4.1. Aiheen muokkaaminen mikäli se hylätään| Oppilas|
