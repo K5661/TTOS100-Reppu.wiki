@@ -1,6 +1,6 @@
 Käyttötapaus 1: Oppilaan JALOon rekisteröityminen
 
-| Oppilaan JALOon rekisteröityminen| Ohjaavat henkilöt          |
+| Oppilaan JALOon rekisteröityminen| Osapuoli joka tekee toiminteen          |
 | :-------------|:-------------|
 | **Oppilas**|
 | 1. JALOn www-osoitteeseen meneminen selaimella (www.jamk-jalo.fi) |Oppilas|
