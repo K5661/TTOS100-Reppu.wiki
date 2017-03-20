@@ -1,3 +1,31 @@
 Käyttötapaus 1: Oppilaan JALOon rekisteröityminen
 
+| Oppilaan JALOon rekisteröityminen| Ohjaavat henkilöt          |
+| :-------------|:-------------|
+| **Oppilas**|
+| 1. JALOn www-osoitteeseen meneminen selaimella (www.jamk-jalo.fi)|Oppilas|
+| 2. JALOn tunnistaa käyttäjällä olevan JAMK:n järjestelmän tunnus mutta tunnus puuttuu JALOsta|JALO|
+| 3. JALO tarjoaa automaattisesti uuden käyttäjän kirjautumista JALOon|JALO|
+| 4. Käyttäjätunnuksen valinta (JALO ehdottaa järjestelmän puolelta jo käytössä olevaa JAMK tunnusta) |Oppilas| 
+| 5. Oppilas antaa käyttäjätunnuksen|Oppilas|
+| 6. JALO kysyy käyttäjältä osoitteet ja puhelinnumeron|JALO|
+| 7. Oppilas syöttää osoitteet ja puhelinnumeron|Oppilas|
+| 8. JALO kysyy salasanan määrittämistä|Oppilas|
+| 9. Oppilas syöttää kahteen kenttään uuden salasanansa| Oppilas|
+| 10. JALO hyväksyy salasanan|JALO|
+| 11. JALO pyytää syöttämään annettuun puhelinnumeroon lähetettävän varmistus koodin|JALO|
+| 12. Oppilas syöttää kännykkäänsä tulleen viestin koodin|Oppilas|
+| 12. JALO ilmoittaa onnistuneesta rekisteröinnistä käyttäjälle |JALO|
+
+
+|  |  |
+| 1.1. Osoitteen uudelleen syöttö jos sen menee väärin| Oppilas|
+| 2.1. Mikäli JALOssa on jo oppilaan tunnus tarjotaan kirjautumis kentät oppilaalle (tunus, salasana)| Oppilas|
+| 5.1. Mikäli oppilas valitsee tunnuksen joka on jo olemassa pyydetään antamaan uusi|Oppilas|
+| 7.1. Tyhjät kentät tai ei-sallitut merkit puhelinnumero kentässä antavat ilmoiuksen virheestä ja vaatimuksen tarkistaa kentät|Oppilas|
+| 9.1. Kahden kentän sisällön ollessa erilaiset antaa JALO virhe imoituksen ja pyytää tarkistamaan alemman kentän |Oppilas|
+| 12.1.Jos koodi ei vastaa JALOn omaa koodia, annetaan virhe ilmoitus ja pyydetään syöttämään koodi uudelleen |Oppilas|
+| 12.2.Jos koodi menee kolmesti väärin tarjoaa JALO uuden koodin lähettämistä |Oppilas|
+| 12.3.Oppilas saa uuden koodin puhelimeensa ja syöttää se JALOon|Oppilas|
+
 https://www.lucidchart.com/publicSegments/view/403732b1-d8dd-468a-9ab3-c3ff46940f72/image.png
