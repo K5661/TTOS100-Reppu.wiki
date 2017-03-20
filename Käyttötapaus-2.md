@@ -1,22 +1,22 @@
-Käyttötapaus 2: Oppilaan lopputyön hyväksyttäminen JALOn kautta, arvioinnin kanssa.
+Käyttötapaus 2: Oppilaan aiheen hyväksyttäminen JALOn kautta.
 
-Lopputyön kommentointi ja hyväksyttäminen JALOn kautta
-
-
-| Lopputyön kommentointi ja hyväksyttäminen JALOn kautta| Ohjaavat henkilöt          |
+| Lopputyön aiheen hyväksyttäminen JALOn kautta| Ohjaavat henkilöt          |
 | :-------------|:-------------|
 | **Oppilas**|
-| 1. Aiheen hyväksyttäminen|Ohjaaja 1, Valvoja|
-| 2. Sisällysluettelon hyväksyttäminen|Ohjaaja 1|
-| 3. Versioiden 0.1 - 0.9 kommentoinnit ja hyväksyttäminen|Ohjaaja 1| 
-| 4. Versioiden 0.9 - 1.0 kommentoinnit ja hyväksyttäminen|Ohjaaja 1, Ohjaaja 2, Kielen tarkastaja|
-| 5. Arviointi| Ohjaaja 1, Ohjaaja 2, Kielen tarkastaja, Vertaisarvioija|
-|  |
-| 1.1. Uudelleen hyväksyttäminen| Ohjaaja 1|
-| 2.1. Uudelleen hyväksyttäminen| Ohjaaja 1|
-| 3.1. Uudelleen hyväksyttäminen| Ohjaaja 1|
-| 4.1 Uudelleen hyväksyttäminen|Ohjaaja 1|
-| 4.2 Uudelleen hyväksyttäminen|Ohjaaja 2|
-| 4.3 Uudelleen hyväksyttäminen|Kielen tarkastaja|
+| 1. Aiheen etsiminen|Oppilas|
+| 2. Aiheen tallentaminen JALOon selaimen UI:tä käyttäen|Oppilas 1|
+| 3. Tieto tallennetusta aiheesta lähetetään JALOn toimesta spostilla ohjaajille |Valvoja, Ohjaaja 1| 
+| 4. Ohjaajat kirjautuvat järjestelmään ja hyväksyvät aiheen rekisteröimällä sen JALOon|Valvoja, Ohjaaja 1|
+| 5. JALO lähettää oppilaalle tiedon hyväksytystä aiheesta| Oppilas|
+| 5. Oppilas kirjautuu järjestelmään nähdäkseen mahdolliset kommentit ja ohjauksen Valvojalta tai Ohjaajalta| Oppilas|
 
-https://www.lucidchart.com/publicSegments/view/a3b07086-7de3-47f5-9eb4-372ce488eeca/image.png
+|  |
+| 4.1. Aiheen muokkaaminen mikäli se hylätään| Oppilas|
+| 4.2. Aiheen uudelleen hyväksyttämiseen lähettäminen| Oppilas|
+| 4.3. Ohjaajien uudelleen tarkastus aiheen suhteen|Valvoja, Ohjaaja 1|
+| 4.4. Mikäli edelleen hylkäys oppilaan tulee ottaa yhteyttä Ohjaaja 1:een lähempää ohjausta varten|Ohjaaja 1|
+| 4.5. Aiheen uudelleen talletus järjestelmään hyväksyttäväksi|Valvoja, Ohjaaja 1|
+| 4.6. Aiheen hyväksyntä|Valvoja, Ohjaaja 1|
+
+
+https://www.lucidchart.com/publicSegments/view/403732b1-d8dd-468a-9ab3-c3ff46940f72/image.png
