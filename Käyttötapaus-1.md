@@ -3,7 +3,7 @@ Käyttötapaus 1: Oppilaan JALOon rekisteröityminen
 | Oppilaan JALOon rekisteröityminen| Ohjaavat henkilöt          |
 | :-------------|:-------------|
 | **Oppilas**|
-| 1. JALOn www-osoitteeseen meneminen selaimella (www.jamk-jalo.fi)|Oppilas|
+| 1. JALOn www-osoitteeseen meneminen selaimella (www.jamk-jalo.fi) |Oppilas|
 | 2. JALOn tunnistaa käyttäjällä olevan JAMK:n järjestelmän tunnus mutta tunnus puuttuu JALOsta|JALO|
 | 3. JALO tarjoaa automaattisesti uuden käyttäjän kirjautumista JALOon|JALO|
 | 4. Käyttäjätunnuksen valinta (JALO ehdottaa järjestelmän puolelta jo käytössä olevaa JAMK tunnusta) |Oppilas| 
