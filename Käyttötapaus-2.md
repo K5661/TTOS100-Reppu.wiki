@@ -19,4 +19,4 @@ Lopputyön kommentointi ja hyväksyttäminen JALOn kautta
 | 4.2 Uudelleen hyväksyttäminen|Ohjaaja 2|
 | 4.3 Uudelleen hyväksyttäminen|Kielen tarkastaja|
 
-https://www.lucidchart.com/publicSegments/view/526a5e86-cb10-4c81-8133-f7d240565450/image.png
+https://www.lucidchart.com/publicSegments/view/a3b07086-7de3-47f5-9eb4-372ce488eeca/image.png
