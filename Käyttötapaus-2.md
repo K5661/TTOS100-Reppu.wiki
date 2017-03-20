@@ -1,7 +1,7 @@
 Käyttötapaus 2: Oppilaan lopputyön hyväksyttäminen JALOn kautta, arvioinnin kanssa.
 
 Lopputyön kommentointi ja hyväksyttäminen JALOn kautta
-   *1. Lopputyöaiheen hyväksyttäminen JALOn kautta Ohjaaja 1 ja Valvoja
+ 1. Lopputyöaiheen hyväksyttäminen JALOn kautta Ohjaaja 1 ja Valvoja
    * 2. Sisällysluettelon hyväksyttäminen - Ohjaaja 1 kanssa
    * 3. Versioiden 0.1 - 0.9 kommentoinnit ja hyväksyttäminen - Ohjaaja 1 kanssa
    * 4. Versioiden 0.9 - 1.0 kommentoinnit ja hyväksyttäminen - Ohjaaja 1 ja Ohjaaja 2 kanssa
