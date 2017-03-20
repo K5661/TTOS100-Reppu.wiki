@@ -6,11 +6,11 @@ Käyttötapaus 1: Oppilaan JALOon rekisteröityminen
 | 1. JALOn www-osoitteeseen meneminen selaimella (www.jamk-jalo.fi) |Oppilas|
 | 2. JALOn tunnistaa käyttäjällä olevan JAMK:n järjestelmän tunnus mutta tunnus puuttuu JALOsta|JALO|
 | 3. JALO tarjoaa automaattisesti uuden käyttäjän kirjautumista JALOon|JALO|
-| 4. Käyttäjätunnuksen valinta (JALO ehdottaa järjestelmän puolelta jo käytössä olevaa JAMK tunnusta) |Oppilas| 
+| 4. Käyttäjätunnuksen valinta (JALO ehdottaa järjestelmän puolelta jo käytössä olevaa JAMK tunnusta) |JALO| 
 | 5. Oppilas antaa käyttäjätunnuksen|Oppilas|
 | 6. JALO kysyy käyttäjältä osoitteet ja puhelinnumeron|JALO|
 | 7. Oppilas syöttää osoitteet ja puhelinnumeron|Oppilas|
-| 8. JALO kysyy salasanan määrittämistä|Oppilas|
+| 8. JALO kysyy salasanan määrittämistä|JALO|
 | 9. Oppilas syöttää kahteen kenttään uuden salasanansa| Oppilas|
 | 10. JALO hyväksyy salasanan|JALO|
 | 11. JALO pyytää syöttämään annettuun puhelinnumeroon lähetettävän varmistus koodin|JALO|
