@@ -5,7 +5,6 @@ Ominaisuus A - JALO lähettää automaattisesti kaikille asiaan liittyville spos
 | :-------------|
 | **Oppilas**|
 | 1. JALO pystyy lähettämään automaattisesti kaikille asianomaisille spostin kun jotain tehdään/tapahtuu|
-
 | 2. Kun käyttäjä palauttaa uuden version dokumentistaan kysyy JALO automaattisesti halutaanko tämä tiedottaa muille spostilla? |
 | 3. JALO tarjoaa käyttäjälle KYLLÄ / EI painikkeet|
 | 4. Painamalla "KYLLÄ" JALO tallentaa dokumentin sekä lähettää spostit asianosaisille|
