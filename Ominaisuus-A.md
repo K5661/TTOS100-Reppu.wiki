@@ -2,7 +2,7 @@ Ominaisuus A - JALO lähettää automaattisesti kaikille asiaan liittyville spos
 
 
 | Automaattinen spostin lähettäminen|
-| :-------------|:-------------|
+| :-------------|
 | **Oppilas**|
 | 1. JALO pystyy lähettämään automaattisesti kaikille asianomaisille spostin kun jotain tehdään/tapahtuu|
 
