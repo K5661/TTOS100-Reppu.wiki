@@ -1,6 +1,6 @@
 Ei toiminnallinen tietoturva vaatimus 1
 
-| Selain yhtyedellä on käytettävä TLS v1.2 suojausta|
+| Selain yhteydellä on käytettävä TLS v1.2 suojausta|
 | :-------------|
 | **Actor: Järjestelmän toteuttaja**|
 | 1. Suojatakseen yhteyden käyttäjän sekä JALOn välillä on sallittava vain TLSv1.2 (Transport Layer Security) tason yhteys|
