@@ -25,9 +25,11 @@ Ominaisuus C - Oppilaan kerättävä hyväksynnät V1.0 dokumentilleen (Ohjaaja 
 |4.3 Annetaan oppilaalle virhe ilmoitus ja sen lisäksi ilmoitetaan kirjautumisen lukkiutumisesta sekä jo lähetetystä automaatti viestistä Ohjaaja 1:lle|
 |8.1 JALO antaa virhe ilmoituksen mikäli dokumentin formaatti ei ole PDF|
 |8.2 JALO poistaa dokumentin palautuskentästä|
-|9.1 JALO antaa virhe ilmoituksen mikäli tiedoston koko on oly 25MB ja poistaa dokumentin palautuskentästä|
-
-
+|9.1 JALO antaa virhe ilmoituksen mikäli tiedoston koko on yli 25MB|
+|9.2 JALO poistaa dokumentin palautuskentästä|
+|   |
+|   |
+|   |
 | 3. JALO tarjoaa käyttäjälle kysymyksen "Haluatko lähettää muille spostin muutoksesta?" sekä KYLLÄ / EI painikkeet|
 | 4. Painamalla "KYLLÄ" JALO tallentaa dokumentin sekä lähettää spostit asianosaisille|
 | 5. Painamalla "EI" JALO tallentaa dokumentin mutta ei lähetä sposteja kenellekään|
