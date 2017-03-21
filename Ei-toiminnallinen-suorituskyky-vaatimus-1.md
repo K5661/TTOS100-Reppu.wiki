@@ -1,1 +1,13 @@
-Ei toiminnallinen suorituskyky vaatimus 1
+Ei toiminnallinen suorituskyky vaatimus 2
+
+| JALOon kirjautumisen kestoaika maksimissaan 25 sekuntia|
+| :-------------|
+| **Actor: Järjestelmän toteuttaja**|
+| 1. JALOon kirjautuminen käyttäen Firefox v52 (tai uudempi versio) kestää enintään 25 sekuntia|
+| 2. Kirjautumiseen kuuluu Windows laitteilla sekä Android että iOS laitteilla tehtävä kirjautuminen|
+| 3. Kirjautuminen mitataan käyttäjän onnistuneesti syötetystä salasanasta JALOn UI:n käyttöön saamiseen (aktiivisessa tilassa, käyttäjä voi tehdä valintoja JALOn UI:lta|
+|  |
+|  |
+|  |
+| Testausta: Mitattava eri käyttöjärjestelmillä että kirjautumisaikaa 25 sekuntia (Windows 10, Android Nougat, iOS 10, Ubuntu 16.04.2)|
+| Mittaus menetelmä: sekunti kello ja arviointi järjestelmän akiiviseksi tulemisesta|
