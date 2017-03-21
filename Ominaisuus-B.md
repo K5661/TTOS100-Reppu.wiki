@@ -22,5 +22,5 @@ Ominaisuus B - Ohjaaja 1 palauttaa kommentointinsa oppilaalle lataamalla JALOon 
 |5.1 JALO ilmoittaa käyttäjälle jos tiedosto formaatti poikkeaa Word tai PDF formaatista ja "Tallenna" painike pysyy harmaana||
 |6.1 JALO ilmoittaa käyttäjälle jos tiedoston koko on yli 20MB ja pyytää pienentämään kokoa, "Tallenna" painike pysyy harmaana|
 
-| Vaatimus: Käyttäjä tallentaa vain Word tai PDF formaattisia tiedostoja|
-| Vaatimus: Käyttäjän tiedostojen koko on maksimissaan 20MB kokoisia|
+| Vaatimus: Käyttäjä tallentaa vain Word tai PDF formaattisia tiedostoja |
+| Vaatimus: Käyttäjän tiedostojen koko on maksimissaan 20MB kokoisia |
