@@ -12,7 +12,6 @@ Ominaisuus B - Ohjaaja 1 palauttaa kommentointinsa oppilaalle lataamalla JALOon 
 | 6. JALO tarkistaa tallennettavan dokumentin koon|
 | 7. JALO muuttaa "Tallenna" painikkeen harmaasta normaaliksi|
 | 8. Ohjaaja painaa "Tallenna painiketta|
-
 |  |
 |3.1 Ohjaajan valitessa tallentamisen tiedostoselaimella aukeaa Windowsin tiedosto haku|
 |3.2 Ohjaaja hakee oman dokumenttinsa tiedosto selaimella ja painaa sitten "talleta" painiketta |
