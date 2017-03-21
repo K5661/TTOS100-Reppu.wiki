@@ -36,6 +36,5 @@ Ominaisuus C - Oppilaan kerättävä hyväksynnät V1.0 dokumentilleen (Ohjaaja 
 | 6. JALO palaa samaan tilaan jossa oltiin ennen toiminteen käynnistämistä |
 |  |
 |  |
-|Vaatimus: JALOssa kytössä kaksivaiheinen vahvistus sisäänkirjautumisessa|
+|Vaatimus: JALOssa käytössä kaksivaiheinen vahvistus sisäänkirjautumisessa|
 |Vaatimus: JALOn pitää pystyä lähettämään salasana haaste käyttäjän puhelimeen|
-|Vaatimus: |
