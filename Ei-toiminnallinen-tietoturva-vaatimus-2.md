@@ -1,6 +1,6 @@
 Ei-toiminnallinen tietoturva vaatimus 2
 
-| JALOn käytettävä kaksivaiheista tunnistautumista|
+| JALOn käytettävä kaksivaiheista tunnistautumista talletettaessa V1.0 |
 | :-------------|
 | **Actor: Järjestelmän toteuttaja**|
 | 1. JALOon kirjautuminen lopputyön V1.0 version tallettamista varten tulee pohjautua kaksivaiheiseen kirjautumiseen|
