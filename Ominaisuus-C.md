@@ -15,6 +15,9 @@ Ominaisuus C - Oppilaan kerättävä hyväksynnät V1.0 dokumentilleen (Ohjaaja 
 | 9. JALO tarkistaa dokumentin tiedosto koon|
 | 10. Oppilas tallentaa V1.0 dokumenttinsa JALOn avaamaan näkymään|
 |11. JALO lähettää automaattisesti sposti viestin jokaiselle merkitylle hyväksyjälle (Ohjaaja 1, Ohjaaja 2, Kielentarkastaja, Vertaisarvioija) omilla koodeillaan hyväksyntä kuittausta varten|
+|   |
+|   |
+|   |
 | 3.1. Mikäli oppilas syöttää väärän koodin kaksi vaiheiseen vahvistukseen tarjotaan kolme mahdollisuutta antaa oikea koodi|
 |3.2 Mikäli kolmannen kerran ei löydy oikeaa koodia, annetaan ilmoitus oppilaalle virheestä ja kirjautuminen katkaistaan|
 |4.1 Mikäli oppilaan koodi ei vastaa JALOssa olevaa varmennetta annetaan kolme mahdollisuutta syöttää koodi jonka jälkeen kirjautuminen keskeytetään virhe ilmoitukseen|
