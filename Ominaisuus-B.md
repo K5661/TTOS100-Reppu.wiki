@@ -3,7 +3,7 @@ Ominaisuus B - Ohjaaja 1 palauttaa kommentointinsa oppilaalle lataamalla JALOon 
 
 | Kommentoidun dokumentin lataaminen järjestelmään|
 | :-------------|
-| **Ohjaaja 1**|
+| **Actor: Ohjaaja 1**|
 | 1. Ohjaaja valitsee JALOn Ohjaaja-näkymästä talleta dokumentti toiminteen painamalla kuvaketta "Talleta"|
 | 2. JALO avaa näkymän jossa ohjaajalle tarjotaan mahdollisuus joko hakea dokumentti tiedostoselaimella tai sitten tehdä drag-and-drop dokumentin pudotus samaan alueeseen|
 | 3. Vaihtoehto 1: Ohjaajan valitsee tallentamisen tiedostoselaimella|
