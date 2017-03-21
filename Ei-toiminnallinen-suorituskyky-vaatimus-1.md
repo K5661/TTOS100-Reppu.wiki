@@ -1,4 +1,4 @@
-Ei toiminnallinen suorituskyky vaatimus 2
+Ei toiminnallinen suorituskyky vaatimus 1
 
 | JALOon kirjautumisen kestoaika maksimissaan 25 sekuntia|
 | :-------------|
