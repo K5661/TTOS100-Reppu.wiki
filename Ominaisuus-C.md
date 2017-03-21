@@ -6,7 +6,7 @@ Ominaisuus C - Oppilaan kerättävä hyväksynnät V1.0 dokumentilleen (Ohjaaja 
 | **Actor: Oppilas**|
 | 1. Oppilas on saanut JALOn kautta Ohjaaja 1:ltä viestin että viimeisin dokumentti versio on riittävän hyvä olemaan V1.0|
 | 2. Oppilaan saama viesti Ohjaaja 1:ltä sisältää salaus avaimen koodin loppuraportin syöttämiseksi jonka JALO on avannut Ohjaajalle 1|
-| 3. Oppilas kirjautuu JALoon käyttäen kaksivaiheista vahvistusta|
+| 3. Oppilas kirjautuu JALOon käyttäen kaksivaiheista vahvistusta|
 | 4. Oppilas klikkaa hiirellä JALOssa näkyvää V1.0 palautus painiketta ja syöttää Ohjaaja 1:n lähettämän koodin|
 | 5. JALO ilmoittaa lähettävänsä Oppilaan puhelimeen koodin|
 | 6. Oppilas syöttää puhelimeen lähetetyn koodin JALOn kenttään|
