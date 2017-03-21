@@ -11,6 +11,7 @@ Ominaisuus A - JALO lähettää automaattisesti kaikille asiaan liittyville spos
 | 5. Painamalla "EI" JALO tallentaa dokumentin mutta ei lähetä sposteja kenellekään|
 | 6. JALO palaa samaan tilaan jossa oltiin ennen toiminteen käynnistämistä |
 |  |
-| 2.2 Vaatimus: Käyttäjän rekisteröidessä itsensä järjestelmään JALO kerää sposti tiedot niiden henkilöiden osalta jotka järjestelmä automaattisesti allokoi oppilaan työhön |
-| 2.1 Vaatimus: Käyttäjän tulee syöttää JALOon kuhunkin asiaan liittyvien aktoreiden sposti osoitteet (mm vertais arvioija)|
+|  |
+|Vaatimus: Käyttäjän rekisteröidessä itsensä järjestelmään JALO kerää sposti tiedot niiden henkilöiden osalta jotka järjestelmä automaattisesti allokoi oppilaan työhön |
+|Vaatimus: Käyttäjän tulee syöttää JALOon kuhunkin asiaan liittyvien aktoreiden sposti osoitteet heti kun henkilöitä pitää liittää annettuihin kenttiin (mm vertais arvioija)|
 
