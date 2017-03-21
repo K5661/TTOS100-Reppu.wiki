@@ -14,4 +14,5 @@ Ominaisuus A - JALO lähettää automaattisesti kaikille asiaan liittyville spos
 |  |
 |Vaatimus: Käyttäjän rekisteröidessä itsensä järjestelmään JALO kerää sposti tiedot niiden henkilöiden osalta jotka järjestelmä automaattisesti allokoi oppilaan työhön |
 |Vaatimus: Käyttäjän tulee syöttää JALOon kuhunkin asiaan liittyvien aktoreiden sposti osoitteet heti kun henkilöitä pitää liittää annettuihin kenttiin (mm vertais arvioija)|
+|Vaatimus: Mikäli käyttäjällä ei ole mahdollista syöttää sposti osoitetta liitettävälle henkilölle, lähettää JALO viimeistään kolmen päivän kuluttua sposti ilmoituksen puuttuvasta sposti osoitteesta Oppilalle|
 
