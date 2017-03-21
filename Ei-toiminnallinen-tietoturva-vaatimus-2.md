@@ -1,4 +1,4 @@
-Ei toiminnallinen tietoturva vaatimus 2
+Ei-toiminnallinen tietoturva vaatimus 2
 
 | JALOn käytettävä kaksivaiheista tunnistautumista|
 | :-------------|
