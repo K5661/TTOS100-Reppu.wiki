@@ -1,13 +1,13 @@
 Ei toiminnallinen suorituskyky vaatimus 2
 
-| JALOon kirjautumisen kestoaika maksimissaan 25 sekuntia|
+| Henkilön luominen JALOon ja siitä ilmoitus käyttäjälle spostilla enintään 20 sekuntia|
 | :-------------|
 | **Actor: Järjestelmän toteuttaja**|
-| 1. JALOon kirjautuminen käyttäen Firefox v52 (tai uudempi versio) kestää enintään 25 sekuntia|
-| 2. Kirjautumiseen kuuluu Windows laitteilla sekä Android että iOS laitteilla tehtävä kirjautuminen|
-| 3. Kirjautuminen mitataan käyttäjän onnistuneesti syötetystä salasanasta JALOn UI:n käyttöön saamiseen (aktiivisessa tilassa, käyttäjä voi tehdä valintoja JALOn UI:lta|
+| 1. Henkilön luominen JALOon kestää enintään 10 sekuntia|
+| 2. Mitataan kaksivaiheisen tunnistumisen toisen vaiheen onnistuneesta kirjautumisesta spostiin joka vastaanotetaan Office 365:een|
+| 3. Järjestelmään kuuluu kirjautumisen toisen vaiheen vastineen lähettäminen, vastaanotto JALOssa, tietojen kerääminen titokannoista, tallentaminen sekä spostin lähetys ja vastaanotto|
 |  |
 |  |
 |  |
-| Testausta: Mitattava eri käyttöjärjestelmillä että kirjautumisaikaa 25 sekuntia (Windows 10, Android Nougat, iOS 10, Ubuntu 16.04.2)|
-| Mittaus menetelmä: sekunti kello ja arviointi järjestelmän akiiviseksi tulemisesta|
+| Testausta: Mitattava eri käyttöjärjestelmillä 20 sekuntia (Windows 10, Android Nougat, iOS 10, Ubuntu 16.04.2)|
+| Mittaus menetelmä: sekunti kello ja arviointi käyttäjän toisen vaiheen varmistuskoodin lähettämisestä JALOn lähettämään spostiin onnistuneesta käyttäjän luomisesta|
