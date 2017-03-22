@@ -1,5 +1,13 @@
 Palvelupolku valitun sidosryhmän kannalta: lopputyötä tekevä opiskelija
 
-Jarmon lopputyön perustaminen JALO:oon (JAMK Lopputyö tietokanta), ohjaajien varaukset, ohjaajien kommentoinnit, kielen tarkistuttaminen,  seminaari, hyväksyttäminen ja tietojen tallentaminen JALO:oon swimlane -formaattia käyttäen.
+Jarmon lopputyön perustaminen JALO:oon (JAMK Lopputyö tietokanta):
+  * Ohjaajien varaukset
+  * Ohjaajien kommentoinnit
+  * Kielen tarkistuttaminen
+  * Seminaari
+  * Hyväksyttäminen
+  * Tietojen tallentaminen JALO:oon
 
-https://www.lucidchart.com/publicSegments/view/755fa251-8b15-4f7f-8b81-9c22f52af0e1/image.png
+swimlane -formaattia käyttäen.
+
+https://www.lucidchart.com/publicSegments/view/29b09606-de74-49b0-a127-27feec1145d4/image.png
