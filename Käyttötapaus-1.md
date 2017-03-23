@@ -38,14 +38,21 @@ Laatija Arto Ylikoski
 |  |  | 
 |  |  | 
 |Poikkeukset |
-| 1.1. Osoitteen uudelleen syöttö jos sen menee väärin| Oppilas|
-| 2.1. Mikäli JALOssa on jo oppilaan tunnus tarjotaan kirjautumis kentät oppilaalle (tunus, salasana)| Oppilas|
-| 5.1. Mikäli oppilas valitsee tunnuksen joka on jo olemassa pyydetään antamaan uusi|Oppilas|
-| 7.1. Tyhjät kentät tai ei-sallitut merkit puhelinnumero kentässä antavat ilmoiuksen virheestä ja vaatimuksen tarkistaa kentät|Oppilas|
-| 9.1. Kahden kentän sisällön ollessa erilaiset antaa JALO virhe imoituksen ja pyytää tarkistamaan alemman kentän |Oppilas|
-| 12.1.Jos koodi ei vastaa JALOn omaa koodia, annetaan virhe ilmoitus ja pyydetään syöttämään koodi uudelleen |Oppilas|
-| 12.2.Jos koodi menee kolmesti väärin tarjoaa JALO uuden koodin lähettämistä |Oppilas|
-| 12.3.Oppilas saa uuden koodin puhelimeensa ja syöttää se JALOon|Oppilas|
+| P1.1. Osoitteen uudelleen syöttö jos sen menee väärin| Oppilas|
+| P2.1. Mikäli JALOssa on jo oppilaan tunnus tarjotaan kirjautumis kentät oppilaalle (tunus, salasana)| Oppilas|
+| P5.1. Mikäli oppilas valitsee tunnuksen joka on jo olemassa pyydetään antamaan uusi|Oppilas|
+| P7.1. Tyhjät kentät tai ei-sallitut merkit puhelinnumero kentässä antavat ilmoiuksen virheestä ja vaatimuksen tarkistaa kentät|Oppilas|
+| P9.1. Kahden kentän sisällön ollessa erilaiset antaa JALO virhe imoituksen ja pyytää tarkistamaan alemman kentän |Oppilas|
+| P12.1.Jos koodi ei vastaa JALOn omaa koodia, annetaan virhe ilmoitus ja pyydetään syöttämään koodi uudelleen |Oppilas|
+| P12.2.Jos koodi menee kolmesti väärin tarjoaa JALO uuden koodin lähettämistä |Oppilas|
+| P12.3.Oppilas saa uuden koodin puhelimeensa ja syöttää se JALOon|Oppilas|
+
+### Lopputulos
+
+### Käyttötiheys
+Uusia JALOon tehtäviä käyttäjä kirjautumisia oletetaan olevan keskimäärin n.10 kappaletta kuukaudessa vuoden mittaan. Virta ei ole tasaista vaan sesonki aikana kirjautumisia voi olla 10 päivässä ja hiljaisina aikoina voi kulua viikkoja että kukaan kirjautuu järjestelmään.
+
 
 ![](https://www.lucidchart.com/publicSegments/view/403732b1-d8dd-468a-9ab3-c3ff46940f72/image.png)
 
+http://www.jhs-suositukset.fi/web/guest/jhs/recommendations/173
