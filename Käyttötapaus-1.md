@@ -52,7 +52,14 @@ Laatija Arto Ylikoski
 ### Käyttötiheys
 Uusia JALOon tehtäviä käyttäjä kirjautumisia oletetaan olevan keskimäärin n.10 kappaletta kuukaudessa vuoden mittaan. Virta ei ole tasaista vaan sesonki aikana kirjautumisia voi olla 10 päivässä ja hiljaisina aikoina voi kulua viikkoja että kukaan kirjautuu järjestelmään.
 
+### Muuta 
 
-![](https://www.lucidchart.com/publicSegments/view/403732b1-d8dd-468a-9ab3-c3ff46940f72/image.png)
+### Lähde
+
+Tämä wiki-dokumentin runko pohjautuu Julkisenhallinnon suosituksiin
+
+Kiitokset alkuperäisen tekijöille!
 
 http://www.jhs-suositukset.fi/web/guest/jhs/recommendations/173
+
+![](https://www.lucidchart.com/publicSegments/view/403732b1-d8dd-468a-9ab3-c3ff46940f72/image.png)
