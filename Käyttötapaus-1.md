@@ -36,6 +36,8 @@ Laatija Arto Ylikoski
 | 12. Oppilas syöttää kännykkäänsä tulleen viestin koodin|Oppilas|
 | 12. JALO ilmoittaa onnistuneesta rekisteröinnistä käyttäjälle |JALO|
 |  |  | 
+|  |  | 
+|Poikkeukset |
 | 1.1. Osoitteen uudelleen syöttö jos sen menee väärin| Oppilas|
 | 2.1. Mikäli JALOssa on jo oppilaan tunnus tarjotaan kirjautumis kentät oppilaalle (tunus, salasana)| Oppilas|
 | 5.1. Mikäli oppilas valitsee tunnuksen joka on jo olemassa pyydetään antamaan uusi|Oppilas|
