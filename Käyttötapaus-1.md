@@ -2,6 +2,7 @@
 
 ![](https://openclipart.org/image/90px/svg_to_png/262355/Cute-Smiley-Face.png)
 ![](https://www.lucidchart.com/publicSegments/view/3f5541b0-92fa-4589-b278-a223b487d586/image.png)
+![](https://www.lucidchart.com/publicSegments/view/bceebab0-2e44-489f-8161-89a7e1bf3e90/image.png)
 
 | Oppilaan JALOon rekisteröityminen| Actor, joka tekee toiminteen          |
 | :-------------|:-------------|
