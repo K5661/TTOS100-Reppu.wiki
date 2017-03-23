@@ -62,5 +62,3 @@ Tämä wiki-dokumentin runko pohjautuu Julkisenhallinnon suosituksiin
 Kiitokset alkuperäisen tekijöille!
 
 http://www.jhs-suositukset.fi/web/guest/jhs/recommendations/173
-
-![](https://www.lucidchart.com/publicSegments/view/403732b1-d8dd-468a-9ab3-c3ff46940f72/image.png)
