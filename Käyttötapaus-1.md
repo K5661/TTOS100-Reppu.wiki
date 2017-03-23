@@ -12,6 +12,12 @@ Laatija Arto Ylikoski
 * rooli 2 JALO (järjestelmä) - Luku- ja kirjoitusoikeudet 
 * rooli 3 Pääkäyttäjä - Kaikki oikeudet 
 
+### Esitiedot/ehdot
+* JALOlla on yhteys JAMKin perus käyttäjäkantaan ja tuntee siten kaikki JAMKin oppilaiksi rekisteröidyt
+* Oppilaalla oletetaan olevan JAMK tunnukset ennen JALOon kirjautumista
+* Oppilas on kirjautunut JAMKin järjestelmään ennenkuin aloittaa uuden käyttäjän kirjautumisen JALOon
+* Oppilaalla on JAMKin oppilastunnus jota käytetään myös JALOon kirjauduttaessa
+
 
 | Oppilaan JALOon rekisteröityminen| Actor, joka tekee toiminteen          |
 | :-------------|:-------------|
