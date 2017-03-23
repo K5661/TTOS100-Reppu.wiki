@@ -2,8 +2,8 @@
 ![](https://www.lucidchart.com/publicSegments/view/bceebab0-2e44-489f-8161-89a7e1bf3e90/image.png)
 
 Laatija Arto Ylikoski
-• 20.3.2017 / V1.01
-• Kirjautumis prosessi
+* 20.3.2017 / V1.01
+* Kirjautumis prosessi
 
 
 ### JALOon kirjautumisen käyttäjäroolit
