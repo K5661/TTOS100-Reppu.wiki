@@ -48,6 +48,7 @@ Laatija Arto Ylikoski
 | P12.3.Oppilas saa uuden koodin puhelimeensa ja syöttää se JALOon|Oppilas|
 
 ### Lopputulos
+Oppilas jolla on JAMK tunnus on onnistuneesti luonut itselleen tunnuksen JALOon. Oppilaan tunnistaminen suoritettu kaksivaiheisen vahvistuksen kautta.
 
 ### Käyttötiheys
 Uusia JALOon tehtäviä käyttäjä kirjautumisia oletetaan olevan keskimäärin n.10 kappaletta kuukaudessa vuoden mittaan. Virta ei ole tasaista vaan sesonki aikana kirjautumisia voi olla 10 päivässä ja hiljaisina aikoina voi kulua viikkoja että kukaan kirjautuu järjestelmään.
