@@ -1,4 +1,6 @@
-Käyttötapaus 1: Oppilaan JALOon rekisteröityminen
+# Käyttötapaus 1: Oppilaan JALOon rekisteröityminen
+
+![](https://openclipart.org/image/90px/svg_to_png/262355/Cute-Smiley-Face.png)
 
 | Oppilaan JALOon rekisteröityminen| Actor, joka tekee toiminteen          |
 | :-------------|:-------------|
