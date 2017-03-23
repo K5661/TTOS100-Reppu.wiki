@@ -18,7 +18,7 @@ Laatija Arto Ylikoski
 * Oppilas on kirjautunut JAMKin järjestelmään ennenkuin aloittaa uuden käyttäjän kirjautumisen JALOon
 * Oppilaalla on JAMKin oppilastunnus jota käytetään myös JALOon kirjauduttaessa
 
-
+### Käyttötapauksen kuvaus
 | Oppilaan JALOon rekisteröityminen| Actor, joka tekee toiminteen          |
 | :-------------|:-------------|
 | **Oppilas**|
