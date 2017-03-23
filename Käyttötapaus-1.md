@@ -7,9 +7,9 @@ Laatija Arto Ylikoski
 
 
 ### JALOon kirjautumisen käyttäjäroolit
-•rooli 1 esim. Oppilas Luku- ja kirjoitusoikeudet
-•rooli 2 esim. JALO (järjestelmä) Luku- ja kirjoitusoikeudet
-•rooli 3 esim. pääkäyttäjä Kaikki oikeudet
+• rooli 1 Oppilas - Luku- ja kirjoitusoikeudet
+• rooli 2 JALO (järjestelmä) - Luku- ja kirjoitusoikeudet
+• rooli 3 Pääkäyttäjä - Kaikki oikeudet
 
 
 | Oppilaan JALOon rekisteröityminen| Actor, joka tekee toiminteen          |
