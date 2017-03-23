@@ -46,4 +46,4 @@ Laatija Arto Ylikoski
 | 12.3.Oppilas saa uuden koodin puhelimeensa ja syöttää se JALOon|Oppilas|
 
 ![](https://www.lucidchart.com/publicSegments/view/403732b1-d8dd-468a-9ab3-c3ff46940f72/image.png)
-https://www.lucidchart.com/publicSegments/view/403732b1-d8dd-468a-9ab3-c3ff46940f72/image.png
+
