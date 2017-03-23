@@ -1,5 +1,4 @@
-Ominaisuus A - JALO lähettää automaattisesti kaikille asiaan liittyville spostia kun järjestelmään talletetaan jotakin tai komentoidaan jotakin.
-
+Ominaisuus: Spostin lähettäminen automaattisesti kaikille tallentamisen tai kommentoinnin jälkeen 
 
 | Automaattinen spostin lähettäminen|
 | :-------------|
