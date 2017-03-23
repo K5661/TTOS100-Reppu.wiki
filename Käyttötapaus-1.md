@@ -1,4 +1,4 @@
-### # Käyttötapaus 1: Oppilaan JALOon rekisteröityminen
+## Käyttötapaus 1: Oppilaan JALOon rekisteröityminen
 ![](https://www.lucidchart.com/publicSegments/view/bceebab0-2e44-489f-8161-89a7e1bf3e90/image.png)
 
 Laatija Arto Ylikoski
@@ -6,7 +6,7 @@ Laatija Arto Ylikoski
 •Kirjautumis prosessi
 
 
-# JALOon kirjautumisen käyttäjäroolit
+### JALOon kirjautumisen käyttäjäroolit
 •rooli 1 esim. Oppilas Luku- ja kirjoitusoikeudet
 •rooli 2 esim. JALO (järjestelmä) Luku- ja kirjoitusoikeudet
 •rooli 3 esim. pääkäyttäjä Kaikki oikeudet
