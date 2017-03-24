@@ -1,4 +1,4 @@
-## Käyttötapaus 1: Oppilaan JALOon rekisteröityminen
+## Käyttötapaus 1: Oppilaan lopputyö aiheen hyväksyttäminen
 
 ![](https://www.lucidchart.com/publicSegments/view/93bd8a0e-0358-4ed4-bcb0-96c02e704d86/image.png)
 Laatija Arto Ylikoski
