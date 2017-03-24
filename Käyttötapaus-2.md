@@ -36,4 +36,20 @@
 | P4.6. Aiheen hyväksyntä|Valvoja, Ohjaaja 1|
 
 
+### Lopputulos
+Oppilas jolla on JALO tunnus on saanut onnistuneesti hyväksytettyä lopputyöaiheen JALOn kautta Koulutus Vastaavan kanssa.
+
+### Käyttötiheys
+Uusia JALOon tehtäviä lopputyön hyväksyttämisiä oletetaan olevan keskimäärin n.15 kappaletta kuukaudessa vuoden mittaan. Virta ei ole tasaista ja osa oppilaista joutuu hyväksyttämään aihettaan useamman kerran. Sesonki aikana hyäksyttämisiä voi olla 20 päivässä ja hiljaisina aikoina voi kulua viikkoja että kukaan hyväksytä aiheita.
+
 https://www.lucidchart.com/publicSegments/view/403732b1-d8dd-468a-9ab3-c3ff46940f72/image.png
+
+### Muuta 
+
+### Lähde
+
+Tämä wiki-dokumentin runko pohjautuu Julkisenhallinnon suosituksiin
+
+Kiitokset alkuperäisen tekijöille!
+
+http://www.jhs-suositukset.fi/web/guest/jhs/recommendations/173
