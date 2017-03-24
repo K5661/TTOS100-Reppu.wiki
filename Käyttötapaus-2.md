@@ -1,3 +1,22 @@
+## Käyttötapaus 1: Oppilaan JALOon rekisteröityminen
+
+![](https://www.lucidchart.com/publicSegments/view/93bd8a0e-0358-4ed4-bcb0-96c02e704d86/image.png)
+Laatija Arto Ylikoski
+* 22.3.2017 / V1.01
+* Aiheen hyväksyttämis prosessi
+
+
+### JALOon aiheen hyväksyttämis käyttäjäroolit
+* rooli 1 Oppilas - Luku- ja kirjoitusoikeudet 
+* rooli 2 JALO (järjestelmä) - Luku- ja kirjoitusoikeudet 
+* rooli 3 Pääkäyttäjä - Kaikki oikeudet 
+
+### Esitiedot/ehdot
+* JALOlla on yhteys JAMKin perus käyttäjäkantaan ja tuntee siten kaikki JAMKin oppilaiksi rekisteröidyt
+* Oppilaalla oletetaan olevan JAMK tunnukset ennen JALOon kirjautumista
+* Oppilas on kirjautunut JAMKin järjestelmään ennenkuin aloittaa uuden käyttäjän kirjautumisen JALOon
+* Oppilaalla on JAMKin oppilastunnus jota käytetään myös JALOon kirjauduttaessa
+
 Käyttötapaus 2: Oppilaan aiheen hyväksyttäminen JALOn kautta.
 
 | Lopputyön aiheen hyväksyttäminen JALOn kautta| Actor, toimiva osapuoli         |
