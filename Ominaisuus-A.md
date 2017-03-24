@@ -1,4 +1,4 @@
-Ominaisuus: Spostin lähettäminen automaattisesti kaikille tallentamisen tai kommentoinnin jälkeen 
+Ominaisuus A: Spostin lähettäminen automaattisesti kaikille tallentamisen tai kommentoinnin jälkeen 
 
 | Automaattinen spostin lähettäminen|
 | :-------------|
