@@ -12,8 +12,8 @@
 * rooli 3 Pääkäyttäjä - Kaikki oikeudet 
 
 ### Esitiedot/ehdot
-* JALOlla on yhteys JAMKin perus käyttäjäkantaan ja tuntee siten kaikki JAMKin oppilaiksi rekisteröidyt
-* Oppilaalla oletetaan olevan JAMK tunnukset ennen JALOon kirjautumista
+* Oppilaalla on käyttäjätunnukset JALOon
+* Oppilaalla on kytketyt Ohjaaja 1, Ohjaaja 2, s osaa käyttää JALO järjestelmää entuudestaan
 * Oppilas on kirjautunut JAMKin järjestelmään ennenkuin aloittaa uuden käyttäjän kirjautumisen JALOon
 * Oppilaalla on JAMKin oppilastunnus jota käytetään myös JALOon kirjauduttaessa
 
