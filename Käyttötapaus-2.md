@@ -13,10 +13,11 @@
 * rooli 4 Pääkäyttäjä - Kaikki oikeudet 
 
 ### Esitiedot/ehdot
+* Oppilaalla on JAMKin oppilastunnus jonka avulla JAMKin järjestelmiin on pitänyt kirjautua ensin
 * Oppilaalla on käyttäjätunnukset JALOon
 * Oppilaalla oikeus lopputyön tekemiseen
 * Oppilaalle on kytketty vähintään Koulutus Vastaava työlleen
-* Oppilaalla on JAMKin oppilastunnus jota käytetään myös JALOon kirjauduttaessa
+
 
 
 | Lopputyön aiheen hyväksyttäminen JALOn kautta| Actor, toimiva osapuoli         |
