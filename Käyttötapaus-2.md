@@ -13,11 +13,10 @@
 
 ### Esitiedot/ehdot
 * Oppilaalla on käyttäjätunnukset JALOon
-* Oppilaalla on kytketty vähintään Koulutus Vastaava työlleen
-* Koulutus Vastaava 
+* Oppilaalla oikeus lopputyön tekemiseen
+* Oppilaalle on kytketty vähintään Koulutus Vastaava työlleen
 * Oppilaalla on JAMKin oppilastunnus jota käytetään myös JALOon kirjauduttaessa
 
-Käyttötapaus 2: Oppilaan aiheen hyväksyttäminen JALOn kautta.
 
 | Lopputyön aiheen hyväksyttäminen JALOn kautta| Actor, toimiva osapuoli         |
 | :-------------|:-------------|
@@ -29,12 +28,12 @@ Käyttötapaus 2: Oppilaan aiheen hyväksyttäminen JALOn kautta.
 | 5. JALO lähettää oppilaalle tiedon spostilla hyväksytystä aiheesta| JALO|
 | 5. Oppilas kirjautuu järjestelmään nähdäkseen mahdolliset kommentit ja ohjauksen Valvojalta tai Ohjaajalta| Oppilas|
 |  |  |
-| 4.1. Aiheen muokkaaminen mikäli se hylätään| Oppilas|
-| 4.2. Aiheen uudelleen hyväksyttämiseen lähettäminen| Oppilas|
-| 4.3. Ohjaajien uudelleen tarkastus aiheen suhteen|Valvoja, Ohjaaja 1|
-| 4.4. Mikäli edelleen hylkäys oppilaan tulee ottaa yhteyttä Ohjaaja 1:een lähempää ohjausta varten|Ohjaaja 1|
-| 4.5. Aiheen uudelleen talletus järjestelmään hyväksyttäväksi|Valvoja, Ohjaaja 1|
-| 4.6. Aiheen hyväksyntä|Valvoja, Ohjaaja 1|
+| P4.1. Aiheen muokkaaminen mikäli se hylätään| Oppilas|
+| P4.2. Aiheen uudelleen hyväksyttämiseen lähettäminen| Oppilas|
+| P4.3. Ohjaajien uudelleen tarkastus aiheen suhteen|Valvoja, Ohjaaja 1|
+| P4.4. Mikäli edelleen hylkäys oppilaan tulee ottaa yhteyttä Ohjaaja 1:een lähempää ohjausta varten|Ohjaaja 1|
+| P4.5. Aiheen uudelleen talletus järjestelmään hyväksyttäväksi|Valvoja, Ohjaaja 1|
+| P4.6. Aiheen hyväksyntä|Valvoja, Ohjaaja 1|
 
 
 https://www.lucidchart.com/publicSegments/view/403732b1-d8dd-468a-9ab3-c3ff46940f72/image.png
