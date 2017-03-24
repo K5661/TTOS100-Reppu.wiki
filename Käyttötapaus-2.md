@@ -1,4 +1,4 @@
-## Käyttötapaus 1: Oppilaan lopputyö aiheen hyväksyttäminen
+## Käyttötapaus 1: Oppilaan lopputyöaiheen hyväksyttäminen
 
 ![Aiheen hyväksyttäminen](https://www.lucidchart.com/publicSegments/view/41e2566e-4a5c-4b0c-9070-d69acf019e8a/image.png)
 * Laatija Arto Ylikoski
@@ -13,8 +13,8 @@
 
 ### Esitiedot/ehdot
 * Oppilaalla on käyttäjätunnukset JALOon
-* Oppilaalla on kytketyt Ohjaaja 1, Ohjaaja 2, s osaa käyttää JALO järjestelmää entuudestaan
-* Oppilas on kirjautunut JAMKin järjestelmään ennenkuin aloittaa uuden käyttäjän kirjautumisen JALOon
+* Oppilaalla on kytketty vähintään Koulutus Vastaava työlleen
+* Koulutus Vastaava 
 * Oppilaalla on JAMKin oppilastunnus jota käytetään myös JALOon kirjauduttaessa
 
 Käyttötapaus 2: Oppilaan aiheen hyväksyttäminen JALOn kautta.
