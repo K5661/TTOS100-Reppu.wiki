@@ -9,7 +9,8 @@
 ### JALOon aiheen hyväksyttämis käyttäjäroolit
 * rooli 1 Oppilas - Luku- ja kirjoitusoikeudet 
 * rooli 2 JALO (järjestelmä) - Luku- ja kirjoitusoikeudet 
-* rooli 3 Pääkäyttäjä - Kaikki oikeudet 
+* rooli 3 Koulutus Vastaava - Luku- ja kirjoitusoikeudet
+* rooli 4 Pääkäyttäjä - Kaikki oikeudet 
 
 ### Esitiedot/ehdot
 * Oppilaalla on käyttäjätunnukset JALOon
@@ -23,10 +24,10 @@
 | **Oppilas**|
 | 1. Aiheen etsiminen|Oppilas|
 | 2. Aiheen syöttäminen ja tallentaminen JALOon selaimen UI:tä käyttäen|Oppilas|
-| 3. Tieto tallennetusta aiheesta lähetetään JALOn toimesta spostilla ohjaajille |JALO| 
-| 4. Ohjaajat kirjautuvat järjestelmään ja aihe rekisteröityy Jaloon jos ohjaajat hyväksyvät aiheen|Valvoja, Ohjaaja 1|
+| 3. Tieto tallennetusta aiheesta lähetetään JALOn toimesta spostilla Koulutus Vastaavalle |JALO| 
+| 4. Koulutus Vastaava kirjautuu järjestelmään ja aihe rekisteröityy JALOon jos Koulutus Vastaava hyväksyy aiheen|Koulutus Vastaava|
 | 5. JALO lähettää oppilaalle tiedon spostilla hyväksytystä aiheesta| JALO|
-| 5. Oppilas kirjautuu järjestelmään nähdäkseen mahdolliset kommentit ja ohjauksen Valvojalta tai Ohjaajalta| Oppilas|
+| 5. Oppilas kirjautuu järjestelmään nähdäkseen mahdolliset kommentit ja ohjauksen Koulutus Vastaavalta| Oppilas|
 |  |  |
 | P4.1. Aiheen muokkaaminen mikäli se hylätään| Oppilas|
 | P4.2. Aiheen uudelleen hyväksyttämiseen lähettäminen| Oppilas|
