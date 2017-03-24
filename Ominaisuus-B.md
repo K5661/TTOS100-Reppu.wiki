@@ -1,4 +1,4 @@
-Ominaisuus B - Ohjaaja 1 palauttaa kommentointinsa oppilaalle lataamalla JALOon oman version dokumentista.
+Ominaisuus B: Ohjaaja 1 palauttaa kommentointinsa oppilaalle lataamalla JALOon oman version dokumentista 
 
 
 | Kommentoidun dokumentin lataaminen järjestelmään|
