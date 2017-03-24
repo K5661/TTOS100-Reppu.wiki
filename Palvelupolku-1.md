@@ -10,6 +10,6 @@ Jarmon lopputyön perustaminen JALO:oon (JAMK Lopputyö tietokanta):
 
 Palvelupolku swimlane -formaattia käyttäen:
 
-![Palvelupolku](https://www.lucidchart.com/publicSegments/view/f4f27f93-c119-4159-980a-43751c81d2d0/image.png)
+![Palvelupolku](https://www.lucidchart.com/publicSegments/view/75ea7db6-3e1e-4b6e-9a37-6a898ddc2dbe/image.png)
 
-https://www.lucidchart.com/publicSegments/view/f4f27f93-c119-4159-980a-43751c81d2d0/image.png
+https://www.lucidchart.com/publicSegments/view/75ea7db6-3e1e-4b6e-9a37-6a898ddc2dbe/image.png
