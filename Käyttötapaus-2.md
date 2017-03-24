@@ -1,7 +1,7 @@
 ## Käyttötapaus 1: Oppilaan lopputyö aiheen hyväksyttäminen
 
 ![Aiheen hyväksyttäminen](https://www.lucidchart.com/publicSegments/view/41e2566e-4a5c-4b0c-9070-d69acf019e8a/image.png)
-Laatija Arto Ylikoski
+* Laatija Arto Ylikoski
 * 22.3.2017 / V1.01
 * Aiheen hyväksyttämis prosessi
 
