@@ -19,16 +19,34 @@
 
 ## Johdatus
 
+Tässä dokumentissa kuvaillaan vaatimusmäärittely JAMK:in uudelle päättötyönarviointityökalulle.
+
 Jyväskylän Ammattikorkeakoulu JAMK tarvitsee oppilaiden opinnäytetöiden arviointi prosessiin työkalun,
 joka tukee niin oppilasta kuin hänen työnsä arvioijia. Tähän mennessä lopputöiden, kuten opinnäytetöitä myös kutsutaan 
 arviointi prosessi on perustunut manuaalisesti käytettyyn taulukko lomakkeeseen.
 Lopputyön tekemistä varten on JAMK luonut ohjeistus sivun opiskelijoille jossa on esitetty kaikki oleellinen 
-lopputyön tekemisen kannalta. 
+lopputyön tekemisen kannalta. Materiaaleihin kuuluu toimiva JAMKin toteuttama dokumentti pohja jolle lopputyö tulee tuottaa ja palauttaa. JAMKin ohjaus materiaaliin kuuluu myös kuvaukset miten dokumentti luodaan ja sen käsitteleminen.
 Arvioinnin kannalta JAMK tarjoaa opiskelijalle kuin myös ohjaajille ja muille arvioijille ohjeistuksen 
 suositellusta ja myös vaaditusta menettelystä. Tämä löytyy JAMKin verkkosivuilta:
+
 [https://oppimateriaalit.jamk.fi/yamk-kasikirja/opinnaytetyon-arviointi/](JAMK Opinnäytetyön arviointi ohje)
 
-Tässä dokumentissa kuvaillaan vaatimusmäärittely JAMK:in uudelle päättötyönarviointityökalulle.
+Arviointi prosessi itsessään on täsin manuaalinen tänä päivänä, kuten se on ollut viimeiset 20 vuotta. Sen nopeuttamiseksi
+ja yhdenmukaistamiseksi tarvitaan työkalu, joka mahdollistaa oppilaan kannalta työn tekemiseen tarvittavien henkilöiden ja varauten liittämisen työhön sekä automatisoimaan kommentointi prosessi molempiin suuntiin niin oppilaalle kuin ohjaajillekin.
+
+Toteutuksessa on otettava huomioon seuraavat tahot joiden välillä lopputyön luomis- ja hyväksyntä prosessi käydään läpi. Kyseessä on vuorovaikutus prosessi, jossa kaikkien osapuolten välinen kommunikointi tulee tapahtua työkalun kautta jotta se saadaan rekisteröityä ja voidaan helpottaa monia asiaan liittyviä prosesseja kuten varauksia ja hyväksyntöjen saamista versioille. Työkalun tulisi myös koota oppilaan kannalta kaikki tarvittavat prosessin osat periaatteella että työkalusta löytyy kaikki asian suhteen vaadittavat asiat ja vaiheet jotta työ saadaan suoritettua hyväksytysti.
+Lopputuloksena tulee siten syntyä työkalu, joka tukee ja ohjaa oppilasta koko lopputyön tekemisen läpi ja pitää automaattisesti huolen ohjaajille, tarkastajille ja toimeksiantajille suunnatusta kommunikaatiosta spostin (sähköpostin) kautta sekä myös toiseen suuntaan oppilaalle.
+Työkalussa huomioon otettavat aktorit ei eri osapuolet:
+- Oppilas
+- Koulutus Vastaava
+- Ohjaaja 1
+- Ohjaaja 2
+- Kielen tarkastaja
+- Toimeksiantaja
+
+Työklaun määrittelyssä tulee ottaa huomioon mahdollisimman laajasti myös työkalun käyttäjä osapuolet jotta heidän näkemyksensä saadaan työkalun määrittely ja toteuttamis vaiheessa esiin. Myös ne asiaan liittyvät henkilöt jotka eivät tyypillisesti käytä tietotekniikan työkaluja pääsääntöisesti tai tiedetään suosivan muita menetelmiä tulee saada mukaan määrittely ja kommentointi vaiheisiin mukaan. Myös työkalun testaamisvaiheessa ja hyväksynnässä tulee pitää huolta että mahdollisimman laajalti saadaan asiaa käsiteltyä sitä käyttämään tulevien henkilöiden osalta jotta pilotointi vaihe ja sitä seuraava implementointi vaihe saadaan vietyä läpi mahdollisimman joustavasti.
+
+
 
 ### Palvelukuvaus
 
