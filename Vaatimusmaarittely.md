@@ -17,6 +17,14 @@
 * [Testaus ja laadunvarmistus]()
 * [Lähteet]()
 
+### Vaatimusmäärittelytyön tilaaja
+
+JAMK-IT, Karo Saharinen
+
+### Vaatimusmäärittelyn toimittaja
+
+K5661
+
 ## Johdatus
 
 Tässä dokumentissa kuvaillaan vaatimusmäärittely JAMK:in uudelle päättötyönarviointityökalulle.
@@ -55,24 +63,16 @@ Työkalun toteutuksessa huomioon otettavat aktorit eli eri osapuolet joilla kull
 Työkalun määrittelyssä tulee ottaa huomioon mahdollisimman laajasti myös työkalun käyttäjä osapuolet jotta heidän näkemyksensä saadaan työkalun määrittely ja toteuttamis vaiheessa esiin. Myös ne asiaan liittyvät henkilöt jotka eivät tyypillisesti käytä tietotekniikan työkaluja pääsääntöisesti tai tiedetään suosivan muita menetelmiä tulee saada mukaan määrittely ja kommentointi vaiheisiin mukaan. Myös työkalun testaamisvaiheessa ja hyväksynnässä tulee pitää huolta että mahdollisimman laajalti saadaan asiaa käsiteltyä sitä käyttämään tulevien henkilöiden osalta jotta pilotointi vaihe ja sitä seuraava implementointi vaihe saadaan vietyä läpi mahdollisimman joustavasti.
 
 
-### Vaatimusmäärittelytyön tilaaja
-
-JAMK-IT, Karo Saharinen
-
-### Vaatimusmäärittelyn toimittaja
-
-K5661
-
 ## Asiakastarina
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+Asiakastarina esitetään kunkin palvelua käyttävän aktorin kannalta. Jokainen kuvaus on siten erilainen ja pitää 
+tehdä erikseen jotta asioihin vaikuttavat osapuolet sekä toiminteet tulevat esille.
 
+Tässä kohtaa keskitytään kuvaamaan asiakastarina oppilaan osalta.Sitä varten on koottu asiakas tarina kahdelle sivulle jolla kuvataan oppilaan kohdalta asiakastarina lopputyön alloittamisesta sen työstämisen kautta valmistumiseen asti.
+
+Asiakas tarina
+
+[JAMK Opinnäytetyön arviointi ohje](https://oppimateriaalit.jamk.fi/yamk-kasikirja/opinnaytetyon-arviointi)
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
