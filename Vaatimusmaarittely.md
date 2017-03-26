@@ -70,9 +70,7 @@ tehdä erikseen jotta asioihin vaikuttavat osapuolet sekä toiminteet tulevat es
 
 Tässä kohtaa keskitytään kuvaamaan asiakastarina oppilaan osalta.Sitä varten on koottu asiakas tarina kahdelle sivulle jolla kuvataan oppilaan kohdalta asiakastarina lopputyön alloittamisesta sen työstämisen kautta valmistumiseen asti.
 
-Asiakas tarina
-
-[JAMK Opinnäytetyön arviointi ohje](https://oppimateriaalit.jamk.fi/yamk-kasikirja/opinnaytetyon-arviointi)
+[Asiakas tarina](https://github.com/K5661/TTOS100-Reppu/wiki/Asiakastarina-1)
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
