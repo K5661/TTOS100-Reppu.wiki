@@ -74,6 +74,8 @@ Tässä kohtaa keskitytään kuvaamaan asiakastarina oppilaan osalta.Sitä varte
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
+Sidosryhmiä opinnäyte työkaluun kuuluu useita ja kaikkien ryhmien kannalta palvelu koetaan erilaisena.
+
 Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
 totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
 dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
@@ -85,6 +87,8 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 Sidosryhmä | Muuta
 --- | ---
 [Asiakas 1](Asiakasprofiili-1) | Normaali asiakas
+
+https://github.com/K5661/TTOS100-Reppu/wiki/Asiakasprofiili-kuvaukset
 
 ## Sidosryhmäkuva (Stakeholder map)
 
