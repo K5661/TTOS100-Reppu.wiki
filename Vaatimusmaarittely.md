@@ -145,7 +145,7 @@ incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minim
 quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
 
 ![](https://openclipart.org/image/800px/svg_to_png/28058/cfry-Use-Case.png&disposition=attachment)
-
+![](https://www.lucidchart.com/publicSegments/view/9b488415-d228-4e6d-a47b-26d0fca322b7/image.png)
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
