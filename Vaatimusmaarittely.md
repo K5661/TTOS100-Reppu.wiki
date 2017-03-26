@@ -144,7 +144,7 @@ incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minim
 quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
 
 | ID | Vaatimuksen kuvaus | Kategoria | Vastuullinen | Tila|
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|:-:|:-:|:-:|
 | VA-1056 | Koulutus Vastaavan täytyy voida muuttaa Ehdotus tilassa olevan dokumentin tilaksi Hyväksytty tai Hylätty| Aiheen hyväksyttäminen | Koodaaja 2 | Toteutettava|
 | VA-1057 | Opiskelijan täytyy voida muokata Ehdotustaan | Aiheen hyväksyttäminen | Koodaaja 2 | Toteutettava|
 | VA-2059  | Lopputyö dokumentin täytyy versioitua, kun talletetaan uusi versio järjestelmään  | Ohjaaja 1 kommentointi | Koodaaja 2 | Toteutettu |
