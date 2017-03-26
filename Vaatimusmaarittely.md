@@ -31,8 +31,9 @@ suositellusta ja myös vaaditusta menettelystä. Tämä löytyy JAMKin verkkosiv
 
 [https://oppimateriaalit.jamk.fi/yamk-kasikirja/opinnaytetyon-arviointi/](JAMK Opinnäytetyön arviointi ohje)
 
-Arviointi prosessi itsessään on täsin manuaalinen tänä päivänä, kuten se on ollut viimeiset 20 vuotta. Sen nopeuttamiseksi
-ja yhdenmukaistamiseksi tarvitaan työkalu, joka mahdollistaa oppilaan kannalta työn tekemiseen tarvittavien henkilöiden ja varauten liittämisen työhön sekä automatisoimaan kommentointi prosessi molempiin suuntiin niin oppilaalle kuin ohjaajillekin.
+Arviointi prosessi itsessään on täysin manuaalinen tänä päivänä jota tosin tukee taulukko johon merkinnät voi tehdä. Sen nopeuttamiseksi ja yhdenmukaistamiseksi tarvitaan työkalu, joka mahdollistaa oppilaan kannalta työn tekemiseen tarvittavien henkilöiden ja varauten liittämisen työhön sekä automatisoimaan kommentointi prosessi molempiin suuntiin niin oppilaalle kuin ohjaajillekin.
+
+### Palvelukuvaus
 
 Toteutuksessa on otettava huomioon seuraavat tahot joiden välillä lopputyön luomis- ja hyväksyntä prosessi käydään läpi. Kyseessä on vuorovaikutus prosessi, jossa kaikkien osapuolten välinen kommunikointi tulee tapahtua työkalun kautta jotta se saadaan rekisteröityä ja voidaan helpottaa monia asiaan liittyviä prosesseja kuten varauksia ja hyväksyntöjen saamista versioille. Työkalun tulisi myös koota oppilaan kannalta kaikki tarvittavat prosessin osat periaatteella että työkalusta löytyy kaikki asian suhteen vaadittavat asiat ja vaiheet jotta työ saadaan suoritettua hyväksytysti.
 Lopputuloksena tulee siten syntyä työkalu, joka tukee ja ohjaa oppilasta koko lopputyön tekemisen läpi ja pitää automaattisesti huolen ohjaajille, tarkastajille ja toimeksiantajille suunnatusta kommunikaatiosta spostin (sähköpostin) kautta sekä myös toiseen suuntaan oppilaalle.
@@ -48,15 +49,6 @@ Työklaun määrittelyssä tulee ottaa huomioon mahdollisimman laajasti myös ty
 
 
 
-### Palvelukuvaus
-
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? 
 
 ### Vaatimusmäärittelytyön tilaaja
 
