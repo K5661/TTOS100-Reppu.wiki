@@ -19,6 +19,15 @@
 
 ## Johdatus
 
+Jyväskylän Ammattikorkeakoulu JAMK tarvitsee oppilaiden opinnäytetöiden arviointi prosessiin työkalun,
+joka tukee niin oppilasta kuin hänen työnsä arvioijia. Tähän mennessä lopputöiden, kuten opinnäytetöitä myös kutsutaan 
+arviointi prosessi on perustunut manuaalisesti käytettyyn taulukko lomakkeeseen.
+Lopputyön tekemistä varten on JAMK luonut ohjeistus sivun opiskelijoille jossa on esitetty kaikki oleellinen 
+lopputyön tekemisen kannalta. 
+Arvioinnin kannalta JAMK tarjoaa opiskelijalle kuin myös ohjaajille ja muille arvioijille ohjeistuksen 
+suositellusta ja myös vaaditusta menettelystä. Tämä löytyy JAMKin verkkosivuilta:
+[https://oppimateriaalit.jamk.fi/yamk-kasikirja/opinnaytetyon-arviointi/](JAMK Opinnäytetyön arviointi ohje)
+
 Tässä dokumentissa kuvaillaan vaatimusmäärittely JAMK:in uudelle päättötyönarviointityökalulle.
 
 ### Palvelukuvaus
