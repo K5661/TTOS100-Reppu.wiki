@@ -1,6 +1,6 @@
 Asiakastarina 1
 
-Jarmon lopputyön tekeminen JAMK:ssa ideasta valmistumiseen asti askel askelelta kahdella sivulla, Sivut 1 ja 2:
+Jarmon lopputyön tekeminen JAMK:ssa ideasta valmistumiseen asti askel askelelta kahdella sivulla, Sivut 1 ja 2 (vieritä sivua alas nähdäksesi sivun 2):
 
 Sivu 1:
 ![Asiakas tarina 1/2](https://www.lucidchart.com/publicSegments/view/5cd876a2-7aa4-4dd1-8fbc-60bcc36e0269/image.png)
