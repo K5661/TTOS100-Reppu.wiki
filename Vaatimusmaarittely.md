@@ -119,20 +119,6 @@ Järjestelmän tulee pitää kirjaa kaikista järjestelmään tehtävistä kirja
 kommenteista, arvioinneista ja hyväksynnöistä.
 
 
-| ID | Vaatimuksen kuvaus | Kategoria | Vastuullinen | Tila|
-|:-:|:-:|:-:|:-:|
-| VA-1056 | Koulutus Vastaavan täytyy voida muuttaa Ehdotus tilassa olevan dokumentin tilaksi Hyväksytty tai Hylätty| Aiheen hyväksyttäminen | Koodaaja 2 | Toteutettava|
-| VA-1057 | Opiskelijan täytyy voida muokata Ehdotustaan | Aiheen hyväksyttäminen | Koodaaja 2 | Toteutettava|
-| VA-2059  | Lopputyö dokumentin täytyy versioitua, kun talletetaan uusi versio järjestelmään  | Ohjaaja 1 kommentointi | Koodaaja 2 | Toteutettu |
-| VA-2063 | Lopputyön versiointi järjestelmän tekemänä koskee vain oppilaan palauttamia ja tallettamia dokumentteja.  | Ohjaaja 1 kommentointi | Koodaaja 1 | Toteutettu |
-| VA-2066 | Kommentointu Lopputyö pitää pystyä tallentamaan myös Ohjaajan toimesta.  | Ohjaaja 1 kommentointi | Koodaaja 1 | Toteutettava |
-| VA-2068 | Oppilaan pitää pystyä lukemaan Ohjaajan versio ja palaute.  | Ohjaaja 1 kommentointi | Koodaaja 1 | Toteutettava |
-| VA-2069 | Oppilaan lukiessa Ohjaajan kommentoinnit järjestelmä rekisteröi sen.  | Ohjaaja 1 kommentointi | Koodaaja 1 | Toteutettava |
-| VA-4064 | Uuden dokumentin tallentuessa järjestelmään, lukittuu vanha editoitu versio.  | Ohjaaja 2 kommentointi | Koodaaja 1 | Toteutettava |
-| VA-4067 | Vain uusinta talletettua lopputyö versiota saa kommentoida.  | Ohjaaja 2 kommentointi | Koodaaja 1 | Toteutettava |
-| VA-4068 | Lopputyön kommentointeja ei voi muokata oppilaan toimesta .  | Ohjaaja 2 kommentointi | Koodaaja 1 | Toteutettava |
-
-
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
@@ -156,6 +142,21 @@ sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. N
 qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
 incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
 quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+
+| ID | Vaatimuksen kuvaus | Kategoria | Vastuullinen | Tila|
+|:-:|:-:|:-:|:-:|
+| VA-1056 | Koulutus Vastaavan täytyy voida muuttaa Ehdotus tilassa olevan dokumentin tilaksi Hyväksytty tai Hylätty| Aiheen hyväksyttäminen | Koodaaja 2 | Toteutettava|
+| VA-1057 | Opiskelijan täytyy voida muokata Ehdotustaan | Aiheen hyväksyttäminen | Koodaaja 2 | Toteutettava|
+| VA-2059  | Lopputyö dokumentin täytyy versioitua, kun talletetaan uusi versio järjestelmään  | Ohjaaja 1 kommentointi | Koodaaja 2 | Toteutettu |
+| VA-2063 | Lopputyön versiointi järjestelmän tekemänä koskee vain oppilaan palauttamia ja tallettamia dokumentteja.  | Ohjaaja 1 kommentointi | Koodaaja 1 | Toteutettu |
+| VA-2066 | Kommentointu Lopputyö pitää pystyä tallentamaan myös Ohjaajan toimesta.  | Ohjaaja 1 kommentointi | Koodaaja 1 | Toteutettava |
+| VA-2068 | Oppilaan pitää pystyä lukemaan Ohjaajan versio ja palaute.  | Ohjaaja 1 kommentointi | Koodaaja 1 | Toteutettava |
+| VA-2069 | Oppilaan lukiessa Ohjaajan kommentoinnit järjestelmä rekisteröi sen.  | Ohjaaja 1 kommentointi | Koodaaja 1 | Toteutettava |
+| VA-4064 | Uuden dokumentin tallentuessa järjestelmään, lukittuu vanha editoitu versio.  | Ohjaaja 2 kommentointi | Koodaaja 1 | Toteutettava |
+| VA-4067 | Vain uusinta talletettua lopputyö versiota saa kommentoida.  | Ohjaaja 2 kommentointi | Koodaaja 1 | Toteutettava |
+| VA-4068 | Lopputyön kommentointeja ei voi muokata oppilaan toimesta .  | Ohjaaja 2 kommentointi | Koodaaja 1 | Toteutettava |
+
+
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
