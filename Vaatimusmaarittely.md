@@ -44,6 +44,14 @@ Palvelun tulee toteuttaa sekä lopputyöhön liittyvä prosessi että toteuttaa 
 Toteutuksessa on otettava huomioon asiaan liittyvät tahot joiden välillä lopputyön luomis- ja hyväksyntä prosessi käydään läpi. Kyseessä on vuorovaikutus prosessi, jossa kaikkien osapuolten välinen kommunikointi tulee tapahtua työkalun kautta jotta se saadaan rekisteröityä ja voidaan helpottaa monia asiaan liittyviä prosesseja kuten varauksia ja hyväksyntöjen saamista versioille. Työkalun tulisi myös koota oppilaan kannalta kaikki tarvittavat prosessin osat periaatteella että työkalusta löytyy kaikki asian suhteen vaadittavat asiat ja vaiheet jotta työ saadaan suoritettua hyväksytysti.
 Lopputuloksena tulee siten syntyä työkalu, joka tukee ja ohjaa oppilasta koko lopputyön tekemisen läpi ja pitää automaattisesti huolen ohjaajille, tarkastajille ja toimeksiantajille suunnatusta kommunikaatiosta spostin (sähköpostin) kautta sekä myös toiseen suuntaan oppilaalle.
 
+Työkalun toteutuksessa huomioon otettavat aktorit eli eri osapuolet joilla kullakin on oma näkymänsä:
+- Oppilas
+- Koulutus Vastaava
+- Ohjaaja 1
+- Ohjaaja 2
+- Kielen tarkastaja
+- Toimeksiantaja
+
 Työkalun määrittelyssä tulee ottaa huomioon mahdollisimman laajasti myös työkalun käyttäjä osapuolet jotta heidän näkemyksensä saadaan työkalun määrittely ja toteuttamis vaiheessa esiin. Myös ne asiaan liittyvät henkilöt jotka eivät tyypillisesti käytä tietotekniikan työkaluja pääsääntöisesti tai tiedetään suosivan muita menetelmiä tulee saada mukaan määrittely ja kommentointi vaiheisiin mukaan. Myös työkalun testaamisvaiheessa ja hyväksynnässä tulee pitää huolta että mahdollisimman laajalti saadaan asiaa käsiteltyä sitä käyttämään tulevien henkilöiden osalta jotta pilotointi vaihe ja sitä seuraava implementointi vaihe saadaan vietyä läpi mahdollisimman joustavasti.
 
 
@@ -65,13 +73,6 @@ qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non
 incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
 quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
 
-Työkalussa huomioon otettavat aktorit eli eri osapuolet:
-- Oppilas
-- Koulutus Vastaava
-- Ohjaaja 1
-- Ohjaaja 2
-- Kielen tarkastaja
-- Toimeksiantaja
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
