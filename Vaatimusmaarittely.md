@@ -33,6 +33,8 @@ suositellusta ja myös vaaditusta menettelystä. Tämä löytyy JAMKin verkkosiv
 
 ![JAMK Opinnäytetyön arviointi ohje](https://oppimateriaalit.jamk.fi/yamk-kasikirja/opinnaytetyon-arviointi)
 
+[Koe](https://oppimateriaalit.jamk.fi/yamk-kasikirja/opinnaytetyon-arviointi)
+
 
 Arviointi prosessi itsessään on täysin manuaalinen tänä päivänä jota tosin tukee taulukko johon merkinnät voi tehdä. Sen nopeuttamiseksi ja yhdenmukaistamiseksi tarvitaan työkalu, joka mahdollistaa oppilaan kannalta työn tekemiseen tarvittavien henkilöiden ja varauten liittämisen työhön sekä automatisoimaan kommentointi prosessi molempiin suuntiin niin oppilaalle kuin ohjaajillekin.
 
