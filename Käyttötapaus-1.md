@@ -1,6 +1,6 @@
 ## Käyttötapaus 1: Oppilaan JALOon rekisteröityminen
 
-![](https://www.lucidchart.com/publicSegments/view/41e2566e-4a5c-4b0c-9070-d69acf019e8a/image.png)
+![](https://www.lucidchart.com/publicSegments/view/93bd8a0e-0358-4ed4-bcb0-96c02e704d86/image.png)
 
 Laatija Arto Ylikoski
 * 20.3.2017 / V1.01
