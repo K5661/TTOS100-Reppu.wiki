@@ -31,6 +31,9 @@ suositellusta ja myös vaaditusta menettelystä. Tämä löytyy JAMKin verkkosiv
 
 [https://oppimateriaalit.jamk.fi/yamk-kasikirja/opinnaytetyon-arviointi/](JAMK Opinnäytetyön arviointi ohje)
 
+![JAMK Opinnäytetyön arviointi ohje](https://oppimateriaalit.jamk.fi/yamk-kasikirja/opinnaytetyon-arviointi)
+
+
 Arviointi prosessi itsessään on täysin manuaalinen tänä päivänä jota tosin tukee taulukko johon merkinnät voi tehdä. Sen nopeuttamiseksi ja yhdenmukaistamiseksi tarvitaan työkalu, joka mahdollistaa oppilaan kannalta työn tekemiseen tarvittavien henkilöiden ja varauten liittämisen työhön sekä automatisoimaan kommentointi prosessi molempiin suuntiin niin oppilaalle kuin ohjaajillekin.
 
 ### Palvelukuvaus
@@ -45,14 +48,14 @@ Työkalussa huomioon otettavat aktorit ei eri osapuolet:
 - Kielen tarkastaja
 - Toimeksiantaja
 
-Työklaun määrittelyssä tulee ottaa huomioon mahdollisimman laajasti myös työkalun käyttäjä osapuolet jotta heidän näkemyksensä saadaan työkalun määrittely ja toteuttamis vaiheessa esiin. Myös ne asiaan liittyvät henkilöt jotka eivät tyypillisesti käytä tietotekniikan työkaluja pääsääntöisesti tai tiedetään suosivan muita menetelmiä tulee saada mukaan määrittely ja kommentointi vaiheisiin mukaan. Myös työkalun testaamisvaiheessa ja hyväksynnässä tulee pitää huolta että mahdollisimman laajalti saadaan asiaa käsiteltyä sitä käyttämään tulevien henkilöiden osalta jotta pilotointi vaihe ja sitä seuraava implementointi vaihe saadaan vietyä läpi mahdollisimman joustavasti.
+Työkalun määrittelyssä tulee ottaa huomioon mahdollisimman laajasti myös työkalun käyttäjä osapuolet jotta heidän näkemyksensä saadaan työkalun määrittely ja toteuttamis vaiheessa esiin. Myös ne asiaan liittyvät henkilöt jotka eivät tyypillisesti käytä tietotekniikan työkaluja pääsääntöisesti tai tiedetään suosivan muita menetelmiä tulee saada mukaan määrittely ja kommentointi vaiheisiin mukaan. Myös työkalun testaamisvaiheessa ja hyväksynnässä tulee pitää huolta että mahdollisimman laajalti saadaan asiaa käsiteltyä sitä käyttämään tulevien henkilöiden osalta jotta pilotointi vaihe ja sitä seuraava implementointi vaihe saadaan vietyä läpi mahdollisimman joustavasti.
 
 
 
 
 ### Vaatimusmäärittelytyön tilaaja
 
-JAMK-IT TTOS100-kurssi
+JAMK-IT, Karo Saharinen
 
 ### Vaatimusmäärittelyn toimittaja
 
