@@ -88,10 +88,11 @@ Sidosryhmä | Muuta
 
 ## Sidosryhmäkuva (Stakeholder map)
 
-Sidosryhmä kuvassa esitetään lopputyön työkaluun liittyvät eri toimijat (actors) 
+Sidosryhmä kuvassa esitetään lopputyön työkaluun liittyvät eri toimijat (actors) ja heidän suhteensa palveluun. Myös henkilöprofiili joka muodostaa saattaa muodostaa uhan palvelulle on otettu mukaan jotta se osataan huomioida ajoissa.
 
-[Sidosryhmäkuva:[embed|https://www.lucidchart.com/documents/view/703d14aa-d266-4db8-bcd5-54fe6f1acdd3]
-[embed|https://www.lucidchart.com/documents/view/703d14aa-d266-4db8-bcd5-54fe6f1acdd3]
+[Sidosryhmäkuva](https://github.com/K5661/TTOS100-Reppu/wiki/Sidosryhm%C3%A4-kuva)
+
+
 
 ## Asiakaspolku (Customer Journey)
 
