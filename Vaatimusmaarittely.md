@@ -20,8 +20,6 @@
 * [Käytettävyys](#Käytettävyys)
 * [Palvelu MockUp](#Palvelu-mockup)
 * [Tärkeimmät ominaisuudet](# Tärkeimmät)
-
-* [Testauksen vaatimukset](#Testauksen-vaatimukset)
 * [Tärkeimmät tunnistetut ominaisuudet](#Tärkeimmät-tunnistetut)
 * [Julkaisun suunnitelma](#Julkaisun-suunnitelma)
 * [Testauksen vaatimukset](#Testauksen-vaatimukset)
