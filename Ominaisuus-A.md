@@ -31,8 +31,9 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ## Mahdolliset käyttäjätarinat (User Storys)
 
-    Oppilaana on helpompi käyttää järjestelmää sen tukiessa kussakin vaiheessa keille pitä lähettää viestiä.
-    Ohjaajana saan nopeutettua omia työtehtäviäni kun spostin riveille ei tarvitse yhtenään kirjoittaa alusta alkaen kaikkea.
+    Oppilaana on helpompi käyttää järjestelmää sen tukiessa kussakin vaiheessa keille pitää lähettää viestiä.
+    Ohjaajana saan nopeutettua omia työtehtäviäni kun spostin riveille ei tarvitse yhtenään
+    kirjoittaa alusta alkaen kaikkea.
 
 ## Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
