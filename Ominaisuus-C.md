@@ -116,9 +116,9 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 |Testitapaus 6 | |
 
 
-Aikataulu 30.03.2018
-Status 	Ei suoritettu
-Hyväksytty/ Hylätty 	-
+* Aikataulu 30.03.2018
+* Status 	Ei suoritettu
+* Hyväksytty/ Hylätty 	-
 
 
 
