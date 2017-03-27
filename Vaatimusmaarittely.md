@@ -182,14 +182,14 @@ Alla olevassa taulukossa on esitetty 10 tominnallista vaatimusta esimerkkinä ky
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
-Palveluun liittyvät ei toiminnalliset vaatimukset kuvaavat välttämättömiä toteutettavia toiminteita jotka tukevat palvelun toimintaa mutta eivät suoranaisesti näy palvelun käyttäjille. Ylläpitäjä puolestaan tulee käyttämään ainakin osaa näiden vaatimusten kautta toteutettavista ominaisuuksista
+Palveluun liittyvät ei toiminnalliset vaatimukset kuvaavat välttämättömiä toteutettavia toiminteita jotka tukevat palvelun toimintaa mutta eivät suoranaisesti näy palvelun käyttäjille. Ylläpitäjä puolestaan tulee käyttämään ainakin osaa näiden vaatimusten kautta toteutettavista ominaisuuksista:
 
 | ID | Ei-toiminnallinen vaatimuksen kuvaus | Kategoria | Vastuullinen | Tila|
 |:-:|:-:|:-:|:-:|:-:|
 | VA-8036 | Palvelun toimintavarmuuden on oltava 24h johtuen oppilaiden ja ohjaajien ajankäytöstä ympäri vuorokauden | Toimintavarmuus | Koodaaja 1 | Toteutettava|
 | VA-8037 | Palvelun käyttökustannusten tulee olla mahdollisimman alhaiset | Toiminta kustannukset | Järjestelmä suunnittelija 1 | Toteutettava|
-| VA-8039  | Palvelusta on otettava säännöllisin väliajoin varmuuskopiot, vähintään 24h välein | Toimintavarmuus | Koodaaja 2 | Toteutettu |
-| VA-8033 | Palvelun tulee mahdollistaa etätyöskentely | Järjestelmän saatavuus | Järjestelmä suunnittelija 1 | Toteutettu |
+| VA-8039  | Palvelusta on otettava säännöllisin väliajoin varmuuskopiot, vähintään 24h välein | Toimintavarmuus | Koodaaja 2 | Toteutettava |
+| VA-8033 | Palvelun tulee mahdollistaa etätyöskentely | Järjestelmän saatavuus | Järjestelmä suunnittelija 1 | Toteutettava |
 | VA-8036 | Palvelun tulee mahdollistaa mobiili työskentely | Järjestelmän saatavuus | Järjestelmä suunnittelija 1 | Toteutettava |
 
 
