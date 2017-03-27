@@ -210,8 +210,9 @@ Käyttäjän käyttäessä järjestelmää on oleellista että toiminteet pystyt
 | REQ1034 | JALOon kirjautumisen kestoaika | <5s | Järjestelmä suunnittelija | 
 | REQ1035 | Henkilön luominen JALOon ja siitä ilmoitus käyttäjälle spostilla | <15 sekuntia | Järjestelmä suunnittelija | 
 
-[Yksityiskohdat REQ034](
+[Yksityiskohdat REQ1034](
 https://github.com/K5661/TTOS100-Reppu/wiki/Ei-toiminnallinen-suorituskyky-vaatimus-1)
+
 [Yksityiskohdat REQ1035](
 https://github.com/K5661/TTOS100-Reppu/wiki/Ei-toiminnallinen-suorituskyky-vaatimus-2)
 
