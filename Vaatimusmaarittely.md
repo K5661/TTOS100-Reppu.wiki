@@ -89,6 +89,8 @@ Sidosryhmiä opinnäyte työkaluun kuuluu useita ja kaikkien ryhmien kannalta pa
 Sidosryhmä | Muuta
 --- | ---
 [Asiakas 1](Asiakasprofiili-1) | Normaali asiakas
+[Asiakas 1](Asiakasprofiili-1) | Normaali asiakas
+[Asiakas 1](Asiakasprofiili-1) | Normaali asiakas
 
 https://github.com/K5661/TTOS100-Reppu/wiki/Asiakasprofiili-kuvaukset
 
