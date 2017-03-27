@@ -85,30 +85,22 @@ Sidosryhmiä opinnäyte työkaluun kuuluu useita ja kaikkien ryhmien kannalta pa
 - Ylläpitäjä - Palvelun paikallinen ylläpitäjä, 1st tier support joka tarjoaa nopean avun perus käyttötilanteiden ongelmissa  
 - Uhka - Henkilö ryhmä jotka eivät näe IT-järjestelmien etenemisen hyötynä vaan ylimääräisenä työnä
 
-| ID | Vaatimuksen kuvaus | Kategoria | Vastuullinen | Tila|
-|:-:|:-:|:-:|:-:|:-:|
-
 
 | Sidosryhmä | Asiakas ryhmä| Muuta|
 | --- | --- | --- |
 |[Asiakas 1](Asiakasprofiili-1) | Opiskelija |Värisokea, suomen kieli|
-|[Asiakas 2](Asiakasprofiili-2) | Opiskelija |Suomen kieli, mahdollinen etäkäyttäjä|
+|[Asiakas 2](Asiakasprofiili-2) | Opiskelija |Suomen kieli, painottuu todennäköisesti etäkäyttöön|
 |[Asiakas 3](Asiakasprofiili-10) | Opiskelija| Ruotsin kieli|
 |[Asiakas 4](Asiakasprofiili-3) | Palvelun tilaaja| Karo Saharinen, JAMK|
-|[Asiakas 5](Asiakasprofiili-4) | Valtion valvova viranomainen| Normaali asiakas|
-|[Asiakas 6](Asiakasprofiili-5) | Koulutus Vastaava | Normaali asiakas|
-|[Asiakas 8](Asiakasprofiili-6) | Opinto koordinaattori | Normaali asiakas|
-|[Asiakas 9](Asiakasprofiili-7) | Vertaisarvioija| Todennäköinen etäkäyttäjä|
+|[Asiakas 5](Asiakasprofiili-4) | Valtion valvova viranomainen| Normaali asiakas, tilasto tietoa valmistujista|
+|[Asiakas 6](Asiakasprofiili-5) | Koulutus Vastaava | Normaali asiakas, aiheen hyväksyntä ja ohjaajien kuorman ohjaus|
+|[Asiakas 8](Asiakasprofiili-6) | Opinto koordinaattori | Normaali asiakas, Oppilaan tietojen tallentaminen järjestelmiin sekä käytäjäoikeuksien avustaminen |
+|[Asiakas 9](Asiakasprofiili-7) | Vertaisarvioija| Painottuu todennäköisesti etäkäyttöön|
 |[Asiakas 10](Asiakasprofiili-8) | Ohjaaja 1 | Normaali asiakas|
 |[Asiakas 11](Asiakasprofiili-9) | Ohjaaja 2 | Normaali asiakas|
-|[Asiakas 12](Asiakasprofiili-11) | Uhka | Mahdollisesti useita profiileita |
-|[Asiakas 7](Asiakasprofiili-12) | Ylläpito, tekninen | Normaali asiakas|
+|[Asiakas 12](Asiakasprofiili-11) | Uhka | Mahdollisesti useita profiileita, henkilöryhmä jotka eivät näe IT-järjestelmien etenemisen hyötynä vaan ylimääräisenä työnä |
+|[Asiakas 7](Asiakasprofiili-12) | Ylläpito, tekninen | Normaali asiakas, palvelun paikallinen ylläpitäjä, 1st tier support joka tarjoaa nopean avun perus käyttötilanteiden ongelmissa  |
 
-Sidosryhmä | Muuta
---- | --- | --- |
-[Asiakas 1](Asiakasprofiili-1) | Normaali asiakas
-[Asiakas 1](Asiakasprofiili-1) | Normaali asiakas
-[Asiakas 1](Asiakasprofiili-1) | Normaali asiakas
 
 https://github.com/K5661/TTOS100-Reppu/wiki/Asiakasprofiili-kuvaukset
 
