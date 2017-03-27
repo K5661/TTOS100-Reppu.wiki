@@ -1,6 +1,6 @@
 ## Käyttötapaus 3: Dokumentin lataaminen JALOon
 
-![](https://www.lucidchart.com/publicSegments/view/b617ee40-8b85-4c54-90f0-d00513203478/image.png)
+![](https://www.lucidchart.com/publicSegments/view/7e79adaf-7fb1-4adb-912f-0b0946dec676/image.png)
 
 Laatija Arto Ylikoski
 * 26.3.2017 / V1.01
