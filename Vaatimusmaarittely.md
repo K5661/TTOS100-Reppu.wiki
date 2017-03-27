@@ -21,6 +21,8 @@
 * [Käytettävyys](#Käytettävyys)
 * [Tärkeimmät ominaisuudet](# Tärkeimmät)
 * [Julkaisun suunnitelma](#Julkaisun-suunnitelma)
+* [Testauksen toistettavuus]
+* [Testauksen]
 * [Testaus ja laadunvarmistus](#Testaus_ja_laadunvarmistus)
 * [Lähteet](#Lähteet)
 
