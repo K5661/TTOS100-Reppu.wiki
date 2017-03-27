@@ -225,8 +225,9 @@ JALO järjestelmän tulee olla luotettavuudeltaan 24/7 saatavilla sen käyttäji
 | ID | Vaatimuksen kuvaus | kategoria | Vastuullinen |Tila|
 |:-:|:-:|:-:|:-:|:-:|
 | VA-7026 | Palvelun toimintavarmuuden on oltava 24/7 johtuen oppilaiden ja ohjaajien ajankäytöstä ympäri vuorokauden | Toimintavarmuus | Koodaaja 1 | Toteutettava|
-| VA-7028  | Palvelusta on otettava säännöllisin väliajoin varmuuskopiot, vähintään 24h välein | Luotettavuus | Koodaaja 2 | Toteutettava |
-| VA-7029 | Tietokannalle on toteutettava master-master kopio jäjrestelmä jossa kaksi kantaa pitää sisällään 1:1 saman sisällön| Toimintavarmuus | Järjestelmä suunnittelija | Toteutettava|
+| VA-7028  | Palvelusta on otettava säännöllisin väliajoin varmuuskopiot, vähintään 24h välein | Luotettavuus | Järjestelmä suunnittelija| Toteutettava |
+| VA-7029 | Tietokannalle on toteutettava master-master kopio järjestelmä jossa kaksi kantaa pitää sisällään 1:1 saman sisällön| Toimintavarmuus | Järjestelmä suunnittelija | Toteutettava|
+
 
 
 ### Tietoturva
