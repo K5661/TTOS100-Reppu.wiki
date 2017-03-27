@@ -147,7 +147,7 @@ Palvelun tulee pitää sisällään riittävä tietoturvallisuus jotta voidaan v
 
 ## Yleiset käyttötapaukset (2)
 
-JALO palveluun tulee toteuttaa yleisiä käyttötapauksia sen eri vaiheisiin jotta kaikille käyttäjille on olemassa heidän tarvitsemansa toiminteet. Oheinen UML -kuvaus esittää pääpiirteittäin JALO palvelun tyypilliset prosessi vaiheet lopputyön hyväksymiseen asti:
+JALO palveluun tulee toteuttaa yleisiä käyttötapauksia sen eri vaiheisiin jotta kaikille käyttäjille on olemassa heidän tarvitsemansa toiminteet. Oheinen UML -kuvaus esittää pääpiirteittäin JALO palvelun tyypilliset prosessi vaiheet lopputyön seminaariin asti jotka ovat oppilaan kannalta oleelliset käyttötapaus alueet.
  
 ![](https://www.lucidchart.com/publicSegments/view/9b488415-d228-4e6d-a47b-26d0fca322b7/image.png)
 
