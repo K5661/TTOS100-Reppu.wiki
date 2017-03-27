@@ -58,13 +58,13 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 |Testi|	Testin lähde |	Kuka vastaa|
 |:-:|:-:|:-:|
 |Testitapaus 1 [Spostin lähettäminen](https://github.com/K5661/TTOS100-Reppu/wiki/Testi-tapaus-1)| [Use Case 1 - JALOon rekisteröityminen](https://github.com/K5661/TTOS100-Reppu/wiki/K%C3%A4ytt%C3%B6tapaus-1) | Testaaja 2|
-|Testitapaus 2| |
+|Testitapaus 2 [Spostin lähettäminen Koulutus vastaava](https://github.com/K5661/TTOS100-Reppu/wiki/Testi-tapaus-2)|Testaaja 2 |
 |Testitapaus 3| Use Case 2|
 |Testitapaus 4 |Vaatimus REQ001 |
 |Testitapaus 5 | |
 |Testitapaus 6 | |
 
-
+https://github.com/K5661/TTOS100-Reppu/wiki/Testi-tapaus-2
 
 Aikataulu
 Status 	
