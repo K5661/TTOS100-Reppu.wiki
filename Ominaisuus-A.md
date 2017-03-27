@@ -5,7 +5,7 @@ Spostin lähettäminen automaattisesti kaikille tallentamisen tai kommentoinnin 
  * Ominaisuuden vastuuhenkilö: Koodaaja 5
  * Status (Ehdotus/Hyväksytty/Hylätty)
 
- ##Kuvaus
+## Kuvaus
 
 JALOn tulee tukea automaattista spostin lähetystä kuhunkin vaiheeseen kuuluville aktoreille. 
 Esivaatimuksena on että käyttäjä on tallentanut tai tarkistanut joka vaiheessa vaaditut sposti osoitteet.
@@ -22,36 +22,36 @@ Esivaatimuksena on että käyttäjä on tallentanut tai tarkistanut joka vaihees
 
 
 
-Tärkeimmät ominaisuuteen liittyvät käyttötapaukset (Use Cases)
+## Tärkeimmät ominaisuuteen liittyvät käyttötapaukset (Use Cases)
 
 Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
     Use Case 1
     Use Case 2
 
-Mahdolliset käyttäjätarinat (User Storys)
+## Mahdolliset käyttäjätarinat (User Storys)
 
     Oppilaana on helpompi käyttää järjestelmää sen tukiessa kussakin vaiheessa keille pitä lähettää viestiä.
     Ohjaajana saan nopeutettua omia työtehtäviäni kun spostin riveille ei tarvitse yhtenään kirjoittaa alusta alkaen kaikkea.
 
-Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
+## Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
-Ominaisuuteen liittyvät toiminnalliset vaatimukset
+## Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
 |Vaatimus: Käyttäjän rekisteröidessä itsensä järjestelmään JALO kerää sposti tiedot niiden henkilöiden osalta jotka järjestelmä automaattisesti allokoi oppilaan työhön |
 |Vaatimus: Käyttäjän tulee syöttää JALOon kuhunkin asiaan liittyvien aktoreiden sposti osoitteet kun henkilöitä pitää liittää annettuihin kenttiin (mm vertais arvioija)|
 |Vaatimus: Mikäli käyttäjällä ei ole mahdollista syöttää sposti osoitetta liitettävälle henkilölle, lähettää JALO viimeistään kolmen päivän kuluttua sposti ilmoituksen puuttuvasta sposti osoitteesta Oppilaalle|
 
 
-Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
+## Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
     Uuden spostin lähetys saa kestää < 1.5 s JAMKin sisällä lähetettäessä
 
-Ominaisuuteen liittyvät rajaukset
+## Ominaisuuteen liittyvät rajaukset
 
     Tervehdysviestin muodon on noudatettava etukäteen muodostettavaa sposti formaattia
 
-Ominaisuuuteen liittyävät testitapaukset
+## Ominaisuuuteen liittyävät testitapaukset
 Testi 	Testin lähde 	Kuka vastaa
 Testitapaus 1 	Use Case 1 	
 Testitapaus 2 		
