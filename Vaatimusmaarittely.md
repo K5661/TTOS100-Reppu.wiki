@@ -87,12 +87,21 @@ Sidosryhmiä opinnäyte työkaluun kuuluu useita ja kaikkien ryhmien kannalta pa
 
 
 Sidosryhmä | Muuta
---- | ---
-[Asiakas 1](Asiakasprofiili-1) | Normaali asiakas
-[Asiakas 1](Asiakasprofiili-1) | Normaali asiakas
-[Asiakas 1](Asiakasprofiili-1) | Normaali asiakas
-[Asiakas 1](Asiakasprofiili-1) | Normaali asiakas
-[Asiakas 1](Asiakasprofiili-1) | Normaali asiakas
+--- | --- | --- |
+[Asiakas 1](Asiakasprofiili-1) | Opiskelija |Värisokea, suomen kieli
+[Asiakas 2](Asiakasprofiili-2) | Opiskelija |Suomen kieli, mahdollinen etäkäyttäjä
+[Asiakas 3](Asiakasprofiili-10) | Opiskelija| Ruotsin kieli
+[Asiakas 4](Asiakasprofiili-3) | Palvelun tilaaja| Karo Saharinen, JAMK
+[Asiakas 5](Asiakasprofiili-4) | Valtion valvova viranomainen| Normaali asiakas
+[Asiakas 6](Asiakasprofiili-5) | Koulutus Vastaava | Normaali asiakas
+[Asiakas 8](Asiakasprofiili-6) | Opinto koordinaattori | Normaali asiakas
+[Asiakas 9](Asiakasprofiili-7) | Vertaisarvioija| Todennäköinen etäkäyttäjä
+[Asiakas 10](Asiakasprofiili-8) | Ohjaaja 1 | Normaali asiakas
+[Asiakas 11](Asiakasprofiili-9) | Ohjaaja 2 | Normaali asiakas
+[Asiakas 12](Asiakasprofiili-11) | Uhka | Mahdollisesti useita profiileita 
+[Asiakas 7](Asiakasprofiili-12) | Ylläpito, tekninen | Normaali asiakas
+
+
 [Asiakas 1](Asiakasprofiili-1) | Normaali asiakas
 [Asiakas 1](Asiakasprofiili-1) | Normaali asiakas
 [Asiakas 1](Asiakasprofiili-1) | Normaali asiakas
