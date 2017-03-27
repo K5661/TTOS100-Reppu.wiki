@@ -65,7 +65,7 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ## Ominaisuuteen liittyvät testitapaukset
 |Testi|	Testin lähde |	Kuka vastaa|
 |:-:|:-:|:-:|
-|Testitapaus 1 |Testitapaus 2 [Kommentoidun dokumentin lataaminen](https://github.com/K5661/TTOS100-Reppu/wiki/Testi-tapaus-3)|[Use Case 3 - Dokumentin lataaminen JALOon](https://github.com/K5661/TTOS100-Reppu/wiki/K%C3%A4ytt%C3%B6tapaus-3)|Testaaja 2|
+|Testitapaus 2 [Kommentoidun dokumentin lataaminen](https://github.com/K5661/TTOS100-Reppu/wiki/Testi-tapaus-3)|[Use Case 3 - Dokumentin lataaminen JALOon](https://github.com/K5661/TTOS100-Reppu/wiki/K%C3%A4ytt%C3%B6tapaus-3)|Testaaja 2|
 |Testitapaus 2| |
 |Testitapaus 3| Use Case 2|
 |Testitapaus 4 |Vaatimus REQ001 |
