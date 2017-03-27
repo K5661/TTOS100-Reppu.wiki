@@ -89,7 +89,7 @@ Sidosryhmiä opinnäyte työkaluun kuuluu useita ja kaikkien ryhmien kannalta pa
 |:-:|:-:|:-:|:-:|:-:|
 
 
-| Sidosryhmä | Muuta|
+| Sidosryhmä | Asiakas ryhmä| Muuta|
 | --- | --- | --- |
 |[Asiakas 1](Asiakasprofiili-1) | Opiskelija |Värisokea, suomen kieli|
 |[Asiakas 2](Asiakasprofiili-2) | Opiskelija |Suomen kieli, mahdollinen etäkäyttäjä|
