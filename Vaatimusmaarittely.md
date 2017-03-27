@@ -4,26 +4,28 @@
 ## Sisällysluettelo
 * [Johdanto](#Johdanto)
 * [Vaatimusmäärittelytyön tilaaja](#Tilaaja)
-* [Vaatimusmäärittelyn toimittaja]()
-* [Palvelu kuvaus]()
-* [Asiakastarina]()
-* [Sidosryhmät ja profiilikuvaukset]()
-* [Sidosryhmäkuva]()
-* [Asiakaspolku]()
-* [Tuotteen yleisiä vaatimuksia ja rajoituksia]()
-* [Yleiset käyttötapaukset]()
-* [Yleiset toiminnalliset vaatimukset]()
-* [Yleiset ei-toiminnalliset vaatimukset]()
-* [Suorituskyky]()
-* [Luotettavuus]()
-* [Tietoturva]()
-* [Palvelu MockUp]()
-* [Käytettävyys]()
-* [Tärkeimmät ominaisuudet]()
-* [Julkaisun suunnitelma]()
-* [Testaus ja laadunvarmistus]()
-* [Lähteet]()
+* [Vaatimusmäärittelyn toimittaja](#Toimittaja)
+* [Palvelu kuvaus](#Palvelukuvaus)
+* [Asiakastarina](#Asiakastarina)
+* [Sidosryhmät ja profiilikuvaukset](#Sidosryhmät)
+* [Sidosryhmäkuva](#Sidosryhmäkuva)
+* [Asiakaspolku](#Asiakaspolku)
+* [Tuotteen yleisiä vaatimuksia ja rajoituksia](#Tuotteen-yleisiä)
+* [Yleiset käyttötapaukset](#Yleiset-käyttö)
+* [Yleiset toiminnalliset vaatimukset](#yleiset-toiminnalliset)
+* [Yleiset ei-toiminnalliset vaatimukset](#Yleiset-ei-toiminnalliset)
+* [Suorituskyky](#Suorituskyky)
+* [Luotettavuus](#Luotettavuus)
+* [Tietoturva](#Tietoturva)
+* [Palvelu MockUp](#Palvelun-mockup)
+* [Käytettävyys](#Käytettävyys)
+* [Tärkeimmät ominaisuudet](# Tärkeimmät)
+* [Julkaisun suunnitelma](#Julkaisun-suunnitelma)
+* [Testaus ja laadunvarmistus](#Testaus_ja_laadunvarmistus)
+* [Lähteet](#Lähteet)
 
+
+<a name="Tuotteen"></a>
 
 <a name="Johdanto"></a>
 ### Johdanto 
@@ -48,10 +50,12 @@ Arviointi prosessi itsessään on täysin manuaalinen tänä päivänä jota tos
 
 JAMK-IT, Karo Saharinen
 
+<a name="Toimittaja"></a>
 ### Vaatimusmäärittelyn toimittaja
 
 K5661
 
+<a name="Palvelukuvaus"></a>
 ### Palvelukuvaus
 
 Palvelun tulee toteuttaa sekä lopputyöhön liittyvä prosessi että toteuttaa JAMKissa jo käytössä olevat arviointi kriteerit ohjattuna prosessina siten että sekä oppilaalla ja ohjaajalla on järjestelmän kautta olemassa polku jota kulkea lopputyöhön liittyvä prosessi alusta loppuun asti. Alla nykyinen opinnäytetyön arviointi kriteeristö:
@@ -74,7 +78,7 @@ Työkalun toteutuksessa huomioon otettavat aktorit eli eri osapuolet joilla kull
 
 Työkalun määrittelyssä tulee ottaa huomioon mahdollisimman laajasti myös työkalun käyttäjä osapuolet jotta heidän näkemyksensä saadaan työkalun määrittely ja toteuttamis vaiheessa esiin. Myös ne asiaan liittyvät henkilöt jotka eivät tyypillisesti käytä tietotekniikan työkaluja pääsääntöisesti tai tiedetään suosivan muita menetelmiä tulee saada mukaan määrittely ja kommentointi vaiheisiin mukaan. Myös työkalun testaamisvaiheessa ja hyväksynnässä tulee pitää huolta että mahdollisimman laajalti saadaan asiaa käsiteltyä sitä käyttämään tulevien henkilöiden osalta jotta pilotointi vaihe ja sitä seuraava implementointi vaihe saadaan vietyä läpi mahdollisimman joustavasti.
 
-
+<a name="Asiakastarina"></a>
 ## Asiakastarina
 
 Asiakastarina esitetään kunkin palvelua käyttävän aktorin kannalta. Jokainen kuvaus on siten erilainen ja pitää 
@@ -84,6 +88,7 @@ Tässä kohtaa keskitytään kuvaamaan asiakastarina oppilaan osalta. Sitä vart
 
 [Asiakas tarina](https://github.com/K5661/TTOS100-Reppu/wiki/Asiakastarina-1)
 
+<a name="Sidosryhmät"></a>
 ## Sidosryhmät ja profiilikuvaukset
 
 Sidosryhmiä opinnäyte työkaluun kuuluu useita ja kaikkien ryhmien kannalta palvelu koetaan erilaisena. Kaikki asiaan liittyvät sidosryhmät on pyritty kartoittamaan:
@@ -108,6 +113,7 @@ Yksityiskohtaiset tiedot löytyvät oheisesta linkistä:
 ![Asiakasprofiili kuvaukset](https://github.com/K5661/TTOS100-Reppu/wiki/Asiakasprofiili-kuvaukset)
 
 
+<a name="Sidosryhmäkuva"></a>
 ## Sidosryhmäkuva
 
 Sidosryhmä kuvassa esitetään lopputyön työkaluun liittyvät eri toimijat (actors) ja heidän suhteensa palveluun. Myös henkilöprofiili joka muodostaa saattaa muodostaa uhan palvelulle on otettu mukaan jotta se osataan huomioida ajoissa.
@@ -115,7 +121,7 @@ Sidosryhmä kuvassa esitetään lopputyön työkaluun liittyvät eri toimijat (a
 [Sidosryhmäkuva](https://github.com/K5661/TTOS100-Reppu/wiki/Sidosryhm%C3%A4-kuva)
 
 
-
+<a name="Asiakaspolku"></a>
 ## Asiakaspolku
 
 Kullakin käyttäjäryhmällä on oma asiakaspolkunsa sillä kukin käyttää palvelua ja sen tarjoamia työkaluja eri tavalla. Ne kaikki tulisi käydä läpi erikseen jotta saadaan hahmotettua eri vaiheet ja interaktiot. Tässä tapauksessa tarttumapinta kuvausta käytetään hahmottamaan Opiskelija -asiakasryhmän asiakaspolun läpi kulkemiseen.
@@ -124,7 +130,7 @@ Asiakaspolku kuvaus löytyy oheisesta linkistä:
 
 [Asiakaspolku](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
 
-
+<a name="Tuotteen"></a>
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia
 
 Jalon toteutuksessa tulee ottaa huomioon seuraavat yleiset vaatimukset sekä rajoitukset:
@@ -148,6 +154,7 @@ JALOssa tulee olla näkyvissä aikataulu lopputyön suhteen graafisena johon opi
 Palvelun tulee pitää sisällään riittävä tietoturvallisuus jotta voidaan varmistua ympäristön koskemattomuudesta niin paikallisessa kuin myös etäkäytössä, myös mobiileihin järjestelmiin.
 
 
+<a name="Yleiset-käyttö"></a>
 ## Yleiset käyttötapaukset (2)
 
 JALO palveluun tulee toteuttaa yleisiä käyttötapauksia sen eri vaiheisiin jotta kaikille käyttäjille on olemassa heidän tarvitsemansa toiminteet. Oheinen UML -kuvaus esittää pääpiirteittäin JALO palvelun tyypilliset prosessi vaiheet lopputyön seminaariin asti jotka ovat oppilaan kannalta oleelliset käyttötapaus alueet.
@@ -162,7 +169,7 @@ Tässä tutkielmassa on otettu lähempään tarkasteluun seuraavat käyttötapau
 [Oppilaan JALOon rekisteröityminen](https://github.com/K5661/TTOS100-Reppu/wiki/K%C3%A4ytt%C3%B6tapaus-1)
 
 
-
+<a name="#Palvelun-toiminnalliset"></a>
 ## Palveluun liittyvät toiminnalliset vaatimukset (10)
 
 JALO palveluun määritetään toiminnallisia vaatimuksia, joiden toteuttamisen kautta voidaan myös seurata ja ohjata palvelun toteuttamista. Toiminnalliset vaatimukset on koottu yhdessä palvelun tilaajan kanssa sekä huomioon ottaen käyttäjä ryhmien haastatteluissa esiintulleita ominaisuus vaatimuksia. 
@@ -183,6 +190,7 @@ Alla olevassa taulukossa on esitetty 10 toiminnallista vaatimusta esimerkkinä k
 | VA-4068 | Lopputyön kommentointeja ei voi muokata oppilaan toimesta .  | Ohjaaja 2 kommentointi | Koodaaja 1 | Toteutettava |
 
 
+<a name="#Palvelun-ei-toiminnalliset"></a>
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
 Palveluun liittyvät ei toiminnalliset vaatimukset kuvaavat välttämättömiä toteutettavia toiminteita jotka tukevat palvelun toimintaa mutta eivät suoranaisesti näy palvelun käyttäjille. Ylläpitäjä puolestaan tulee käyttämään ainakin osaa näiden vaatimusten kautta toteutettavista ominaisuuksista:
@@ -195,7 +203,7 @@ Palveluun liittyvät ei toiminnalliset vaatimukset kuvaavat välttämättömiä 
 | VA-8033 | Palvelun tulee mahdollistaa etätyöskentely | Järjestelmän saatavuus | Järjestelmä suunnittelija 1 | Toteutettava |
 | VA-8036 | Palvelun tulee mahdollistaa mobiili työskentely | Järjestelmän saatavuus | Järjestelmä suunnittelija 1 | Toteutettava |
 
-
+<a name="#Suorituskyky"></a>
 ### Suorituskyky
 
 JALO -järjestelmän suorituskyky on oleellista olla tasolla joka tukee ja auttaa sen käyttäjiä suoritumaan päivittäisistä lopputyöhön liittyvistä asioista. JAMKin ollessa kansainvälisesti tunnustettu oppilaitos sen järjestelmien tulee pystyä tukemaan oppilaitaan niin kotimaassa kuten myös mahdollisia toimeksiantoja myös ulkomailla tehtäviä lopputyö tutkintoja varten.
@@ -220,7 +228,7 @@ https://github.com/K5661/TTOS100-Reppu/wiki/Ei-toiminnallinen-suorituskyky-vaati
 https://github.com/K5661/TTOS100-Reppu/wiki/Ei-toiminnallinen-suorituskyky-vaatimus-2)
 
 
-
+<a name="#Luotettavuus"></a>
 ### Luotettavuus
 
 JALO järjestelmän tulee olla luotettavuudeltaan 24/7 saatavilla sen käyttäjille. Käyttäjien käyttöajat voivat olla mihin tahansa aikaan vuorokaudesta. Palvelun pitää siten olla kahdennettu siten että pääpalvelimen mahdollisen vikaantumisen aikana on olemassa välittömästi toimintavalmiudessa varmistuspalvelin. Tietokanta järjestelmä on siten Master-Master tyyppinen kahdennettu systeemi jossa molemmilla palvelimilla on 1:1 sama sisältö. Molemmat oat online koko ajan.
@@ -232,7 +240,7 @@ JALO järjestelmän tulee olla luotettavuudeltaan 24/7 saatavilla sen käyttäji
 | VA-7029 | Tietokannalle on toteutettava master-master kopio järjestelmä jossa kaksi kantaa pitää sisällään 1:1 saman sisällön| Toimintavarmuus | Järjestelmä suunnittelija | Toteutettava|
 
 
-
+<a name="#Tietoturva"></a>
 ### Tietoturva
 
 JALO järjestelmän tulee suojata käyttäjiään ulkopuolisilta vihamielisiltä hyökkäyksiltä kuin myös vahingossa tapahtuvilta virheiltä jotka voisivat johtaa tietojen muuttumiseen tai katoamiseen. Ulkopuolisten hyökkäyksien estämisessä tulee tehdä oma tutkielma ottaen huomioon edellä mainittu 24/7 palvelun saatavuus. 
@@ -250,7 +258,7 @@ https://github.com/K5661/TTOS100-Reppu/wiki/Ei-toiminnallinen-tietoturva-vaatimu
 [Yksityiskohdat VA-9022](
 https://github.com/K5661/TTOS100-Reppu/wiki/Ei-toiminnallinen-tietoturva-vaatimus-2)
 
-
+<a name="#Käytettävyys"></a>
 ### Käytettävyys
 
 Palvelun on oltava käytettävissä kaikille käyttäjäryhmille. Mukaan luetaan myös henkilöt joilla on olemassa jokin rajoite tai muu pääkäyttäjä ryhmistä poikkeava ominaisuus jonka perustella järjestelmään pitää tehdä poikkeuksia jotta nämä käyttäjä luokat saadaan tuettua.
@@ -262,7 +270,7 @@ Palvelun on oltava käytettävissä kaikille käyttäjäryhmille. Mukaan luetaan
 | VA-0506 | Tarvittaessa järjestelmän pitää pystyä lukemaan käyttäjälle annettu palaute | Käytettävyys | UI suunnittelija| Pienempi prioriteetti | 
 | VA-507 | Järjestelmän fontti koko on oltava muutettavissa | Käytettävyys | UI suunnittelija | Toteutettava
 
-
+<a name="#Palvelu-mockup"></a>
 ## Palvelu MockUp-prototyyppi
 
 qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
@@ -271,7 +279,7 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ![](https://openclipart.org/image/800px/svg_to_png/236916/1452485143.png&disposition=attachment)
 
-
+<a name="#Tunnistetut_ominaisuudet"></a>
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 Palvelun tärkeimpiä ominaisuuksia jotka helpottavat entiseen järjestelmään verrattuna lopputyönhyväksyntä
 prosessia ovat alla listatut ominaisuudet A, B ja C. Automaattinen spostin lähetäminen, dokumentin lataaminen (Ohjaajan kommentit) ja v1.0 hyväksyntä prosessit muuttuvat helpompaan suuntaan JALOn kautta.
@@ -282,7 +290,7 @@ prosessia ovat alla listatut ominaisuudet A, B ja C. Automaattinen spostin lähe
 | [Ominaisuus B - Dokumentin lataaminen järjestelmään](https://github.com/K5661/TTOS100-Reppu/wiki/Ominaisuus-B) | 1| Toteutettava|
 | [Ominaisuus C - Dokumentin v1.0 hyväksyntä prosessi](https://github.com/K5661/TTOS100-Reppu/wiki/Ominaisuus-C) | 1|Toteutettava |
 
-
+<a name="#Julkaisun-suunnitelma"></a>
 ## Julkaisun suunnitelma
 
 | Aika + Ominaisuus | Kuvaus | Vastuu | Prioriteetti |
@@ -294,9 +302,10 @@ prosessia ovat alla listatut ominaisuudet A, B ja C. Automaattinen spostin lähe
 https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md
 
 
-
+<a name="#Testauksen-vaatimukset"></a>
 # Testauksen vaatimukset (Testing requirements)
 
+<a name="#Testattavuus"></a>
 ### Testattavuus
 
 | ID | Vaatimuksen kuvaus | kategoria | Vastuullinen |
@@ -307,13 +316,13 @@ https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master
 | VT-1007 | JALO osaa kytkeä oppilaaseen oikeat ohjaajat ja koulutus vastaavan| Testattavuus | Testaaja 2 | 
 | VT-1009 | JALO osaa lähettää oppilaan dokumentin v1.0 version oikeille vastaanottajille | Testattavuus | Testaaja 1 | 
 
-
+<a name="#Tunistetut-riskit"></a>
 # Tunnistetut riskit ja testikohteet
 
   * Riski -> Testaustarve
   * Vaatimus -> Testaustarve
 
-
+<a name="#Dokumentit-standardit"></a>
 ### Dokumentit, standardit ja lähteet
 
 * JALOn määritys perustuu Julkishallinnosta annettuihin määräyksiin ja dokumentti muotoon ominaisuuksien osalta.
