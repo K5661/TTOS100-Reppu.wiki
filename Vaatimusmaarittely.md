@@ -2,12 +2,17 @@
 
 
 ## Sisällysluettelo
-
+* [Johdanto]()
+* [Vaatimusmäärittelytyön tilaaja]()
+* [Vaatimusmäärittelyn toimittaja]()
+* [Palvelu kuvaus]()
 * [Asiakastarina]()
 * [Sidosryhmät ja profiilikuvaukset]()
 * [Sidosryhmäkuva]()
 * [Asiakaspolku]()
-* [Yleinen käyttötapaus]()
+* [Tuotteen yleisiä vaatimuksia ja rajoituksia]()
+* [Yleiset käyttötapaukset]()
+
 * [Yleiset toiminnalliset vaatimukset]()
 * [Yleiset ei-toiminnalliset vaatimukset]()
 * [Palvelu MockUp]()
@@ -17,15 +22,9 @@
 * [Testaus ja laadunvarmistus]()
 * [Lähteet]()
 
-### Vaatimusmäärittelytyön tilaaja
 
-JAMK-IT, Karo Saharinen
 
-### Vaatimusmäärittelyn toimittaja
-
-K5661
-
-## Johdatus
+## Johdanto
 
 Tässä dokumentissa kuvaillaan vaatimusmäärittely JAMK:in uudelle päättötyönarviointityökalulle.
 
@@ -41,6 +40,14 @@ suositellusta ja myös vaaditusta menettelystä. Tämä löytyy JAMKin verkkosiv
 
 
 Arviointi prosessi itsessään on täysin manuaalinen tänä päivänä jota tosin tukee taulukko johon merkinnät voi tehdä. Sen nopeuttamiseksi ja yhdenmukaistamiseksi tarvitaan työkalu, joka mahdollistaa oppilaan kannalta työn tekemiseen tarvittavien henkilöiden ja varauten liittämisen työhön sekä automatisoimaan kommentointi prosessi molempiin suuntiin niin oppilaalle kuin ohjaajillekin.
+
+### Vaatimusmäärittelytyön tilaaja
+
+JAMK-IT, Karo Saharinen
+
+### Vaatimusmäärittelyn toimittaja
+
+K5661
 
 ### Palvelukuvaus
 
@@ -72,7 +79,7 @@ Tässä kohtaa keskitytään kuvaamaan asiakastarina oppilaan osalta. Sitä vart
 
 [Asiakas tarina](https://github.com/K5661/TTOS100-Reppu/wiki/Asiakastarina-1)
 
-## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
+## Sidosryhmät ja profiilikuvaukset
 
 Sidosryhmiä opinnäyte työkaluun kuuluu useita ja kaikkien ryhmien kannalta palvelu koetaan erilaisena. Kaikki asiaan liittyvät sidosryhmät on pyritty kartoittamaan:
 
@@ -94,7 +101,7 @@ Sidosryhmiä opinnäyte työkaluun kuuluu useita ja kaikkien ryhmien kannalta pa
 [Asiakasprofiili kuvaukset](https://github.com/K5661/TTOS100-Reppu/wiki/Asiakasprofiili-kuvaukset)
 
 
-## Sidosryhmäkuva (Stakeholder map)
+## Sidosryhmäkuva
 
 Sidosryhmä kuvassa esitetään lopputyön työkaluun liittyvät eri toimijat (actors) ja heidän suhteensa palveluun. Myös henkilöprofiili joka muodostaa saattaa muodostaa uhan palvelulle on otettu mukaan jotta se osataan huomioida ajoissa.
 
@@ -102,7 +109,7 @@ Sidosryhmä kuvassa esitetään lopputyön työkaluun liittyvät eri toimijat (a
 
 
 
-## Asiakaspolku (Customer Journey)
+## Asiakaspolku
 
 Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
 totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
@@ -115,17 +122,20 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 ![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
 
 
-## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
+## Tuotteen yleisiä vaatimuksia ja rajoituksia
 
 JALOn tulee toteuttaa Oppilaan ja hänen työtään arvioivien henkilöiden kommunikaatio ympäristö. 
 Järjestelmällä tulee olla erilaiset toiminta alueet ja oikeudet Oppilaalle, Koulutus Vastaavalle, Ohjaaja 1:lle, 
 Ohjaaja 2:lle, Vertaisarvioijalle sekä Työn tilaajalle.
+
 Järjestelmän tulee pitää kirjaa kaikista järjestelmään tehtävistä kirjautumisista, talletuksista,
 kommenteista, arvioinneista ja hyväksynnöistä.
 
+JALOn tulee tukea myös nykyisin hyvin yleisiä käyttö
 
 
-## Yleiset käyttötapaukset (General Use Cases)
+
+## Yleiset käyttötapaukset (2)
 
 Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
 totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
@@ -138,7 +148,7 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 ![](https://openclipart.org/image/800px/svg_to_png/28058/cfry-Use-Case.png&disposition=attachment)
 ![](https://www.lucidchart.com/publicSegments/view/9b488415-d228-4e6d-a47b-26d0fca322b7/image.png)
 
-## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
+## Palveluun liittyvät toiminnalliset vaatimukset
 
 Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
 totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
