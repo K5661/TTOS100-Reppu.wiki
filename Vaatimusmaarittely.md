@@ -207,8 +207,8 @@ Käyttäjän käyttäessä järjestelmää on oleellista että toiminteet pystyt
 
 | ID | Vaatimuksen kuvaus | Suorituskyky | Vastuullinen | Yksityiskohdat|
 |:-:|:-:|:-:|:-:|:-:|
-| REQ1034 | JALOon kirjautumisen kestoaika | <5s | Järjestelmä suunnittelija | 
-| REQ1035 | Henkilön luominen JALOon ja siitä ilmoitus käyttäjälle spostilla | <15 sekuntia | Järjestelmä suunnittelija | 
+| REQ1034 | JALOon kirjautumisen kestoaika | <5s | Järjestelmä suunnittelija | Linkki taulukon alla|
+| REQ1035 | Henkilön luominen JALOon ja siitä ilmoitus käyttäjälle spostilla | <15 sekuntia | Järjestelmä suunnittelija| Linkki taulukon alla|
 
 [Yksityiskohdat REQ1034](
 https://github.com/K5661/TTOS100-Reppu/wiki/Ei-toiminnallinen-suorituskyky-vaatimus-1)
