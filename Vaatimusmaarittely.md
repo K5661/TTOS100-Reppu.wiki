@@ -186,9 +186,9 @@ Palveluun liittyvät ei toiminnalliset vaatimukset kuvaavat välttämättömiä 
 
 | ID | Ei-toiminnallinen vaatimuksen kuvaus | Kategoria | Vastuullinen | Tila|
 |:-:|:-:|:-:|:-:|:-:|
-| VA-8036 | Palvelun toimintavarmuuden on oltava 24/7 johtuen oppilaiden ja ohjaajien ajankäytöstä ympäri vuorokauden | Toimintavarmuus | Koodaaja 1 | Toteutettava|
+| VA-8036 | Palvelua pitää pystyä käyttämään kaikilla neljän pääkäyttöjärjestelmän selaimella (Windows 10, Android Nougat, iOS 10, Ubuntu 16.04.2) | Yhteensopivuus | Koodaaja 1 | Toteutettava|
 | VA-8037 | Palvelun käyttökustannusten tulee olla mahdollisimman alhaiset | Toiminta kustannukset | Järjestelmä suunnittelija 1 | Toteutettava|
-| VA-8039  | Palvelusta on otettava säännöllisin väliajoin varmuuskopiot, vähintään 24h välein | Toimintavarmuus | Koodaaja 2 | Toteutettava |
+| VA-8039  | Palvelulle on oltava olemassa tuki virhetilanteiden hallitsemiseksija korjaamiseksi | Toimintavarmuus | Koodaaja 2 | Toteutettava |
 | VA-8033 | Palvelun tulee mahdollistaa etätyöskentely | Järjestelmän saatavuus | Järjestelmä suunnittelija 1 | Toteutettava |
 | VA-8036 | Palvelun tulee mahdollistaa mobiili työskentely | Järjestelmän saatavuus | Järjestelmä suunnittelija 1 | Toteutettava |
 
@@ -218,22 +218,20 @@ https://github.com/K5661/TTOS100-Reppu/wiki/Ei-toiminnallinen-suorituskyky-vaati
 
 
 
-### Luotettavuus?
+### Luotettavuus
 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+JALO järjestelmän tulee olla luotettavuudeltaan 24/7 saatavilla sen käyttäjille. Käyttäjien käyttöajat voivat olla mihin tahansa aikaan vuorokaudesta. Palvelun pitää siten olla kahdennettu siten että pääpalvelimen mahdollisen vikaantumisen aikana on olemassa välittömästi toimintavalmiudessa varmistuspalvelin. Tietokanta järjestelmä on siten Master-Master tyyppinen kahdennettu systeemi jossa molemmilla palvelimilla on 1:1 sama sisältö. Molemmat oat online koko ajan.
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
+| ID | Vaatimuksen kuvaus | kategoria | Vastuullinen |Tila|
+|:-:|:-:|:-:|:-:|:-:|
+| VA-7026 | Palvelun toimintavarmuuden on oltava 24/7 johtuen oppilaiden ja ohjaajien ajankäytöstä ympäri vuorokauden | Toimintavarmuus | Koodaaja 1 | Toteutettava|
+| VA-7028  | Palvelusta on otettava säännöllisin väliajoin varmuuskopiot, vähintään 24h välein | Luotettavuus | Koodaaja 2 | Toteutettava |
+| VA-7029 | Tietokannalle on toteutettava master-master kopio jäjrestelmä jossa kaksi kantaa pitää sisällään 1:1 saman sisällön| Toimintavarmuus | Järjestelmä suunnittelija | Toteutettava|
 
 
 ### Tietoturva
 
-JALO järjestelmän tulee suojata käyttäjiään ulkopuolisilta vihamielisiltä hyökkäyksiltä kuin myös vahingossa tapahtuvilta virheiltä jotka voisivat johtaa tietojen muuttumiseen tai katoamiseen. Ulkopuolisten hyökkäyksien estämisessä tulee tehdä oma tutkielma ottaen huomioon edellä mainittu 24/7 palvelun saatavuus.
+JALO järjestelmän tulee suojata käyttäjiään ulkopuolisilta vihamielisiltä hyökkäyksiltä kuin myös vahingossa tapahtuvilta virheiltä jotka voisivat johtaa tietojen muuttumiseen tai katoamiseen. Ulkopuolisten hyökkäyksien estämisessä tulee tehdä oma tutkielma ottaen huomioon edellä mainittu 24/7 palvelun saatavuus. 
 
 Tietoturvaan vaikuttaa useat eri järjestelmän kohdat ja niissä käytettävät suojaukset ja salaukset. Alla on esitetty kaksi tietoturva vaatimusta joilla pystytään takaamaan yhteyden suojaus sekä sisään kirjautumisen varmistus.
 
