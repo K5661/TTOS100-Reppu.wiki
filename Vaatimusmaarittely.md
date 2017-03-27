@@ -203,11 +203,18 @@ Normaaliolosuhteissa paikallisesti JAMKin rakennusten sisältä järjestelmää 
  
 Mobiili järjestelmän kautta sallitaan 250ms latenssi vasteissa verkon latenssien vaikuttaessa asiaan. Mikäli järjestelmä käytetään ulkomailta voivat viimeet olla vielä pidempiä, jopa 2000ms asti.
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+Käyttäjän käyttäessä järjestelmää on oleellista että toiminteet pystytään myös järjestelmän kannalta tekemään riittävnä nopeasti. Määritelmät kestoajoista ovat toiminne kohtaisia.
+
+| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen | Yksityiskohdat|
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
+| REQ034 | JALOon kirjautumisen kestoaika | <5s | Järjestelmä suunnittelija | [Yksityiskohdat](
+https://github.com/K5661/TTOS100-Reppu/wiki/Ei-toiminnallinen-suorituskyky-vaatimus-1)|
+| REQ00x | Henkilön luominen JALOon ja siitä ilmoitus käyttäjälle spostilla | <15 sekuntia | Järjestelmä suunnittelija | [Yksityiskohdat](
+https://github.com/K5661/TTOS100-Reppu/wiki/Ei-toiminnallinen-suorituskyky-vaatimus-2) |
+
+https://github.com/K5661/TTOS100-Reppu/wiki/Ei-toiminnallinen-suorituskyky-vaatimus-1
+
+https://github.com/K5661/TTOS100-Reppu/wiki/Ei-toiminnallinen-suorituskyky-vaatimus-2
 
 ### Luotettavuus?
 
