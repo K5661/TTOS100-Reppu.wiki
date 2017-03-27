@@ -5,7 +5,7 @@ Spostin lähettäminen automaattisesti kaikille tallentamisen tai kommentoinnin 
  * Ominaisuuden vastuuhenkilö: Koodaaja 5
  * Status (Ehdotus/Hyväksytty/Hylätty)
 
-##Kuvaus
+ ##Kuvaus
 
 JALOn tulee tukea automaattista spostin lähetystä kuhunkin vaiheeseen kuuluville aktoreille. 
 Esivaatimuksena on että käyttäjä on tallentanut tai tarkistanut joka vaiheessa vaaditut sposti osoitteet.
