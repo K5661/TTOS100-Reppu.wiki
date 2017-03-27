@@ -117,13 +117,10 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 
 
-Aikataulu
-Status 	
+Aikataulu 30.03.2018
+Status 	Ei suoritettu
 Hyväksytty/ Hylätty 	-
 
 
 
-
-
-Ominaisuus B: Ohjaaja 1 palauttaa kommentointinsa oppilaalle lataamalla JALOon oman version dokumentista 
 
