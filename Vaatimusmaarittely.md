@@ -13,8 +13,10 @@
 * [Tuotteen yleisiä vaatimuksia ja rajoituksia]()
 * [Yleiset käyttötapaukset]()
 * [Yleiset toiminnalliset vaatimukset]()
-
 * [Yleiset ei-toiminnalliset vaatimukset]()
+* [Suorituskyky]()
+* [Luotettavuus]()
+* [Tietoturva]()
 * [Palvelu MockUp]()
 * [Tärkeimmät ominaisuudet]()
 * [Julkaisun suunnitelma]()
@@ -207,13 +209,13 @@ Käyttäjän käyttäessä järjestelmää on oleellista että toiminteet pystyt
 
 | ID | Vaatimuksen kuvaus | Suorituskyky | Vastuullinen | Yksityiskohdat|
 |:-:|:-:|:-:|:-:|:-:|
-| REQ1034 | JALOon kirjautumisen kestoaika | <5s | Järjestelmä suunnittelija | Linkki taulukon alla|
-| REQ1035 | Henkilön luominen JALOon ja siitä ilmoitus käyttäjälle spostilla | <15 sekuntia | Järjestelmä suunnittelija| Linkki taulukon alla|
+| VA-1034 | JALOon kirjautumisen kestoaika | <5s | Järjestelmä suunnittelija | Linkki taulukon alla|
+| VA-1035 | Henkilön luominen JALOon ja siitä ilmoitus käyttäjälle spostilla | <15 sekuntia | Järjestelmä suunnittelija| Linkki taulukon alla|
 
-[Yksityiskohdat REQ1034](
+[Yksityiskohdat VA-1034](
 https://github.com/K5661/TTOS100-Reppu/wiki/Ei-toiminnallinen-suorituskyky-vaatimus-1)
 
-[Yksityiskohdat REQ1035](
+[Yksityiskohdat VA-1035](
 https://github.com/K5661/TTOS100-Reppu/wiki/Ei-toiminnallinen-suorituskyky-vaatimus-2)
 
 
@@ -238,13 +240,13 @@ Tietoturvaan vaikuttaa useat eri järjestelmän kohdat ja niissä käytettävät
 
 | ID | Vaatimuksen kuvaus | kategoria | Vastuullinen | Yksityiskohdat|
 |:-:|:-:|:-:|:-:|:-:|
-| REQ9020 | Selain yhteydellä on käytettävä TLS v1.2 suojausta| Tietoturva | Järjestelmä suunnittelija | Linkki taulukon alla|
-| REQ9022 | JALOn käytettävä kaksivaiheista tunnistautumista| Tietoturva | Järjestelmä suunnittelija | Linkki taulukon alla|
+| VA-9020 | Selain yhteydellä on käytettävä TLS v1.2 suojausta| Tietoturva | Järjestelmä suunnittelija | Linkki taulukon alla|
+| VA-9022 | JALOn käytettävä kaksivaiheista tunnistautumista| Tietoturva | Järjestelmä suunnittelija | Linkki taulukon alla|
 
-[Yksityiskohdat REQ9020](
+[Yksityiskohdat VA-9020](
 https://github.com/K5661/TTOS100-Reppu/wiki/Ei-toiminnallinen-tietoturva-vaatimus-1)
 
-[Yksityiskohdat REQ9022](
+[Yksityiskohdat VA-9022](
 https://github.com/K5661/TTOS100-Reppu/wiki/Ei-toiminnallinen-tietoturva-vaatimus-2)
 
 
