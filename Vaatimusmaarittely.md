@@ -24,7 +24,7 @@
 * [Testauksen vaatimukset](#Testauksen-vaatimukset)
 * [Tärkeimmät tunnistetut ominaisuudet](#Tärkeimmät-tunnistetut)
 * [Julkaisun suunnitelma](#Julkaisun-suunnitelma)
-* [Testaus ja laadunvarmistus](#Testaus-ja-laadunvarmistus)
+* [Testauksen vaatimukset](#Testauksen-vaatimukset)
 * [Testattavuus](#Testatavuus)
 * [Tunnistetut riskit ja testikohteet](#Tunnistetut-riskit)
 * [Dokumentit ja standardit](#Dokumentit-standardit)
@@ -308,10 +308,8 @@ https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master
 
 
 <a name="Testauksen-vaatimukset"></a>
-# Testauksen vaatimukset (Testing requirements)
+### Testauksen vaatimukset (Testing requirements)
 
-<a name="Testattavuus"></a>
-### Testattavuus
 
 | ID | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
@@ -322,7 +320,7 @@ https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master
 | VT-1009 | JALO osaa lähettää oppilaan dokumentin v1.0 version oikeille vastaanottajille | Testattavuus | Testaaja 1 | 
 
 <a name="Tunnistetut-riskit"></a>
-# Tunnistetut riskit ja testikohteet
+### Tunnistetut riskit ja testikohteet
 
   * Riski -> Testaustarve
   * Vaatimus -> Testaustarve
