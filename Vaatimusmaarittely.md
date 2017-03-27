@@ -304,7 +304,7 @@ https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master
 | VT-1003 | JALOon pystyy tallentamaan dokumentteja| Testattavuus | Testaaja 1 | 
 | VT-1005 | JALO tunnistaa oppilaan oikein ensimmäisessä kirjautumisessa| Testattavuus | Testaaja 2 | 
 | VT-1007 | JALO osaa kytkeä oppilaaseen oikeat ohjaajat ja koulutus vastaavan| Testattavuus | Testaaja 2 | 
-| VT-1007 | JALO osaa lähettää oppilaan dokumentin v1.0 version oikeille vastaanottajille | Testattavuus | Testaaja 1 | 
+| VT-1009 | JALO osaa lähettää oppilaan dokumentin v1.0 version oikeille vastaanottajille | Testattavuus | Testaaja 1 | 
 
 
 # Tunnistetut riskit ja testikohteet
