@@ -12,7 +12,7 @@
 * [Asiakaspolku](#Asiakaspolku)
 * [Tuotteen yleisiä vaatimuksia ja rajoituksia](#Tuotteen-yleisiä)
 * [Yleiset käyttötapaukset](#Yleiset-käyttö)
-* [Yleiset toiminnalliset vaatimukset](#yleiset-toiminnalliset)
+* [Yleiset toiminnalliset vaatimukset](#Yleiset-toiminnalliset)
 * [Yleiset ei-toiminnalliset vaatimukset](#Yleiset-ei-toiminnalliset)
 * [Suorituskyky](#Suorituskyky)
 * [Luotettavuus](#Luotettavuus)
