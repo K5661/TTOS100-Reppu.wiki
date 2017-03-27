@@ -22,13 +22,10 @@
 * [Tärkeimmät ominaisuudet](#Tärkeimmät-tunnistetut)
 * [Julkaisun suunnitelma](#Julkaisun-suunnitelma)
 * [Testauksen vaatimukset](#Testauksen-vaatimukset)
-* [Testattavuus](#Testattavuus)
 * [Tunnistetut riskit ja testikohteet](#Tunnistetut-riskit)
 * [Dokumentit ja standardit](#Dokumentit-standardit)
 * [Lähteet](#Lähteet)
 
-
-<a name="Tuotteen"></a>
 
 <a name="Johdanto"></a>
 ### Johdanto 
