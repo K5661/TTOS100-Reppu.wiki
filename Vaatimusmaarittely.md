@@ -91,9 +91,8 @@ Sidosryhmiä opinnäyte työkaluun kuuluu useita ja kaikkien ryhmien kannalta pa
 |[Asiakas 11](Asiakasprofiili-11) | Uhka | Mahdollisesti useita profiileita, henkilöryhmä jotka eivät näe IT-järjestelmien etenemisen hyötynä vaan ylimääräisenä työnä |
 |[Asiakas 12](Asiakasprofiili-12) | Ylläpito, tekninen | Normaali asiakas, palvelun paikallinen ylläpitäjä, 1st tier support joka tarjoaa nopean avun perus käyttötilanteiden ongelmissa  |
 
-[Sidosryhmäkuva](https://github.com/K5661/TTOS100-Reppu/wiki/Asiakasprofiili-kuvaukset)
+[Asiakasprofiili kuvaukset](https://github.com/K5661/TTOS100-Reppu/wiki/Asiakasprofiili-kuvaukset)
 
-https://github.com/K5661/TTOS100-Reppu/wiki/Asiakasprofiili-kuvaukset
 
 ## Sidosryhmäkuva (Stakeholder map)
 
