@@ -237,10 +237,10 @@ JALO järjestelmän tulee suojata käyttäjiään ulkopuolisilta vihamielisiltä
 
 Tietoturvaan vaikuttaa useat eri järjestelmän kohdat ja niissä käytettävät suojaukset ja salaukset. Alla on esitetty kaksi tietoturva vaatimusta joilla pystytään takaamaan yhteyden suojaus sekä sisään kirjautumisen varmistus.
 
-| ID | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| ID | Vaatimuksen kuvaus | kategoria | Vastuullinen | Yksityiskohdat|
 |:-:|:-:|:-:|:-:|:-:|
-| REQ9020 | Selain yhteydellä on käytettävä TLS v1.2 suojausta| Tietoturva | Järjestelmä suunnittelija | Yksityiskohtainen määritys alla|
-| REQ9022 | JALOn käytettävä kaksivaiheista tunnistautumista| Tietoturva | Järjestelmä suunnittelija | Yksityiskohtainen määritys alla|
+| REQ9020 | Selain yhteydellä on käytettävä TLS v1.2 suojausta| Tietoturva | Järjestelmä suunnittelija | Linkki taulukon alla|
+| REQ9022 | JALOn käytettävä kaksivaiheista tunnistautumista| Tietoturva | Järjestelmä suunnittelija | Linkki taulukon alla|
 
 [Yksityiskohdat REQ9020](
 https://github.com/K5661/TTOS100-Reppu/wiki/Ei-toiminnallinen-tietoturva-vaatimus-1)
