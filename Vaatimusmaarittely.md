@@ -186,7 +186,7 @@ Palveluun liittyvät ei toiminnalliset vaatimukset kuvaavat välttämättömiä 
 
 | ID | Ei-toiminnallinen vaatimuksen kuvaus | Kategoria | Vastuullinen | Tila|
 |:-:|:-:|:-:|:-:|:-:|
-| VA-8036 | Palvelun toimintavarmuuden on oltava 24h johtuen oppilaiden ja ohjaajien ajankäytöstä ympäri vuorokauden | Toimintavarmuus | Koodaaja 1 | Toteutettava|
+| VA-8036 | Palvelun toimintavarmuuden on oltava 24/7 johtuen oppilaiden ja ohjaajien ajankäytöstä ympäri vuorokauden | Toimintavarmuus | Koodaaja 1 | Toteutettava|
 | VA-8037 | Palvelun käyttökustannusten tulee olla mahdollisimman alhaiset | Toiminta kustannukset | Järjestelmä suunnittelija 1 | Toteutettava|
 | VA-8039  | Palvelusta on otettava säännöllisin väliajoin varmuuskopiot, vähintään 24h välein | Toimintavarmuus | Koodaaja 2 | Toteutettava |
 | VA-8033 | Palvelun tulee mahdollistaa etätyöskentely | Järjestelmän saatavuus | Järjestelmä suunnittelija 1 | Toteutettava |
@@ -231,20 +231,23 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 | REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
 
 
-### Tietoturva?
+### Tietoturva
 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+JALO järjestelmän tulee suojata käyttäjiään ulkopuolisilta vihamielisiltä hyökkäyksiltä kuin myös vahingossa tapahtuvilta virheiltä jotka voisivat johtaa tietojen muuttumiseen tai katoamiseen. Ulkopuolisten hyökkäyksien estämisessä tulee tehdä oma tutkielma ottaen huomioon edellä mainittu 24/7 palvelun saatavuus.
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
+Tietoturvaan vaikuttaa useat eri järjestelmän kohdat ja niissä käytettävät suojaukset ja salaukset. Alla on esitetty kaksi tietoturva vaatimusta joilla pystytään takaamaan yhteyden suojaus sekä sisään kirjautumisen varmistus.
+
+| ID | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+|:-:|:-:|:-:|:-:|:-:|
+| REQ9020 | Selain yhteydellä on käytettävä TLS v1.2 suojausta| Tietoturva | Järjestelmä suunnittelija | Yksityiskohtainen määritys alla|
+| REQ9022 | JALOn käytettävä kaksivaiheista tunnistautumista| Tietoturva | Järjestelmä suunnittelija | Yksityiskohtainen määritys alla|
+
+[Yksityiskohdat REQ9020](
+https://github.com/K5661/TTOS100-Reppu/wiki/Ei-toiminnallinen-tietoturva-vaatimus-1)
+
+[Yksityiskohdat REQ9022](
+https://github.com/K5661/TTOS100-Reppu/wiki/Ei-toiminnallinen-tietoturva-vaatimus-2)
+
 
 ### Käytettävyys
 
