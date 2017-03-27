@@ -205,16 +205,14 @@ Mobiili järjestelmän kautta sallitaan 250ms latenssi vasteissa verkon latenssi
 
 Käyttäjän käyttäessä järjestelmää on oleellista että toiminteet pystytään myös järjestelmän kannalta tekemään riittävnä nopeasti. Määritelmät kestoajoista ovat toiminne kohtaisia.
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen | Yksityiskohdat|
-|:-:|:-:|:-:|:-:|
+| ID | Vaatimuksen kuvaus | Suorituskyky | Vastuullinen | Yksityiskohdat|
+|:-:|:-:|:-:|:-:|:-:|
 | REQ034 | JALOon kirjautumisen kestoaika | <5s | Järjestelmä suunnittelija | [Yksityiskohdat](
 https://github.com/K5661/TTOS100-Reppu/wiki/Ei-toiminnallinen-suorituskyky-vaatimus-1)|
 | REQ00x | Henkilön luominen JALOon ja siitä ilmoitus käyttäjälle spostilla | <15 sekuntia | Järjestelmä suunnittelija | [Yksityiskohdat](
 https://github.com/K5661/TTOS100-Reppu/wiki/Ei-toiminnallinen-suorituskyky-vaatimus-2) |
 
-https://github.com/K5661/TTOS100-Reppu/wiki/Ei-toiminnallinen-suorituskyky-vaatimus-1
 
-https://github.com/K5661/TTOS100-Reppu/wiki/Ei-toiminnallinen-suorituskyky-vaatimus-2
 
 ### Luotettavuus?
 
