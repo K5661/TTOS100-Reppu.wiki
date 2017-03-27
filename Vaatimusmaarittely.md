@@ -12,8 +12,8 @@
 * [Asiakaspolku]()
 * [Tuotteen yleisiä vaatimuksia ja rajoituksia]()
 * [Yleiset käyttötapaukset]()
-
 * [Yleiset toiminnalliset vaatimukset]()
+
 * [Yleiset ei-toiminnalliset vaatimukset]()
 * [Palvelu MockUp]()
 * [Tärkeimmät ominaisuudet]()
@@ -148,7 +148,7 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 ![](https://openclipart.org/image/800px/svg_to_png/28058/cfry-Use-Case.png&disposition=attachment)
 ![](https://www.lucidchart.com/publicSegments/view/9b488415-d228-4e6d-a47b-26d0fca322b7/image.png)
 
-## Palveluun liittyvät toiminnalliset vaatimukset
+## Palveluun liittyvät toiminnalliset vaatimukset (10)
 
 Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
 totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
