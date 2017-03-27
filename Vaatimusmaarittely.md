@@ -154,7 +154,6 @@ JALOssa tulee olla näkyvissä aikataulu lopputyön suhteen graafisena johon opi
 Palvelun tulee pitää sisällään riittävä tietoturvallisuus jotta voidaan varmistua ympäristön koskemattomuudesta niin paikallisessa kuin myös etäkäytössä, myös mobiileihin järjestelmiin.
 
 <a name="Yleiset-käyttö"></a>
-<a name="Yleiset-käyttö"></a>
 ## Yleiset käyttötapaukset (2)
 
 JALO palveluun tulee toteuttaa yleisiä käyttötapauksia sen eri vaiheisiin jotta kaikille käyttäjille on olemassa heidän tarvitsemansa toiminteet. Oheinen UML -kuvaus esittää pääpiirteittäin JALO palvelun tyypilliset prosessi vaiheet lopputyön seminaariin asti jotka ovat oppilaan kannalta oleelliset käyttötapaus alueet.
@@ -169,7 +168,7 @@ Tässä tutkielmassa on otettu lähempään tarkasteluun seuraavat käyttötapau
 [Oppilaan JALOon rekisteröityminen](https://github.com/K5661/TTOS100-Reppu/wiki/K%C3%A4ytt%C3%B6tapaus-1)
 
 
-<a name="Palveluun-liittyvät"></a>
+<a name="Palveluun-liittyvät-ei-toiminnalliset"></a>
 ## Palveluun liittyvät toiminnalliset vaatimukset (10)
 
 JALO palveluun määritetään toiminnallisia vaatimuksia, joiden toteuttamisen kautta voidaan myös seurata ja ohjata palvelun toteuttamista. Toiminnalliset vaatimukset on koottu yhdessä palvelun tilaajan kanssa sekä huomioon ottaen käyttäjä ryhmien haastatteluissa esiintulleita ominaisuus vaatimuksia. 
