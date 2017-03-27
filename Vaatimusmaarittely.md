@@ -285,7 +285,7 @@ prosessia ovat alla listatut ominaisuudet A, B ja C. Automaattinen spostin lähe
 
 ## Julkaisun suunnitelma
 
-| Aika + Ominaisuuus | Kuvaus | Vastuu | Prioriteetti |
+| Aika + Ominaisuus | Kuvaus | Vastuu | Prioriteetti |
 |:-:|:-:|:-:|:-:|
 | 1.10.2017 [Ominaisuus A](https://github.com/K5661/TTOS100-Reppu/wiki/Ominaisuus-A) |Automaatinen spostin lähetys |Koodaaja 2 |1|
 | 1.12.2017 [Ominaisuus B](https://github.com/K5661/TTOS100-Reppu/wiki/Ominaisuus-B) |Dokumentin lataaminen järjestelmään | Koodaajat 3 ja 4|1|
@@ -299,13 +299,13 @@ https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master
 
 ### Testattavuus
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| ID | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
+| VT-1001 | JALO lähettää vain määritellyille henkilöille spostia | Testattavuus | Testaaja 1 | 
+| VT-1003 | JALOon pystyy tallentamaan dokumentteja| Testattavuus | Testaaja 1 | 
+| VT-1005 | JALO tunnistaa oppilaan oikein ensimmäisessä kirjautumisessa| Testattavuus | Testaaja 2 | 
+| VT-1007 | JALO osaa kytkeä oppilaaseen oikeat ohjaajat ja koulutus vastaavan| Testattavuus | Testaaja 2 | 
+| VT-1007 | JALO osaa lähettää oppilaan dokumentin v1.0 version oikeille vastaanottajille | Testattavuus | Testaaja 1 | 
 
 
 # Tunnistetut riskit ja testikohteet
@@ -316,9 +316,9 @@ https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master
 
 ### Dokumentit, standardit ja lähteet
 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+* JALOn määritys perustuu Julkishallinnosta annettuihin määräyksiin ja dokumentti muotoon ominaisuuksien osalta.
+* JALO käyttää TLSv1.2 standardia yhteyden suojaamiseen.
+* JALOn dokumentaation märityksessä on käytetty JAMKin dokumentti pohjia
 
 
 *Lähteet*
