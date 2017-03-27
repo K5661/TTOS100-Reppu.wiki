@@ -1,1 +1,0 @@
-Touchpoint kuva 1
