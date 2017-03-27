@@ -57,8 +57,8 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ## Ominaisuuteen liittyvät testitapaukset
 |Testi|	Testin lähde |	Kuka vastaa|
 |:-:|:-:|:-:|
-|Testitapaus 1 [Spostin lähettäminen](https://github.com/K5661/TTOS100-Reppu/wiki/Testi-tapaus-1)| [Use Case 1 - JALOon rekisteröityminen](https://github.com/K5661/TTOS100-Reppu/wiki/K%C3%A4ytt%C3%B6tapaus-1) | Testaaja 2|
-|Testitapaus 2 [Spostin lähettäminen, Koulutus Vastaava](https://github.com/K5661/TTOS100-Reppu/wiki/Testi-tapaus-2)|Testaaja 2 |
+|Testitapaus 1 [Spostin lähettäminen, Oppilas](https://github.com/K5661/TTOS100-Reppu/wiki/Testi-tapaus-1)| [Use Case 1 - JALOon rekisteröityminen](https://github.com/K5661/TTOS100-Reppu/wiki/K%C3%A4ytt%C3%B6tapaus-1) | Testaaja 2|
+|Testitapaus 2 [Spostin lähettäminen, Koulutus Vastaava](https://github.com/K5661/TTOS100-Reppu/wiki/Testi-tapaus-2) | Use Case 1 - JALOon rekisteröityminen](https://github.com/K5661/TTOS100-Reppu/wiki/K%C3%A4ytt%C3%B6tapaus-1) |Testaaja 2 |
 |Testitapaus 3 | |
 |Testitapaus 4 | |
 |Testitapaus 5 | |
