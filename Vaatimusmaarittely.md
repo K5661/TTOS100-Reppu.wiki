@@ -68,21 +68,23 @@ Työkalun määrittelyssä tulee ottaa huomioon mahdollisimman laajasti myös ty
 Asiakastarina esitetään kunkin palvelua käyttävän aktorin kannalta. Jokainen kuvaus on siten erilainen ja pitää 
 tehdä erikseen jotta asioihin vaikuttavat osapuolet sekä toiminteet tulevat esille.
 
-Tässä kohtaa keskitytään kuvaamaan asiakastarina oppilaan osalta.Sitä varten on koottu asiakas tarina kahdelle sivulle jolla kuvataan oppilaan kohdalta asiakastarina lopputyön alloittamisesta sen työstämisen kautta valmistumiseen asti.
+Tässä kohtaa keskitytään kuvaamaan asiakastarina oppilaan osalta. Sitä varten on koottu asiakas tarina kahdelle sivulle jossa kuvataan: Oppilaan asiakastarina palveluun kirjautumisesta lopputyön aloittamiseen sekä sen työstämisen kautta loppuarvosteluun asti.
 
 [Asiakas tarina](https://github.com/K5661/TTOS100-Reppu/wiki/Asiakastarina-1)
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-Sidosryhmiä opinnäyte työkaluun kuuluu useita ja kaikkien ryhmien kannalta palvelu koetaan erilaisena.
+Sidosryhmiä opinnäyte työkaluun kuuluu useita ja kaikkien ryhmien kannalta palvelu koetaan erilaisena. Kaikki asiaan liittyvät sidosryhmät on pyritty kartoittamaan:
+- Varsinaiset asiakkaat - Oppilaat ja ko ryhmän sisällä olevia mahdollisia variaatioita (kieli, värinäkökyky, etc)
+- Koulutus vastaava - Aiheen hyväksyntä ja ohjaajien työkuormien hallinta
+- Ohjaajat - Valvonta ja ohjaus oppilaan osalta
+- Palvelun tilaaja - Asiakas palvelun toteutuksen tilaamisen kannalta
+- Valtionhallinnon valvolva viranomainen - Tilasto tieto valmistuvista ja valmistumis prosessista 
+- Opintokoordinaattori - Oppilaan kannalta tietojen tallentaminen järjestelmiin sekä käytäjäoikeuksien avustaminen 
+- Vertaisarvioija - Saman opintolinjan opiskelija joka arvioi opiskelijan työn
+- Ylläpitäjä - Palvelun paikallinen ylläpitäjä, 1st tier support joka tarjoaa nopean avun perus käyttötilanteiden ongelmissa  
+- Uhka - Henkilö ryhmä jotka eivät näe IT-järjestelmien etenemisen hyötynä vaan ylimääräisenä työnä
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
 
 Sidosryhmä | Muuta
 --- | ---
