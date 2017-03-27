@@ -273,24 +273,15 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
-
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+Palvelun tärkeimpiä ominaisuuksia jotka helpottavat entiseen järjestelmään verrattuna lopputyönhyväksyntä
+prosessia ovat alla listatut ominaisuudet A, B ja C. Automaattinen spostin lähetäminen, dokumentin lataaminen (Ohjaajan kommentit) ja v1.0 hyväksyntä prosessit muuttuvat helpompaan suuntaan JALOn kautta.
 
 | Ominaisuus | Prioriteetti | Muuta |
 | :-: | :-: | :-: |
-| [Ominaisuus A](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus B - Dokumentin lataaminen järjestelmään](https://github.com/K5661/TTOS100-Reppu/wiki/Ominaisuus-B) | | |
-| [Ominaisuus C - Dokumentin v1.0 hyväksyntä prosessi](https://github.com/K5661/TTOS100-Reppu/wiki/Ominaisuus-C) | | |
+| [Ominaisuus A - Automaatinen spostin lähettäminen](https://github.com/K5661/TTOS100-Reppu/wiki/Ominaisuus-A) | 1| Toteutettava|
+| [Ominaisuus B - Dokumentin lataaminen järjestelmään](https://github.com/K5661/TTOS100-Reppu/wiki/Ominaisuus-B) | 1| Toteutettava|
+| [Ominaisuus C - Dokumentin v1.0 hyväksyntä prosessi](https://github.com/K5661/TTOS100-Reppu/wiki/Ominaisuus-C) | 1|Toteutettava |
 
-| [Ominaisuus 5](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 6](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 7](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-
-Automaattinen spostin lähettäminen
-Kommentoidun dokumentin lataaminen järjestelmään
-Oppilaan kerättävä hyväksynnät V1.0 dokumentilleen (Ohjaaja 1, Ohjaaja 2, kielen tarkastaja).
 
 ## Julkaisun suunnitelma
 
