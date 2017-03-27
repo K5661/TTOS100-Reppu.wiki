@@ -21,8 +21,8 @@
 * [Palvelu MockUp](#Palvelu-mockup)
 * [Tärkeimmät ominaisuudet](# Tärkeimmät)
 * [Julkaisun suunnitelma](#Julkaisun-suunnitelma)
-* [Testauksen toistettavuus]
-* [Testauksen]
+* [Testauksen vaatimukset](#Testauksen-vaatimukset)
+* [Testauksen](#Testauksen-vaatimukset)
 * [Testaus ja laadunvarmistus](#Testaus_ja_laadunvarmistus)
 * [Lähteet](#Lähteet)
 
