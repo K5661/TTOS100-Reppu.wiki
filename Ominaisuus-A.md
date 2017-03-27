@@ -35,7 +35,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
     Ohjaajana saan nopeutettua omia työtehtäviäni kun spostin riveille ei tarvitse yhtenään
     kirjoittaa alusta alkaen kaikkea.
 
-## Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
+## Ominaisuuteen liittyvät käyttöliittymä näkymät tai mockup
 
 ## Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
@@ -52,14 +52,16 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
     Tervehdysviestin muodon on noudatettava etukäteen muodostettavaa sposti formaattia
 
-## Ominaisuuuteen liittyävät testitapaukset
-Testi 	Testin lähde 	Kuka vastaa
-Testitapaus 1 	Use Case 1 	
-Testitapaus 2 		
-Testitapaus 3 	Use Case 2 	
-Testitapaus 4 	Vaatimus REQ001 	
-Testitapaus 5 		
-Testitapaus 6 		
+## Ominaisuuteen liittyvät testitapaukset
+|Testi|	Testin lähde |	Kuka vastaa|
+|...||...||...|
+|Testitapaus 1|	Use Case 1 |
+|Testitapaus 2|
+|Testitapaus 3| Use Case 2|
+|Testitapaus 4 |Vaatimus REQ001 |
+|Testitapaus 5 |
+|Testitapaus 6 |
+
 Aikataulu
 Status 	
 Hyväksytty/ Hylätty 	-
