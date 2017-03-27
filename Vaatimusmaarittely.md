@@ -303,7 +303,6 @@ prosessia ovat alla listatut ominaisuudet A, B ja C. Automaattinen spostin lähe
 
 https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md
 
-
 <a name="Testauksen-vaatimukset"></a>
 ### Testauksen vaatimukset (Testing requirements)
 
@@ -322,7 +321,7 @@ https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master
   * Riski -> Testaustarve
   * Vaatimus -> Testaustarve
 
-<a name="#Dokumentit-standardit"></a>
+<a name="Dokumentit-standardit"></a>
 ### Dokumentit, standardit ja lähteet
 
 * JALOn määritys perustuu Julkishallinnosta annettuihin määräyksiin ja dokumentti muotoon ominaisuuksien osalta.
