@@ -1,1 +1,0 @@
-Ei-toiminnallinen vaatimus 2
