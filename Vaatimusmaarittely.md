@@ -130,7 +130,7 @@ Asiakaspolku kuvaus löytyy oheisesta linkistä:
 
 [Asiakaspolku](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
 
-<a name="Tuotteen"></a>
+<a name="Tuotteen-yleisiä"></a>
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia
 
 Jalon toteutuksessa tulee ottaa huomioon seuraavat yleiset vaatimukset sekä rajoitukset:
