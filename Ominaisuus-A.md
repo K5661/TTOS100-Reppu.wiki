@@ -24,7 +24,7 @@ Esivaatimuksena on että käyttäjä on tallentanut tai tarkistanut joka vaihees
 
 ## Tärkeimmät ominaisuuteen liittyvät käyttötapaukset (Use Cases)
 
-Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
+Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
     Use Case 1
     Use Case 2
