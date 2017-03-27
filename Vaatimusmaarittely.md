@@ -329,7 +329,7 @@ https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master
 * JALO käyttää TLSv1.2 standardia yhteyden suojaamiseen.
 * JALOn dokumentaation märityksessä on käytetty JAMKin dokumentti pohjia
 
-<a name="#Lähteet"></a>
+<a name="Lähteet"></a>
 *Lähteet*
 
 | ID | Lähde | Kuvaus | Linkki | 
