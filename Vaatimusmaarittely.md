@@ -18,6 +18,7 @@
 * [Luotettavuus]()
 * [Tietoturva]()
 * [Palvelu MockUp]()
+* [Käytettävyys]()
 * [Tärkeimmät ominaisuudet]()
 * [Julkaisun suunnitelma]()
 * [Palvelun/ohjelmiston arkkitehtuuri]()
@@ -252,17 +253,14 @@ https://github.com/K5661/TTOS100-Reppu/wiki/Ei-toiminnallinen-tietoturva-vaatimu
 
 ### Käytettävyys
 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+Palvelun on oltava käytettävissä kaikille käyttäjäryhmille. Mukaan luetaan myös henkilöt joilla on olemassa jokin rajoite tai muu pääkäyttäjä ryhmistä poikkeava ominaisuus jonka perustella järjestelmään pitää tehdä poikkeuksia jotta nämä käyttäjä luokat saadaan tuettua.
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
+| ID | Vaatimuksen kuvaus | kategoria | Vastuullinen | Tila|
+|:-:|:-:|:-:|:-:|:-:|
+| VA-0500 | UI:n otettava huomioon värisokeat henkilöt | Käytettävyys | UI suunnittelija | Toteutettava
+| VA-0505 | Järjestelmän kieli on oltava mahdollista vaihtaa | Käytettävyys | UI suunnittelija | Toteutettava
+| VA-0506 | Tarvittaessa järjestelmän pitää pystyä lukemaan käyttäjälle annettu palaute | Käytettävyys | UI suunnittelija | 
+| VA-507 | Järjestelmän fontti koko on oltava muutettavissa | Käytettävyys | UI suunnittelija | Toteutettava
 
 
 ## Palvelu MockUp-prototyyppi
@@ -290,7 +288,9 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 | [Ominaisuus 6](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
 | [Ominaisuus 7](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
 
-
+Automaattinen spostin lähettäminen
+Kommentoidun dokumentin lataaminen järjestelmään
+Oppilaan kerättävä hyväksynnät V1.0 dokumentilleen (Ohjaaja 1, Ohjaaja 2, kielen tarkastaja).
 
 ## Julkaisun suunnitelma
 
