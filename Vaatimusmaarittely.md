@@ -149,8 +149,9 @@ Palvelun tulee pitää sisällään riittävä tietoturvallisuus jotta voidaan v
 
 JALO palveluun tulee toteuttaa yleisiä käyttötapauksia sen eri vaiheisiin jotta kaikille käyttäjille on olemassa heidän tarvitsemansa toiminteet. Tässä tutkielmassa on tettu lähempää tarkasteluun seuraavat käyttötapaukset yksityiskohtaisesti:
 
-[JALOon rekisteröityminen](https://github.com/K5661/TTOS100-Reppu/wiki/K%C3%A4ytt%C3%B6tapaus-2)
-[Lopputyöaiheen hyväksyttäminen JALOn kautta](https://github.com/K5661/TTOS100-Reppu/wiki/K%C3%A4ytt%C3%B6tapaus-1)
+[Lopputyöaiheen hyväksyttäminen JALOn kautta](https://github.com/K5661/TTOS100-Reppu/wiki/K%C3%A4ytt%C3%B6tapaus-2)
+
+[Oppilaan JALOon rekisteröityminen](https://github.com/K5661/TTOS100-Reppu/wiki/K%C3%A4ytt%C3%B6tapaus-1)
 
 ![](https://openclipart.org/image/800px/svg_to_png/28058/cfry-Use-Case.png&disposition=attachment)
 ![](https://www.lucidchart.com/publicSegments/view/9b488415-d228-4e6d-a47b-26d0fca322b7/image.png)
