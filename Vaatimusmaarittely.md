@@ -103,7 +103,8 @@ Sidosryhmä | Muuta
 [Asiakas 12](Asiakasprofiili-11) | Uhka | Mahdollisesti useita profiileita 
 [Asiakas 7](Asiakasprofiili-12) | Ylläpito, tekninen | Normaali asiakas
 
-
+Sidosryhmä | Muuta
+--- | --- | --- |
 [Asiakas 1](Asiakasprofiili-1) | Normaali asiakas
 [Asiakas 1](Asiakasprofiili-1) | Normaali asiakas
 [Asiakas 1](Asiakasprofiili-1) | Normaali asiakas
