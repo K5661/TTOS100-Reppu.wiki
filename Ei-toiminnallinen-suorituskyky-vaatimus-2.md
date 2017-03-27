@@ -1,6 +1,6 @@
 Ei toiminnallinen suorituskyky vaatimus 2
 
-| Henkilön luominen JALOon ja siitä ilmoitus käyttäjälle spostilla enintään vie enintään 20 sekuntia|
+| Henkilön luominen JALOon ja siitä ilmoitus käyttäjälle spostilla enintään vie enintään 15 sekuntia|
 | :-------------|
 | **Actor: Järjestelmän toteuttaja**|
 | 1. Henkilön luominen JALOon kestää enintään 10 sekuntia|
@@ -9,5 +9,5 @@ Ei toiminnallinen suorituskyky vaatimus 2
 |  |
 |  |
 |  |
-| Testausta: Mitattava eri käyttöjärjestelmillä aika 20 sekuntia (Windows 10, Android Nougat, iOS 10, Ubuntu 16.04.2)|
-| Mittaus menetelmä: sekunti kello ja arviointi käyttäjän toisen vaiheen varmistuskoodin lähettämisestä JALOn lähettämään spostiin onnistuneesta käyttäjän luomisesta|
+| Testausta: Mitattava eri käyttöjärjestelmillä aika 15 sekuntia (Windows 10, Android Nougat, iOS 10, Ubuntu 16.04.2)|
+| Mittaus menetelmä: sekunti kello ja arviointi käyttäjän toisen vaiheen varmistuskoodin lähettämisestä JALOn lähettämään spostiin onnistuneesta käyttäjän luomisesta. Mobiili järjestelmässä sallitaan 5000ms lisä latenssi|
