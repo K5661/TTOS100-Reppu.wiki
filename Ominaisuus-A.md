@@ -65,6 +65,6 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 |Testitapaus 6 | |
 
 
-Aikataulu 30.11.2017
-Status 	Ei testattu
-Hyväksytty/ Hylätty 	-
+* Aikataulu 30.11.2017
+* Status 	Ei testattu
+* Hyväksytty/ Hylätty 	-
