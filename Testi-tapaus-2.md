@@ -12,7 +12,7 @@ Testi tapaus 2
 
 ## Testitapauksen kuvaus
 
-* Spostin lähettäminen kaikille -testaus. Tehdään JALOn toiminteiden pohjalta testi lähetys Koulutus Vastaavana ja
+* Spostin lähettäminen kaikille (Koulutus Vastaavana) testaus. Tehdään JALOn toiminteiden pohjalta testi lähetys Koulutus Vastaavana ja
  katsotaan mihin osoitteisiin JALO lähettää spostia.
 
 ## Mitä pyritään tarkistamaan/testaamaan?
@@ -31,7 +31,7 @@ Alkutilanne (Pre-state):
 JALOon on kirjattu lopputyöehdotuksen aihe oppilaan toimesta.
 
 Testiaskeleet (Test Steps)
-1. Kirjaudutaan JALOon Koulutus vastaavana. 
+1. Kirjaudutaan JALOon Koulutus Vastaavana. 
 2. Hyväksytään JALOssa oleva lopputyöaihe ehdotus v0.5.
 3. JALO lähettää spostin ilmoittamalla siitä oppilaalle
 4. Tarkistetaan vastaaotto sposteista mihin kaikkiin sposteihin viesti JALOsta lähti
