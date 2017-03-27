@@ -23,6 +23,7 @@
 * [Julkaisun suunnitelma](#Julkaisun-suunnitelma)
 * [Testauksen vaatimukset](#Testauksen-vaatimukset)
 * [Tunnistetut riskit ja testikohteet](#Tunnistetut-riskit)
+* [Tärkeimmät tunnistetut ominaisuudet](#Tärkeimmät-tunnistetut)
 * [Testaus ja laadunvarmistus](#Testaus_ja_laadunvarmistus)
 * [Lähteet](#Lähteet)
 
