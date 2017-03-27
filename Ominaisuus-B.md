@@ -37,9 +37,7 @@ ja toimittaa kommenttinsa sen avulla oppilaalle.
 
 Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
-[Use Case 1 - JALOon rekisteröityminen](https://github.com/K5661/TTOS100-Reppu/wiki/K%C3%A4ytt%C3%B6tapaus-1)
-
-[Use Case 2 - Lopputyöaiheen hyväksyttäminen](https://github.com/K5661/TTOS100-Reppu/wiki/K%C3%A4ytt%C3%B6tapaus-1)
+[Use Case 1 - Dokumentin lataaminen JALOon](https://github.com/K5661/TTOS100-Reppu/wiki/K%C3%A4ytt%C3%B6tapaus-3)
    
 
 ## Mahdolliset käyttäjätarinat (User Storys)
