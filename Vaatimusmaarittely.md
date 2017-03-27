@@ -124,26 +124,33 @@ Asiakaspolku kuvaus löytyy oheisesta linkistä:
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia
 
+Jalon toteutuksessa tulee ottaa huomioon seuraavat yleiset vaatimukset sekä rajoitukset:
+
 JALOn tulee toteuttaa Oppilaan ja hänen työtään arvioivien henkilöiden kommunikaatio ympäristö. 
-Järjestelmällä tulee olla erilaiset toiminta alueet ja oikeudet Oppilaalle, Koulutus Vastaavalle, Ohjaaja 1:lle, 
-Ohjaaja 2:lle, Vertaisarvioijalle sekä Työn tilaajalle.
+
+Järjestelmällä tulee olla rajoitetut erilaiset toiminta alueet ja oikeudet Oppilaalle, Koulutus Vastaavalle, Ohjaaja 1:lle, 
+Ohjaaja 2:lle, Vertaisarvioijalle, Opinto koordinaattoreille, Kielen tarkastajalle, Ylläpitäjälle, Toimeksi antajalle ja Ulkopuolisille tarkastajille.
 
 Järjestelmän tulee pitää kirjaa kaikista järjestelmään tehtävistä kirjautumisista, talletuksista,
-kommenteista, arvioinneista ja hyväksynnöistä.
+kommenteista, arvioinneista ja hyväksynnöistä. Tarvittassa pitää pystyä esittämään myös historia aikajanalla muutoksista.
 
-JALOn tulee tukea myös nykyisin hyvin yleisiä käyttö
+JALOn tulee tukea myös nykyisin hyvin nykyisiä tyypillisiä käyttötapoja eli 
+- Mobiili käyttö lopputyön vaiheiden ja kommunikaation seurantaan
+- Etäkäyttö kaikille palvelun ominaisuuksille
 
+Kommunikaatio väylänä eri toimijoiden välillä toimii Office 365 applikaatiot eli tässä tapauksessa Outlook 365 sposti järjestelmä. Sitä kautta informoidaan kutakin osapuolta prosessin eri vaiheissa vaaditulla tavalla tehtävistä toimenpiteistä. Office 365 kalenteri toiminteen avulla hoidetaan tapaamisten ja seminaarien järjestelyt ja tilojen varaukset kun opplias tai ohjaaja syöttää päiväykset JALOn aikataulu kenttiin.
+
+JALOssa tulee olla näkyvissä aikataulu lopputyön suhteen graafisena johon opiskelija syöttää jo alkuvaiheessa tavoitteensa sekä eri vaiheiden arvioidut 
+
+Palvelun tulee pitää sisällään riittävä tietoturvallisuus jotta voidaan varmistua ympäristön koskemattomuudesta niin paikallisessa kuin myös etäkäytössä, myös mobiileihin järjestelmiin.
 
 
 ## Yleiset käyttötapaukset (2)
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+JALO palveluun tulee toteuttaa yleisiä käyttötapauksia sen eri vaiheisiin jotta kaikille käyttäjille on olemassa heidän tarvitsemansa toiminteet. Tässä tutkielmassa on kuvattu seuraavat yleiset käyttötapaukset:
+
+JALOon rekisteröityminen
+Lopputyöaiheen hyväksyttäminen
 
 ![](https://openclipart.org/image/800px/svg_to_png/28058/cfry-Use-Case.png&disposition=attachment)
 ![](https://www.lucidchart.com/publicSegments/view/9b488415-d228-4e6d-a47b-26d0fca322b7/image.png)
