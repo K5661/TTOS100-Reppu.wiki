@@ -280,7 +280,7 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ![](https://openclipart.org/image/800px/svg_to_png/236916/1452485143.png&disposition=attachment)
 
-<a name="Tunnistetut_ominaisuudet"></a>
+<a name="Tunnistetut-ominaisuudet"></a>
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 Palvelun tärkeimpiä ominaisuuksia jotka helpottavat entiseen järjestelmään verrattuna lopputyönhyväksyntä
 prosessia ovat alla listatut ominaisuudet A, B ja C. Automaattinen spostin lähetäminen, dokumentin lataaminen (Ohjaajan kommentit) ja v1.0 hyväksyntä prosessit muuttuvat helpompaan suuntaan JALOn kautta.
