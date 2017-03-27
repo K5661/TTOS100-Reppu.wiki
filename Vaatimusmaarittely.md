@@ -94,13 +94,14 @@ Sidosryhmiä opinnäyte työkaluun kuuluu useita ja kaikkien ryhmien kannalta pa
 |[Asiakas 4](Asiakasprofiili-3) | Palvelun tilaaja| Karo Saharinen, JAMK|
 |[Asiakas 5](Asiakasprofiili-4) | Valtion valvova viranomainen| Normaali asiakas, tilasto tietoa valmistujista|
 |[Asiakas 6](Asiakasprofiili-5) | Koulutus Vastaava | Normaali asiakas, aiheen hyväksyntä ja ohjaajien kuorman ohjaus|
-|[Asiakas 8](Asiakasprofiili-6) | Opinto koordinaattori | Normaali asiakas, Oppilaan tietojen tallentaminen järjestelmiin sekä käytäjäoikeuksien avustaminen |
-|[Asiakas 9](Asiakasprofiili-7) | Vertaisarvioija| Painottuu todennäköisesti etäkäyttöön|
-|[Asiakas 10](Asiakasprofiili-8) | Ohjaaja 1 | Normaali asiakas|
-|[Asiakas 11](Asiakasprofiili-9) | Ohjaaja 2 | Normaali asiakas|
-|[Asiakas 12](Asiakasprofiili-11) | Uhka | Mahdollisesti useita profiileita, henkilöryhmä jotka eivät näe IT-järjestelmien etenemisen hyötynä vaan ylimääräisenä työnä |
-|[Asiakas 7](Asiakasprofiili-12) | Ylläpito, tekninen | Normaali asiakas, palvelun paikallinen ylläpitäjä, 1st tier support joka tarjoaa nopean avun perus käyttötilanteiden ongelmissa  |
+|[Asiakas 7](Asiakasprofiili-6) | Opinto koordinaattori | Normaali asiakas, Oppilaan tietojen tallentaminen järjestelmiin sekä käytäjäoikeuksien avustaminen |
+|[Asiakas 8](Asiakasprofiili-7) | Vertaisarvioija| Painottuu todennäköisesti etäkäyttöön|
+|[Asiakas 9](Asiakasprofiili-8) | Ohjaaja 1 | Normaali asiakas|
+|[Asiakas 10](Asiakasprofiili-9) | Ohjaaja 2 | Normaali asiakas|
+|[Asiakas 11](Asiakasprofiili-11) | Uhka | Mahdollisesti useita profiileita, henkilöryhmä jotka eivät näe IT-järjestelmien etenemisen hyötynä vaan ylimääräisenä työnä |
+|[Asiakas 12](Asiakasprofiili-12) | Ylläpito, tekninen | Normaali asiakas, palvelun paikallinen ylläpitäjä, 1st tier support joka tarjoaa nopean avun perus käyttötilanteiden ongelmissa  |
 
+[Sidosryhmäkuva](https://github.com/K5661/TTOS100-Reppu/wiki/Asiakasprofiili-kuvaukset)
 
 https://github.com/K5661/TTOS100-Reppu/wiki/Asiakasprofiili-kuvaukset
 
