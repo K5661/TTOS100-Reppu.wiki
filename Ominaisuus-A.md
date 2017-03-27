@@ -1,8 +1,8 @@
 # Ominaisuus A 
 
 Spostin lähettäminen automaattisesti kaikille tallentamisen tai kommentoinnin jälkeen 
-    Ominaisuuden vastuuhenkilö: Koodaaja 5
-    Status (Ehdotus/Hyväksytty/Hylätty)
+    - Ominaisuuden vastuuhenkilö: Koodaaja 5
+    - Status (Ehdotus/Hyväksytty/Hylätty)
 
 ##Kuvaus
 
