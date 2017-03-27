@@ -3,7 +3,7 @@
 
 ## Sisällysluettelo
 * [Johdanto]()
-* [Vaatimusmäärittelytyön tilaaja]()
+* [Vaatimusmäärittelytyön tilaaja](#Tilaaja)
 * [Vaatimusmäärittelyn toimittaja]()
 * [Palvelu kuvaus]()
 * [Asiakastarina]()
@@ -45,6 +45,7 @@ suositellusta ja myös vaaditusta menettelystä. Tämä löytyy JAMKin verkkosiv
 
 Arviointi prosessi itsessään on täysin manuaalinen tänä päivänä jota tosin tukee taulukko johon merkinnät voi tehdä. Sen nopeuttamiseksi ja yhdenmukaistamiseksi tarvitaan työkalu, joka mahdollistaa oppilaan kannalta työn tekemiseen tarvittavien henkilöiden ja varauten liittämisen työhön sekä automatisoimaan kommentointi prosessi molempiin suuntiin niin oppilaalle kuin ohjaajillekin.
 
+<a name="Tilaaja"></a>
 ### Vaatimusmäärittelytyön tilaaja
 
 JAMK-IT, Karo Saharinen
