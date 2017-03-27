@@ -65,7 +65,9 @@ Työkalun toteutuksessa huomioon otettavat aktorit eli eri osapuolet joilla kull
 - Ohjaaja 1
 - Ohjaaja 2
 - Kielen tarkastaja
-- Toimeksiantaja
+- Valtion hallinnon tarkastaja
+- Opintokoordinaattori
+- Ylläpito
 
 Työkalun määrittelyssä tulee ottaa huomioon mahdollisimman laajasti myös työkalun käyttäjä osapuolet jotta heidän näkemyksensä saadaan työkalun määrittely ja toteuttamis vaiheessa esiin. Myös ne asiaan liittyvät henkilöt jotka eivät tyypillisesti käytä tietotekniikan työkaluja pääsääntöisesti tai tiedetään suosivan muita menetelmiä tulee saada mukaan määrittely ja kommentointi vaiheisiin mukaan. Myös työkalun testaamisvaiheessa ja hyväksynnässä tulee pitää huolta että mahdollisimman laajalti saadaan asiaa käsiteltyä sitä käyttämään tulevien henkilöiden osalta jotta pilotointi vaihe ja sitä seuraava implementointi vaihe saadaan vietyä läpi mahdollisimman joustavasti.
 
@@ -111,15 +113,11 @@ Sidosryhmä kuvassa esitetään lopputyön työkaluun liittyvät eri toimijat (a
 
 ## Asiakaspolku
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+Kullakin käyttäjäryhmällä on oma asiakaspolkunsa sillä kukin käyttää palvelua ja sen tarjoamia työkaluja eri tavalla. Ne kaikki tulisi käydä läpi erikseen jotta saadaan hahmotettua eri vaiheet ja interaktiot. Tässä tapauksessa tarttumapinta kuvausta käytetään hahmottamaan Opiskelija -asiakasryhmän asiakaspolun läpi kulkemiseen.
 
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
+Asiakaspolku kuvaus löytyy oheisesta linkistä:
+
+![Asiakaspolku](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
 
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia
