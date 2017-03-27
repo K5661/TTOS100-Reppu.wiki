@@ -1,4 +1,4 @@
-Ominaisuus Spostin lähettäminen automaattisesti kaikille tallentamisen tai kommentoinnin jälkeen 
+# Ominaisuus Spostin lähettäminen automaattisesti kaikille tallentamisen tai kommentoinnin jälkeen 
     Ominaisuuden vastuuhenkilö: Koodaaja 5
     Status (Ehdotus/Hyväksytty/Hylätty)
 
