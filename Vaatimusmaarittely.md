@@ -2,7 +2,7 @@
 
 
 ## Sisällysluettelo
-* [Johdanto]()
+* [Johdanto](#Johdanto)
 * [Vaatimusmäärittelytyön tilaaja](#Tilaaja)
 * [Vaatimusmäärittelyn toimittaja]()
 * [Palvelu kuvaus]()
@@ -24,8 +24,6 @@
 * [Testaus ja laadunvarmistus]()
 * [Lähteet]()
 
-[Johdanto](#anchors-in-markdown)
-<a name="abcd"></a>
 
 <a name="Johdanto"></a>
 ### Johdanto 
