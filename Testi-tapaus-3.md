@@ -1,6 +1,6 @@
 Testi tapaus 3
 
-## Testitapaus ID : Testitapaus2
+## Testitapaus ID : Testitapaus3
 
     Testitapauksen suunnittelija: Jarkko Paaranen
     Testitapauksen hyväksyjä: Matti Marttinen
