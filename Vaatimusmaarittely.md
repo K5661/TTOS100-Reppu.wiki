@@ -24,9 +24,9 @@
 * [Testaus ja laadunvarmistus]()
 * [Lähteet]()
 
-[create an anchor](#anchors-in-markdown)
+[Johdanto](#anchors-in-markdown)
 
-## Johdanto
+## [Johdanto](#anchors-in-markdown)
 
 Tässä dokumentissa kuvaillaan vaatimusmäärittely JAMK:in uudelle päättötyönarviointityökalulle.
 
