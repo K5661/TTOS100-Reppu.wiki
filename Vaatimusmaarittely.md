@@ -20,11 +20,14 @@
 * [Käytettävyys](#Käytettävyys)
 * [Palvelu MockUp](#Palvelu-mockup)
 * [Tärkeimmät ominaisuudet](# Tärkeimmät)
-* [Julkaisun suunnitelma](#Julkaisun-suunnitelma)
+
 * [Testauksen vaatimukset](#Testauksen-vaatimukset)
-* [Tunnistetut riskit ja testikohteet](#Tunnistetut-riskit)
 * [Tärkeimmät tunnistetut ominaisuudet](#Tärkeimmät-tunnistetut)
-* [Testaus ja laadunvarmistus](#Testaus_ja_laadunvarmistus)
+* [Julkaisun suunnitelma](#Julkaisun-suunnitelma)
+* [Testaus ja laadunvarmistus](#Testaus-ja-laadunvarmistus)
+* [Testattavuus](#Testatavuus)
+* [Tunnistetut riskit ja testikohteet](#Tunnistetut-riskit)
+* [Dokumentit ja standardit](#Dokumentit-standardit)
 * [Lähteet](#Lähteet)
 
 
@@ -331,7 +334,7 @@ https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master
 * JALO käyttää TLSv1.2 standardia yhteyden suojaamiseen.
 * JALOn dokumentaation märityksessä on käytetty JAMKin dokumentti pohjia
 
-
+<a name="#Lähteet"></a>
 *Lähteet*
 
 | ID | Lähde | Kuvaus | Linkki | 
