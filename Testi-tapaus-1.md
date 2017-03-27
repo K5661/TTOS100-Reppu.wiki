@@ -29,7 +29,7 @@ Testi tapaus 1
  vertaisarvioija, kielen tarkastaja ja heidän sposti osoitteensa on talletettu henkilöiden
  kytkemisen yhteydessä.
 
-Testiaskeleet (Test Steps)
+## Testiaskeleet (Test Steps)
 1. Kirjaudutaan JALOon oppilaana. 
 2. Talletetaan JALOon dokumentti v0.5.
 3. JALO lähettää spostin ilmoittamalla siitä oppilaalle
