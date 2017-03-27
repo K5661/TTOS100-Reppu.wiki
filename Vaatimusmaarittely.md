@@ -88,7 +88,7 @@ Sidosryhmiä opinnäyte työkaluun kuuluu useita ja kaikkien ryhmien kannalta pa
 
 Sidosryhmä | Muuta
 --- | --- | --- |
-[Asiakas 1](Asiakasprofiili-1) | Opiskelija |Värisokea, suomen kieli
+[Asiakas 1](Asiakasprofiili-1) | Opiskelija |Värisokea, suomen kieli]
 [Asiakas 2](Asiakasprofiili-2) | Opiskelija |Suomen kieli, mahdollinen etäkäyttäjä
 [Asiakas 3](Asiakasprofiili-10) | Opiskelija| Ruotsin kieli
 [Asiakas 4](Asiakasprofiili-3) | Palvelun tilaaja| Karo Saharinen, JAMK
