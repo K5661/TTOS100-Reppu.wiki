@@ -109,9 +109,9 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 |Testi|	Testin lähde |	Kuka vastaa|
 |:-:|:-:|:-:|
 |Testitapaus 4 [V1.0 dokumentin lataaminen hyväksyntään](https://github.com/K5661/TTOS100-Reppu/wiki/Testi-tapaus-4)|[Use Case 3 - Dokumentin lataaminen JALOon](https://github.com/K5661/TTOS100-Reppu/wiki/K%C3%A4ytt%C3%B6tapaus-3)|Testaaja 2|
-|Testitapaus 2| |
-|Testitapaus 3| Use Case 2|
-|Testitapaus 4 |Vaatimus REQ001 |
+|Testitapaus 2| VA-9022 - JALOn käytettävä kaksivaiheista tunnistautumista| |
+|Testitapaus 3|  |
+|Testitapaus 4 | |
 |Testitapaus 5 | |
 |Testitapaus 6 | |
 
