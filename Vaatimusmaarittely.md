@@ -287,11 +287,11 @@ prosessia ovat alla listatut ominaisuudet A, B ja C. Automaattinen spostin lähe
 
 | Aika + Ominaisuuus | Kuvaus | Vastuu | Prioriteetti |
 |:-:|:-:|:-:|:-:|
-| 1.1.201x [Ominaisuus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 1.4.201x [Ominaisuus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 15.4.201x [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 5.5.201x [Ominaisuus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
+| 1.10.2017 [Ominaisuus A](https://github.com/K5661/TTOS100-Reppu/wiki/Ominaisuus-A) |Automaatinen spostin lähetys |Koodaaja 2 |1|
+| 1.12.2017 [Ominaisuus B](https://github.com/K5661/TTOS100-Reppu/wiki/Ominaisuus-B) |Dokumentin lataaminen järjestelmään | Koodaajat 3 ja 4|1|
+| 1.2.2018 [Ominaisuus C](https://github.com/K5661/TTOS100-Reppu/wiki/Ominaisuus-C) |V1.0 hyväksyntä prosessi |Koodaaja 2 |2|
 
+https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md
 
 
 
