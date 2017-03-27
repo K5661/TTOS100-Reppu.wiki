@@ -12,7 +12,7 @@ Testi tapaus 1
 
 ## Testitapauksen kuvaus
 
-* Spostin lähettäminen kaikille -testaus. Tehdään JALOn toiminteiden pohjalta testi lähetys ja
+* Spostin lähettäminen kaikille Oppilaana-testaus. Tehdään JALOn toiminteiden pohjalta testi lähetys ja
  katsotaan mihin osoitteisiin JALO lähettää spostia.
 
 ## Mitä pyritään tarkistamaan/testaamaan?
