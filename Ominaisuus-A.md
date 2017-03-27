@@ -54,13 +54,15 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ## Ominaisuuteen liittyvät testitapaukset
 |Testi|	Testin lähde |	Kuka vastaa|
-|...||...||...|
+|:-:|:-:|:-:|
 |Testitapaus 1|	Use Case 1 |
-|Testitapaus 2|
+|Testitapaus 2| |
 |Testitapaus 3| Use Case 2|
 |Testitapaus 4 |Vaatimus REQ001 |
-|Testitapaus 5 |
-|Testitapaus 6 |
+|Testitapaus 5 | |
+|Testitapaus 6 | |
+
+
 
 Aikataulu
 Status 	
