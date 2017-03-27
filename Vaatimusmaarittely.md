@@ -82,7 +82,7 @@ Sidosryhmiä opinnäyte työkaluun kuuluu useita ja kaikkien ryhmien kannalta pa
 |[Asiakas 2](Asiakasprofiili-2) | Opiskelija |Suomen kieli, painottuu todennäköisesti etäkäyttöön|
 |[Asiakas 3](Asiakasprofiili-10) | Opiskelija| Ruotsin kieli|
 |[Asiakas 4](Asiakasprofiili-3) | Palvelun tilaaja| Karo Saharinen, JAMK|
-|[Asiakas 5](Asiakasprofiili-4) | Valtion valvova viranomainen| Normaali asiakas, tilasto tietoa valmistujista|
+|[Asiakas 5](Asiakasprofiili-4) | Valtion valvova viranomainen| Normaali asiakas, Valmistujien tilastotieto valtionosuuksien määrittämistä varten|
 |[Asiakas 6](Asiakasprofiili-5) | Koulutus Vastaava | Normaali asiakas, aiheen hyväksyntä ja ohjaajien kuorman ohjaus|
 |[Asiakas 7](Asiakasprofiili-6) | Opinto koordinaattori | Normaali asiakas, Oppilaan tietojen tallentaminen järjestelmiin sekä käytäjäoikeuksien avustaminen |
 |[Asiakas 8](Asiakasprofiili-7) | Vertaisarvioija| Painottuu todennäköisesti etäkäyttöön|
