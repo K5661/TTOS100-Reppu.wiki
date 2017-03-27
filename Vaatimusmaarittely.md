@@ -17,7 +17,7 @@
 * [Suorituskyky](#Suorituskyky)
 * [Luotettavuus](#Luotettavuus)
 * [Tietoturva](#Tietoturva)
-* [Palvelu MockUp](#Palvelun-mockup)
+* [Palvelu MockUp](#Palvelu-mockup)
 * [Käytettävyys](#Käytettävyys)
 * [Tärkeimmät ominaisuudet](# Tärkeimmät)
 * [Julkaisun suunnitelma](#Julkaisun-suunnitelma)
