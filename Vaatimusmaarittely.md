@@ -75,16 +75,6 @@ Tässä kohtaa keskitytään kuvaamaan asiakastarina oppilaan osalta. Sitä vart
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
 Sidosryhmiä opinnäyte työkaluun kuuluu useita ja kaikkien ryhmien kannalta palvelu koetaan erilaisena. Kaikki asiaan liittyvät sidosryhmät on pyritty kartoittamaan:
-- Varsinaiset asiakkaat - Oppilaat ja ko ryhmän sisällä olevia mahdollisia variaatioita (kieli, värinäkökyky, etc)
-- Koulutus vastaava - Aiheen hyväksyntä ja ohjaajien työkuormien hallinta
-- Ohjaajat - Valvonta ja ohjaus oppilaan osalta
-- Palvelun tilaaja - Asiakas palvelun toteutuksen tilaamisen kannalta
-- Valtionhallinnon valvolva viranomainen - Tilasto tieto valmistuvista ja valmistumis prosessista 
-- Opintokoordinaattori - Oppilaan kannalta tietojen tallentaminen järjestelmiin sekä käytäjäoikeuksien avustaminen 
-- Vertaisarvioija - Saman opintolinjan opiskelija joka arvioi opiskelijan työn
-- Ylläpitäjä - Palvelun paikallinen ylläpitäjä, 1st tier support joka tarjoaa nopean avun perus käyttötilanteiden ongelmissa  
-- Uhka - Henkilö ryhmä jotka eivät näe IT-järjestelmien etenemisen hyötynä vaan ylimääräisenä työnä
-
 
 | Sidosryhmä | Asiakas ryhmä| Muuta|
 | --- | --- | --- |
