@@ -7,7 +7,7 @@ Ohjaaja 1 palauttaa kommentointinsa oppilaalle lataamalla JALOon oman version do
 
 ## Kuvaus
 
-JALON tulee tukea toiminnetta jossa ohjaaja pystyy myös lähettämään oman dokumenttinsa JALOon
+JALOn tulee tukea toiminnetta jossa ohjaaja pystyy myös lähettämään oman dokumenttinsa JALOon
 ja toimittaa kommenttinsa sen avulla oppilaalle. 
 
 | Kommentoidun dokumentin lataaminen järjestelmään|
@@ -44,26 +44,25 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ## Mahdolliset käyttäjätarinat (User Storys)
 
-   Ohjaajan on helpompi ottaa oppilaan viimeisin ehdotus JALOsta ja kommentoida sitä offline.
-   Kommentointi saatta tapahtua manuaalisesti kirjoittamalla dokumenttiin kommentit jolloin kommentoitu 
-   dokumentti pitää pystyä skannaamaan ja lataamaan takaisin JALOon.
+*    Ohjaajan on helpompi ottaa oppilaan viimeisin ehdotus JALOsta ja kommentoida sitä offline.
+*    Kommentointi saatta tapahtua manuaalisesti kirjoittamalla dokumenttiin kommentit jolloin kommentoitu 
+*    dokumentti pitää pystyä skannaamaan ja lataamaan takaisin JALOon.
 
 ## Ominaisuuteen liittyvät käyttöliittymä näkymät tai mockup
 
 ## Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-|Vaatimus: Käyttäjän rekisteröidessä itsensä järjestelmään JALO kerää sposti tiedot niiden henkilöiden osalta jotka järjestelmä automaattisesti allokoi oppilaan työhön |
-|Vaatimus: Käyttäjän tulee syöttää JALOon kuhunkin asiaan liittyvien aktoreiden sposti osoitteet kun henkilöitä pitää liittää annettuihin kenttiin (mm vertais arvioija)|
-|Vaatimus: Mikäli käyttäjällä ei ole mahdollista syöttää sposti osoitetta liitettävälle henkilölle, lähettää JALO viimeistään kolmen päivän kuluttua sposti ilmoituksen puuttuvasta sposti osoitteesta Oppilaalle|
-
+* Ohjaajan ladatessa dokumenttia järjestelmään hänen pitää olla kirjautuneena JALO järjestelmään|
+* JALOn tule tietää mistä oppilaan versiota ohjaaja on ottanut kopion jotta palaute voidaan liittää siihen
 
 ## Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-    JALO mahdollistaa myös muiden kuin Word dokumenttien tallentamisen järjestelmään.
+*  JALO mahdollistaa myös muiden kuin Word dokumenttien tallentamisen järjestelmään.
+*  Käyttäjä tallentaa vain Word tai PDF formaattisia tiedostoja
+
 
 ## Ominaisuuteen liittyvät rajaukset
-
-    Dokumentin koon on oltava alle 15MB
+*  Käyttäjän tiedostojen koko on maksimissaan 20MB kokoisia
 
 ## Ominaisuuteen liittyvät testitapaukset
 |Testi|	Testin lähde |	Kuka vastaa|
@@ -87,9 +86,3 @@ Hyväksytty/ Hylätty 	-
 
 Ominaisuus B: Ohjaaja 1 palauttaa kommentointinsa oppilaalle lataamalla JALOon oman version dokumentista 
 
-
-|  |
-|  |
-|  |
-| Vaatimus: Käyttäjä tallentaa vain Word tai PDF formaattisia tiedostoja |
-| Vaatimus: Käyttäjän tiedostojen koko on maksimissaan 20MB kokoisia |
