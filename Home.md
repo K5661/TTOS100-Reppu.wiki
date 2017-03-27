@@ -2,7 +2,7 @@ TTOS0100 Kurssin harjoitustyö HT0
 
 Tämä on harjoitustyön etusivu
 
-# Opinnäyte työn tekemistä varten tehtävä vaatimusmäärittely
+# JALO - opinnäytetyön tekemistä varten toteutettavan järjestelmän vaatimusmäärittely
 
 ![](https://openclipart.org/image/90px/svg_to_png/262355/Cute-Smiley-Face.png)
 
