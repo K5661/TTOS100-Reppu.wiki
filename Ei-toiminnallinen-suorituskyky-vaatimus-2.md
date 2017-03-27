@@ -2,7 +2,7 @@ Ei toiminnallinen suorituskyky vaatimus 2
 
 | Henkilön luominen JALOon ja siitä ilmoitus käyttäjälle spostilla enintään vie enintään 15 sekuntia|
 | :-------------|
-| **Actor: Järjestelmän toteuttaja**|
+| **Actor: Järjestelmä suunnittelija**|
 | 1. Henkilön luominen JALOon kestää enintään 10 sekuntia|
 | 2. Mitataan kaksivaiheisen tunnistumisen toisen vaiheen onnistuneesta kirjautumisesta spostiin joka vastaanotetaan Office 365:een|
 | 3. Mitattavaan järjestelmään kuuluu kirjautumisen toisen vaiheen vastineen lähettäminen, vastaanotto JALOssa, tietojen kerääminen titokannoista, tallentaminen sekä spostin lähetys ja vastaanotto|
