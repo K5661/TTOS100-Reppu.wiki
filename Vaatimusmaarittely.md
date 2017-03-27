@@ -164,7 +164,7 @@ Tässä tutkielmassa on otettu lähempään tarkasteluun seuraavat käyttötapau
 
 JALO palveluun määritetään toiminnallisia vaatimuksia, joiden toteuttamisen kautta voidaan myös seurata ja ohjata palvelun toteuttamista. Toiminnalliset vaatimukset on koottu yhdessä palvelun tilaajan kanssa sekä huomioon ottaen käyttäjä ryhmien haastatteluissa esiintulleita ominaisuus vaatimuksia. 
 
-Alla olevassa taulukossa on esitetty 10 tominnallista vaatimusta esimerkkinä kymmenistä vastaavista:
+Alla olevassa taulukossa on esitetty 10 toiminnallista vaatimusta esimerkkinä kymmenistä vastaavista:
 
 | ID | Vaatimuksen kuvaus | Kategoria | Vastuullinen | Tila|
 |:-:|:-:|:-:|:-:|:-:|
@@ -193,11 +193,15 @@ Palveluun liittyvät ei toiminnalliset vaatimukset kuvaavat välttämättömiä 
 | VA-8036 | Palvelun tulee mahdollistaa mobiili työskentely | Järjestelmän saatavuus | Järjestelmä suunnittelija 1 | Toteutettava |
 
 
-### Suorituskyky? (Performance)
+### Suorituskyky
 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+JALO -järjestelmän suorituskyky on oleellista olla tasolla joka tukee ja auttaa sen käyttäjiä suoritumaan päivittäisistä lopputyöhön liittyvistä asioista. JAMKin ollessa kansainvälisesti tunnustettu oppilaitos sen järjestelmien tulee pystyä tukemaan oppilaitaan niin kotimaassa kuten myös mahdollisia toimeksiantoja myös ulkomailla tehtäviä lopputyö tutkintoja varten.
+
+Järjestelmän tulee pystyä suoriutumaan myös isoista kuormista, käyttäjiä voi olla kerralla 200 kappaletta tekemässä talletuksia, editointeja, kommentointeja sekä järjestelmä lähettämässä samanaikaisesti viestitystä prosessiin liittyvistä vaiheista asianosaisille. Suorituskyky tulee pystyä takaamaan myös etäkäytössä. 
+
+Normaaliolosuhteissa paikallisesti JAMKin rakennusten sisältä järjestelmää käytettäessä latenssien tulee olla alle 70ms tasoa jotta dokumentin editoiminen JALOssa ilman latausta paikalliselle työasemalle voidaan tukea. Tällöin JALO pystyy oman käyttövarmuutensa kannalta varmentamaan sen ettei paikallisen laitteiston toiminta häiriö pyyhkäise pois kesken olevaa työtä vaan se on turvassa JAMKin järjestelmässä editointi tilassa edelleen.
+ 
+Mobiili järjestelmän kautta sallitaan 250ms latenssi vasteissa verkon latenssien vaikuttaessa asiaan. Mikäli järjestelmä käytetään ulkomailta voivat viimeet olla vielä pidempiä, jopa 2000ms asti.
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
