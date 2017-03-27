@@ -4,7 +4,7 @@
 
 Laatija Arto Ylikoski
 * 26.3.2017 / V1.01
-* okumentin tallentamis prosessi
+* Dokumentin tallentamis prosessi
 
 
 ### JALOon dokumentin tallennuksen käyttäjäroolit
