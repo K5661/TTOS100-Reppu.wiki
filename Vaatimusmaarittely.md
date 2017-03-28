@@ -189,7 +189,7 @@ Alla olevassa taulukossa on esitetty 10 toiminnallista vaatimusta esimerkkinä k
 | VA-4068 | Lopputyön kommentointeja ei voi muokata oppilaan toimesta .  | Ohjaaja 2 kommentointi | Koodaaja 1 | Toteutettava |
 
 
-<a name="Palveluun-liittyvät-ei-toiminnalliset"></a>
+<a name="Yleiset-ei-toiminnalliset"></a>
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
 Palveluun liittyvät ei toiminnalliset vaatimukset kuvaavat välttämättömiä toteutettavia toiminteita jotka tukevat palvelun toimintaa mutta eivät suoranaisesti näy palvelun käyttäjille. Ylläpitäjä puolestaan tulee käyttämään ainakin osaa näiden vaatimusten kautta toteutettavista ominaisuuksista:
@@ -269,12 +269,12 @@ Palvelun on oltava käytettävissä kaikille käyttäjäryhmille. Mukaan luetaan
 | VA-0506 | Tarvittaessa järjestelmän pitää pystyä lukemaan käyttäjälle annettu palaute | Käytettävyys | UI suunnittelija| Pienempi prioriteetti | 
 | VA-507 | Järjestelmän fontti koko on oltava muutettavissa | Käytettävyys | UI suunnittelija | Toteutettava
 
+[Referenssi värisokeus simulaattoriin - Coblis ](http://www.color-blindness.com/coblis-color-blindness-simulator/)
+
+
 <a name="Palvelu-mockup"></a>
 ## Palvelu MockUp-prototyyppi
 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
 
 ![](https://openclipart.org/image/800px/svg_to_png/236916/1452485143.png&disposition=attachment)
 
