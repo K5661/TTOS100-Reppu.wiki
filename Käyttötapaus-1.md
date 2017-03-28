@@ -23,8 +23,8 @@ Laatija Arto Ylikoski
 | :-------------|:-------------|
 | **Oppilas**|
 | 1. JALOn www-osoitteeseen meneminen selaimella (www.jamk-jalo.fi) |Oppilas|
-| 2. JALOn tunnistaa käyttäjällä olevan JAMK:n järjestelmän tunnus mutta tunnus puuttuu JALOsta|JALO|
-| 3. JALO tarjoaa automaattisesti uuden käyttäjän kirjautumista JALOon|JALO|
+| 2. Jos käyttäjä on unohtanut salasanansa voi sen nollaamisen pyytää napista |Oppilas|
+| 3. Jos JALOn tunnistaa käyttäjällä olevan JAMK:n järjestelmän tunnus mutta tunnus puuttuu JALOsta, tarjoaa JALO uuden käyttäjän kirjautumisen|JALO|
 | 4. Käyttäjätunnuksen valinta (JALO ehdottaa järjestelmän puolelta jo käytössä olevaa JAMK tunnusta) |JALO| 
 | 5. Oppilas antaa käyttäjätunnuksen|Oppilas|
 | 6. JALO kysyy käyttäjältä osoitteet ja puhelinnumeron|JALO|
@@ -41,7 +41,7 @@ Laatija Arto Ylikoski
 | P1.1. Osoitteen uudelleen syöttö jos sen menee väärin| Oppilas|
 | P2.1. Mikäli JALOssa on jo oppilaan tunnus tarjotaan kirjautumis kentät oppilaalle (tunus, salasana)| Oppilas|
 | P5.1. Mikäli oppilas valitsee tunnuksen joka on jo olemassa pyydetään antamaan uusi|Oppilas|
-| P7.1. Tyhjät kentät tai ei-sallitut merkit puhelinnumero kentässä antavat ilmoiuksen virheestä ja vaatimuksen tarkistaa kentät|Oppilas|
+| P7.1. Tyhjät kentät tai ei-sallitut merkit puhelinnumero kentässä antavat ilmoituksen virheestä ja vaatimuksen tarkistaa kentät|Oppilas|
 | P9.1. Kahden kentän sisällön ollessa erilaiset antaa JALO virhe imoituksen ja pyytää tarkistamaan alemman kentän |Oppilas|
 | P12.1.Jos koodi ei vastaa JALOn omaa koodia, annetaan virhe ilmoitus ja pyydetään syöttämään koodi uudelleen |Oppilas|
 | P12.2.Jos koodi menee kolmesti väärin tarjoaa JALO uuden koodin lähettämistä |Oppilas|
