@@ -275,8 +275,13 @@ Palvelun on oltava käytettävissä kaikille käyttäjäryhmille. Mukaan luetaan
 <a name="Palvelu-mockup"></a>
 ## Palvelu MockUp-prototyyppi
 
+Palvelusta on tehty kymmenen näkymän mockup jossa esitetään palveluun rekisteröityminen,
+kaksois varmenteen suoritus ja ohjaajien ja valvojien listaukset sekä toimeksiantajan tietojen syöttäminen.
 
-![](https://openclipart.org/image/800px/svg_to_png/236916/1452485143.png&disposition=attachment)
+
+![JALOn mockup](https://www.fluidui.com/editor/live/preview/p_fBOTPRbpzaMEveiGEQPAltC0MyA31nEm.1490683815649t)
+
+
 
 <a name="Tärkeimmät-tunnistetut"></a>
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
