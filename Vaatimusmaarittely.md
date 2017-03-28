@@ -279,7 +279,7 @@ Palvelusta on tehty kymmenen näkymän mockup jossa esitetään palveluun rekist
 kaksois varmenteen suoritus ja ohjaajien ja valvojien listaukset sekä toimeksiantajan tietojen syöttäminen.
 
 
-![JALOn mockup](https://www.fluidui.com/editor/live/preview/p_fBOTPRbpzaMEveiGEQPAltC0MyA31nEm.1490683815649t)
+[JALOn mockup](https://www.fluidui.com/editor/live/preview/p_fBOTPRbpzaMEveiGEQPAltC0MyA31nEm.1490685855906)
 
 
 
