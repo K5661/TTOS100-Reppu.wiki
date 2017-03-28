@@ -266,7 +266,7 @@ Palvelun on oltava käytettävissä kaikille käyttäjäryhmille. Mukaan luetaan
 |:-:|:-:|:-:|:-:|:-:|
 | VA-0500 | UI:n otettava huomioon värisokeat henkilöt | Käytettävyys | UI suunnittelija | Toteutettava
 | VA-0505 | Järjestelmän kieli on oltava mahdollista vaihtaa | Käytettävyys | UI suunnittelija | Toteutettava
-| VA-0506 | Tarvittaessa järjestelmän pitää pystyä lukemaan käyttäjälle annettu palaute | Käytettävyys | UI suunnittelija| Pienempi prioriteetti | 
+| VA-0506 | Tarvittaessa järjestelmän pitää pystyä lukemaan ääneen käyttäjälle annettu palaute | Käytettävyys | UI suunnittelija| Pienempi prioriteetti | 
 | VA-507 | Järjestelmän fontti koko on oltava muutettavissa | Käytettävyys | UI suunnittelija | Toteutettava
 
 [Referenssi värisokeus simulaattoriin - Coblis ](http://www.color-blindness.com/coblis-color-blindness-simulator/)
